@@ -86,11 +86,14 @@ EMAIL = "peter@hardtrealestate.com"
 # meant to disambiguate, and "HARDT Real Estate" already competes on the SERP
 # with unrelated Hardt brokerages in Texas and Nebraska.
 #
-# The Maps CID below is HARDT's Google Business Profile, read from the
-# knowledge panel on 20 Dec 2026. Add the Instagram profile here once the
-# exact handle is confirmed from the panel's Profiles link.
+# The Maps CID is HARDT's Google Business Profile, read from the knowledge
+# panel on 20 Dec 2026. The Instagram handle was confirmed by Michael the
+# same day and is the business account, not Peter's personal one.
 GOOGLE_CID = "0x2d9b6e19eff2a739:0xd1af2c19b0900e9c"
-SAME_AS = [f"https://maps.google.com/maps?cid={GOOGLE_CID}"]
+SAME_AS = [
+    f"https://maps.google.com/maps?cid={GOOGLE_CID}",
+    "https://www.instagram.com/hardtrealestate/",
+]
 
 SERVICES = [
     ("inherited-house",    "Inherited &amp; probate", "Inherited &amp; Probate Property"),
