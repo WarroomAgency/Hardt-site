@@ -193,3 +193,37 @@ Pre-existing, not introduced by this pivot: several pages carry no serif line
 (`what-we-buy`, `terms`, the matrix set) against CLAUDE.md's one-per-page rule,
 and `privacy` / `terms` / `accessibility` / `thank-you` have short titles and
 meta descriptions.
+
+
+---
+
+## December 2026 — SEO / AEO / GEO pass
+
+Shipped alongside the probate pivot. 45 pages now.
+
+- Six new probate explainers in `tools/probate.py`, each built on the Probate
+  Code with section cites (see CLAUDE.md for the verified figures table).
+- `/inherited-house/` taken from 381 to 920 words. It was the thinnest page on
+  the site and the one the whole brand points at.
+- New AEO components: `answer()`, `keyfacts()`, `table()`, `related()`.
+- Article, HowTo and Speakable schema; `citation` on the explainers.
+- `llms.txt`, generated. Sitemap now carries `lastmod`.
+- Internal linking repaired: `/areas/` 0 to 4 inbound body links, county hubs
+  1 to 3, `/resources/probate-timeline/` 1 to 3.
+- Transfer-tax comparison table on `/areas/`, covering the city/county split.
+
+Still open:
+
+- **No `sameAs` on the Organization schema.** Entity consolidation wants links
+  to Peter's real profiles (Google Business Profile, Instagram, LinkedIn,
+  BiggerPockets). Nothing was invented; add them once the real URLs are
+  confirmed. This is the cheapest remaining win.
+- **Google retired HowTo rich results** in 2023. The HowTo markup on the
+  probate timeline is there for machine readability rather than for a rich
+  result, and should not be sold as one.
+- **No reviews or ratings markup**, deliberately, and it must stay that way
+  until verifiable reviews exist. `llms.txt` says so explicitly so a model
+  does not infer any.
+- Three of the six explainers came in at 835-885 words against a 900-1,300
+  target. They are dense rather than short, but there is room to extend them
+  with genuinely new material if the cluster proves itself.

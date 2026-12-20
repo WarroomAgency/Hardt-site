@@ -296,7 +296,11 @@ def graph(p):
             "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": "en-US"}
     page = {"@type": "WebPage", "@id": f"{SITE}{p['url']}#webpage", "url": f"{SITE}{p['url']}",
             "name": p["title"], "description": p["desc"], "isPartOf": {"@id": f"{SITE}/#site"},
-            "about": {"@id": f"{SITE}/#org"}}
+            "about": {"@id": f"{SITE}/#org"},
+            "speakable": {"@type": "SpeakableSpecification",
+                          "cssSelector": ["h1", ".answer"]}}
+    if p.get("updated"):
+        page["dateModified"] = p["updated"]
 
     nodes = [org, biz, person, site, page]
 
@@ -309,7 +313,7 @@ def graph(p):
 
     if p.get("service"):
         # Matrix pages pass service_area to scope the Service to one county;
-        # the four service hubs cover all four.
+        # the service hubs cover every county we buy in.
         area = ([{"@type": "AdministrativeArea", "name": f"{p['service_area']}, California"}]
                 if p.get("service_area") else
                 [{"@type": "AdministrativeArea", "name": f"{n}, California"}
@@ -319,6 +323,36 @@ def graph(p):
             "provider": {"@id": f"{SITE}/#org"},
             "areaServed": area,
             "description": p["desc"]})
+
+    if p.get("article"):
+        # Explainers are marked up as Article so they read as a citable
+        # document rather than a brochure page. `cites` carries the primary
+        # sources the page quotes — statutes and county offices — which is
+        # the part generative engines actually lean on.
+        art = {"@type": "Article", "@id": f"{SITE}{p['url']}#article",
+               "headline": re.sub("<[^>]+>", "", p["article"]),
+               "description": p["desc"],
+               "isPartOf": {"@id": f"{SITE}{p['url']}#webpage"},
+               "mainEntityOfPage": {"@id": f"{SITE}{p['url']}#webpage"},
+               "author": {"@id": f"{SITE}/#org"},
+               "publisher": {"@id": f"{SITE}/#org"},
+               "inLanguage": "en-US"}
+        if p.get("updated"):
+            art["dateModified"] = p["updated"]
+            art["datePublished"] = p.get("published", p["updated"])
+        if p.get("cites"):
+            art["citation"] = [{"@type": "CreativeWork", "name": n, "url": u}
+                               for n, u in p["cites"]]
+        nodes.append(art)
+
+    if p.get("howto"):
+        name, steps = p["howto"]
+        nodes.append({"@type": "HowTo", "@id": f"{SITE}{p['url']}#howto",
+            "name": name, "description": p["desc"],
+            "step": [{"@type": "HowToStep", "position": i,
+                      "name": re.sub("<[^>]+>", "", h),
+                      "text": re.sub("<[^>]+>", "", t)}
+                     for i, (h, t) in enumerate(steps, start=1)]})
 
     if p.get("faq"):
         nodes.append({"@type": "FAQPage", "@id": f"{SITE}{p['url']}#faq",
@@ -333,6 +367,47 @@ def graph(p):
 
 
 # ───────────────────────────────────────────── partials
+def answer(text):
+    """A direct, short answer sitting immediately under a question heading.
+
+    Answer engines and featured snippets lift a tight lead far more readily
+    than the same fact buried mid-paragraph. Keep these to roughly 40-60
+    words, self-contained, and true without the surrounding page.
+    """
+    return f'<p class="answer">{text}</p>'
+
+
+def keyfacts(rows, title="The short version"):
+    """Definition list of the hard numbers, with the statute beside each."""
+    body = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
+    return (f'<div class="keyfacts"><p class="keyfacts__h">{title}</p>'
+            f"<dl>{body}</dl></div>")
+
+
+def table(caption, headers, rows):
+    """A fact table. Tables are the single most liftable block on a page."""
+    head_ = "".join(f"<th scope=\"col\">{h}</th>" for h in headers)
+    body = ""
+    for r in rows:
+        cells = "".join(
+            (f'<th scope="row">{c}</th>' if i == 0
+             else f'<td class="num">{c}</td>' if str(c)[:1] in "$0123456789"
+             else f"<td>{c}</td>")
+            for i, c in enumerate(r))
+        body += f"<tr>{cells}</tr>"
+    return (f'<div class="tbl-wrap"><table class="tbl">'
+            f"<caption>{caption}</caption>"
+            f"<thead><tr>{head_}</tr></thead><tbody>{body}</tbody></table></div>")
+
+
+def related(items, title="Related reading"):
+    """Internal links between explainers. Cheap, and the thing most static
+    sites skip: a page nobody links to is a page nobody finds."""
+    lis = "".join(f'<li><a href="{u}">{t}</a></li>' for u, t in items)
+    return (f'<nav class="related" aria-label="{title}">'
+            f'<p class="related__h">{title}</p><ul>{lis}</ul></nav>')
+
+
 def faq_block(items, dark=False):
     rows = "".join(
         f'<div class="acc__item"><button class="acc__q" type="button">{q}</button>'

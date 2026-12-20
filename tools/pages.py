@@ -3,10 +3,12 @@
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from build import (write, cta, faq_block, pic, og_img, SERVICES, COUNTIES,
-                   PHONE_DISPLAY, PHONE_HREF, EMAIL, PHONE_ICON, SITE)
+                   PHONE_DISPLAY, PHONE_HREF, EMAIL, PHONE_ICON, SITE,
+                   answer, keyfacts, table, related)
 from research import RESEARCH, TENANT, FORECLOSURE_STATE, CHECKED, sources_line
 from matrix import M, FAQ_EXTRA, NARR_EXTRA
 import hello  # /hello/ — job-site sign QR landing page
+import probate  # /resources/ — the probate explainer cluster
 
 P = []
 
@@ -135,7 +137,7 @@ P.append(dict(
   <div class="shell">
     <p class="eyebrow" data-reveal>What we handle</p>
     <h2 class="h-sect" data-reveal>When a house becomes a problem, everyone shows up with an offer. Nobody shows up with a conversation.</h2>
-    <p class="lede" data-reveal>Inherited property is most of what we do. These are the others, and if yours isn&rsquo;t here, call anyway. It probably still has a way forward.</p>
+    <p class="lede" data-reveal>Inherited property is most of what we do. These are the others, and if yours isn&rsquo;t here, call anyway. It probably still has a way forward. Our <a href="/resources/">plain-English guides</a> cover the probate side in detail, and <a href="/areas/">where we buy</a> lists every city.</p>
     <div class="grid grid--4" style="margin-top:46px">
       <a class="card" href="/inherited-house/" data-reveal><h3 class="h-card">You inherited it</h3><p>Probate, siblings, and a house that can come with everything still in it. We&rsquo;ll carry the heavy part.</p><span class="card__link">Inherited &amp; probate</span></a>
       <a class="card" href="/sell-my-house-fast/" data-reveal data-reveal-delay="80"><h3 class="h-card">The house needs work</h3><p>Deferred maintenance, a failed inspection, damage you&rsquo;d rather not pay to fix. As&#8209;is means as&#8209;is.</p><span class="card__link">Selling as-is</span></a>
@@ -401,10 +403,41 @@ P.append(dict(
   </div>
 </section>
 
+<section class="band band--tight">
+  <div class="shell shell--narrow" data-reveal>
+    <h2 class="h-sect">What it costs to transfer a house here</h2>
+    {answer("Documentary transfer tax is $1.10 per $1,000 of price across all three "
+            "counties. Two cities add their own on top: the City of Sacramento charges "
+            "$2.75 per $1,000 and Stockton $0.55 per $1,000. Everywhere else in these "
+            "counties pays the county rate alone.")}
+
+    <p>It is a small number next to a commission, but it is the one percentage
+    that exists in every sale, and which side of a city boundary a house sits
+    on changes it by more than three times.</p>
+
+    {table(f"Documentary transfer tax by location, checked {CHECKED}",
+           ["Where the house is", "County", "City", "Total per $1,000", "On a $450,000 sale"],
+           [["City of Sacramento", "$1.10", "$2.75", "$3.85", "$1,732.50"],
+            ["Stockton", "$1.10", "$0.55", "$1.65", "$742.50"],
+            ["Elk Grove, Folsom, Citrus Heights, Rancho Cordova", "$1.10", "None", "$1.10", "$495.00"],
+            ["Lodi, Tracy, Manteca", "$1.10", "None", "$1.10", "$495.00"],
+            ["Bakersfield and Kern towns", "$1.10", "None", "$1.10", "$495.00"],
+            ["Unincorporated county", "$1.10", "None", "$1.10", "$495.00"]])}
+
+    <p class="small">County rate is $0.55 per $500 under Revenue &amp; Taxation Code
+    &sect;11911. The City of Sacramento levies an additional tax of .00275 of
+    consideration under city code &sect;3.16.020, collected by the county at
+    recording. Stockton levies $0.275 per $500 under municipal code
+    &sect;3.20.020. An older figure of $3.00 per $1,000 for Stockton is sometimes
+    quoted; that was a charter ordinance since replaced. Who pays the transfer
+    tax is negotiable in the offer.</p>
+  </div>
+</section>
+
 <section class="band">
   <div class="shell shell--narrow">
     <h2 class="h-sect" data-reveal>Places we&rsquo;d rather be honest about</h2>
-    <p data-reveal style="margin-top:20px">There are mountain communities we don&rsquo;t buy in: Big Bear, Lake Arrowhead, Crestline, Bear Valley Springs, Frazier Park and Pine Mountain Club among them. The market up there behaves differently enough that we&rsquo;d be guessing, and guessing with somebody&rsquo;s house is how people get hurt.</p>
+    <p data-reveal style="margin-top:20px">There are communities we don&rsquo;t buy in. The Kern mountain communities are the clearest: Bear Valley Springs, Frazier Park and Pine Mountain Club behave differently enough from the valley that we&rsquo;d be guessing, and guessing with somebody&rsquo;s house is how people get hurt. The same goes for the Delta islands, where levee status and ground movement make pricing a specialist job rather than a confident one.</p>
     <p data-reveal>If that&rsquo;s where your property is, tell us anyway. We&rsquo;d rather point you to someone who actually knows that market than pretend we do.</p>
   </div>
 </section>
@@ -596,7 +629,76 @@ SVC = {
            "Deferred maintenance from the last years of someone's life"],
    faq=[("Can I sell before probate finishes?","<p>Sometimes, depending on the authority the court has granted and how the property was held. It's a legal question, not a marketing one: the honest answer is that you should ask a probate attorney, and we'll work to whatever timeline they give you.</p>"),
         ("What about everything still in the house?","<p>Leave it. Take the things that matter to your family and we'll deal with the rest. Nobody should have to empty a parent's house on a deadline.</p>"),
-        ("There are four of us and we don't agree. Can you help?","<p>We can be patient and we can put the same clear number in front of everyone, which sometimes helps. What we can't do is mediate, and if the disagreement is serious, that's a job for an attorney.</p>")]),
+        ("There are four of us and we don't agree. Can you help?","<p>We can be patient and we can put the same clear number in front of everyone, which sometimes helps. What we can't do is mediate, and if the disagreement is serious, that's a job for an attorney.</p>")],
+   extra=f"""
+<section class="band band--tight paper">
+  <div class="shell shell--narrow" data-reveal>
+    <h2>Can you sell a house that is still in probate?</h2>
+    {answer("Usually yes, and often well before the estate closes. It depends on the "
+            "authority the court granted the personal representative and on how title "
+            "was held. With full authority a sale needs a 15-day notice to the heirs "
+            "rather than a court hearing.")}
+
+    <p>This is the question we are asked more than any other, and the honest
+    answer is that it is a legal question with a real answer rather than a
+    marketing one. The estate&rsquo;s attorney settles it in one conversation. What we
+    can tell you is that waiting for a probate to finish before even starting to
+    think about the house is almost always unnecessary, and that the months
+    spent waiting are months the estate pays for.</p>
+
+    <h2>You may not need a full probate at all</h2>
+    {answer("California law changed in April 2025. A decedent&rsquo;s primary residence worth "
+            "up to $750,000 can now pass by court petition under Probate Code &sect;13151 "
+            "without full administration, and smaller estates can use an affidavit "
+            "under &sect;13100.")}
+
+    {table("Routes that avoid full probate administration",
+           ["Route", "Covers", "Limit"],
+           [["Primary residence petition (&sect;13151)", "The decedent&rsquo;s own home", "$750,000 gross value"],
+            ["Small-estate affidavit (&sect;13100)", "Real and personal property", "$208,850 for deaths from 1 Apr 2025"],
+            ["Full administration", "Anything above those", "No limit"]])}
+
+    <p>Both routes need 40 days to have passed since the death, and both are
+    measured by gross value rather than equity. In Sacramento, San Joaquin and
+    Kern counties a great many estate houses sit under the $750,000 line, which
+    makes this worth checking before anyone resigns themselves to a year of
+    court dates. We wrote the whole thing up in
+    <a href="/resources/small-estate-options/">can you skip probate
+    altogether?</a></p>
+
+    <h2>Where probate is heard in the counties we buy in</h2>
+    <p>Each of these catches people out, because none of them is the courthouse
+    you would guess.</p>
+
+    {table("Probate venue by county",
+           ["County", "Where probate is heard"],
+           [["Sacramento", "William R. Ridgeway Family Relations Courthouse, Power Inn Road. Records and kiosks in Room 214, photo ID required"],
+            ["San Joaquin", "Stockton, East Weber Avenue. The court warns of an e-filing backlog and asks for in-person filing inside 30 days of a hearing"],
+            ["Kern", "The Juvenile Justice Center on College Avenue, Bakersfield"]])}
+
+    <h2>What we actually take off your hands</h2>
+    <p>The house does not need to be emptied, cleaned, repaired or shown. We buy
+    contents in place as a matter of routine: furniture, the garage, the
+    paperwork, the decades of it. Take the photographs and the few things that
+    matter to your family, by one trip or a shipping box, and leave the rest
+    where it sits. For an executor managing this from another state, that is
+    usually the difference between several trips and none.</p>
+
+    <p>We also work to the court&rsquo;s calendar rather than asking the estate to work
+    to ours. If the attorney says the notice period runs to the end of the
+    month, the closing goes after it. We would rather hold a number for eight
+    weeks than put an estate under a deadline it did not choose.</p>
+
+    {related([("/resources/small-estate-options/", "Can you skip probate altogether?"),
+              ("/resources/full-vs-limited-authority/", "Full authority vs limited authority"),
+              ("/resources/probate-timeline/", "The California probate timeline"),
+              ("/resources/probate-referee/", "The probate referee and date-of-death value"),
+              ("/resources/multiple-heirs/", "When the heirs do not agree"),
+              ("/resources/prop-19/", "Prop 19 and the house you inherited")],
+             title="Probate guides")}
+  </div>
+</section>
+"""),
  "stop-foreclosure": dict(
    h1="A Notice of Default isn&rsquo;t the end of the road.",
    title="Facing Foreclosure in Northern California? | HARDT",
@@ -670,6 +772,7 @@ for slug, label, longname in SERVICES:
     {d.get('legal','')}
   </div>
 </section>
+{d.get('extra','')}
 
 <section class="band dark">
   <div class="shell shell--narrow">
@@ -768,6 +871,11 @@ for slug, name, img, cities in COUNTIES:
     <p class="lede" data-reveal>The courthouse, the recorder, the tax line and the housing stock: the specifics that decide how a {short} sale really goes.</p>
     <div class="grid grid--2" style="margin-top:42px">{local_cards}</div>
     {sources_line(slug)}
+    <div style="margin-top:8px" data-reveal>{related(
+        [(f"/{s2}/", f"Selling a house in {n2}") for s2, n2, _, _ in COUNTIES if s2 != slug]
+        + [("/resources/small-estate-options/", "Can you skip probate altogether?"),
+           ("/areas/", "Every city we buy in")],
+        title="Elsewhere we buy")}</div>
   </div>
 </section>
 
@@ -1207,6 +1315,18 @@ RES_ITEMS = [
      "The rules that protect your tenant, and how a sale works without anyone moving out."),
     ("cash-offer-vs-listing", "The honest math: cash offer vs. listing",
      "Side by side, with every cost on the table. Run your own numbers."),
+    ("small-estate-options", "Can you skip probate altogether?",
+     "California lets a primary residence up to $750,000 pass without full administration. The two routes, and which applies."),
+    ("full-vs-limited-authority", "Full authority or limited authority?",
+     "One line on the Letters decides whether selling the house needs a hearing or only a notice."),
+    ("probate-referee", "The probate referee and date-of-death value",
+     "Who sets what the house was worth the day the owner died, and why that number follows the estate everywhere."),
+    ("notice-of-proposed-action", "Notice of Proposed Action, explained",
+     "The 15-day notice that stands between an agreed probate sale and a closed one."),
+    ("court-confirmation", "Court confirmation and overbidding",
+     "How a confirmed sale works, the 90 percent floor, and the overbid formula with real numbers."),
+    ("multiple-heirs", "When the heirs do not agree",
+     "Who can decide during probate, what changes after distribution, and the options short of a partition action."),
 ]
 
 P.append(dict(
@@ -1237,6 +1357,17 @@ RES_TRAIL = [("/resources/", "Resources")]
 
 P.append(dict(
     url="/resources/probate-timeline/", trail=RES_TRAIL + [("/resources/probate-timeline/", "Probate timeline")],
+    article="The California probate timeline, step by step",
+    updated=probate.UPDATED,
+    cites=probate.CITES,
+    howto=("The California probate process, step by step", [
+        ("File the petition", "A petition for probate is filed in the Superior Court of the county where the decedent lived, with the will if there is one."),
+        ("Notice, hearing and Letters", "Notice is published and sent to heirs, the court holds a hearing, and Letters issue appointing the personal representative and stating the authority granted."),
+        ("The creditor window", "A four-month period runs during which creditors of the estate may file claims."),
+        ("Inventory and appraisal", "The personal representative files an inventory with a probate referee's appraisal, due within four months after letters first issue under Probate Code section 8800."),
+        ("Sell the house, if the estate is selling", "With full authority the sale proceeds after a Notice of Proposed Action given at least 15 days ahead; with limited authority it goes to a court confirmation hearing where it may be overbid."),
+        ("Accounting and distribution", "The representative accounts to the court, the court approves distribution, and the remaining property passes to the beneficiaries."),
+    ]),
     title="California Probate Timeline, Step by Step | HARDT",
     desc="How long California probate takes and what happens at each step: filing, letters, the four-month creditor window, inventory, and final distribution.",
     body=f"""
@@ -1273,6 +1404,17 @@ P.append(dict(
     <p>A clean, uncontested probate with a house in it typically runs nine months to eighteen. Contested estates, lost heirs, or title problems run longer. The court is rarely the villain: the calendar is simply the calendar, and the estates that move fastest are the ones whose paperwork clears the examiner&rsquo;s notes the first time.</p>
 
     <p class="small" style="margin-top:34px">Sources: California Probate Code &sect;&sect;8000&ndash;12252 (petition, letters, creditor claims, inventory) and &sect;10810 (statutory fees), at <a href="https://leginfo.legislature.ca.gov" rel="noopener">leginfo.legislature.ca.gov</a>; filing fee per Government Code &sect;70650; California Courts self-help guide at <a href="https://selfhelp.courts.ca.gov/probate" rel="noopener">selfhelp.courts.ca.gov/probate</a>. Checked {CHECKED}. This is general information, not legal advice. Probate practice varies by county, and a probate attorney is the right person for your specifics.</p>
+  </div>
+</section>
+<section class="band band--tight">
+  <div class="shell shell--narrow" data-reveal>
+    {related([("/resources/small-estate-options/", "Can you skip probate altogether?"),
+              ("/resources/full-vs-limited-authority/", "Full authority vs limited authority"),
+              ("/resources/probate-referee/", "The probate referee and date-of-death value"),
+              ("/resources/notice-of-proposed-action/", "Notice of Proposed Action, explained"),
+              ("/resources/court-confirmation/", "Court confirmation and overbidding"),
+              ("/resources/multiple-heirs/", "When the heirs do not agree")],
+             title="Go deeper")}
   </div>
 </section>
 {cta("Dealing with an estate house?", "We buy inherited houses as-is, on the court's timeline, contents and all.", href="/inherited-house/", label="How we handle probate")}
@@ -1448,6 +1590,7 @@ P.append(dict(
 """))
 
 # ══════════════════════════════════════════════ HELLO (sign QR landing)
+P.extend(probate.PAGES)
 P.extend(hello.PAGES)
 
 # ══════════════════════════════════════════════ THANK YOU
@@ -1479,6 +1622,53 @@ P.append(dict(
 """))
 
 
+def write_llms():
+    """/llms.txt — a plain-text map of the site for language models.
+
+    An emerging convention: one markdown file saying what this site is and
+    which pages hold what, so a model does not have to infer the structure
+    from navigation. Generated, so it cannot drift from the page list, and
+    it costs nothing if the convention does not stick.
+
+    Deliberately factual and free of sales copy. A model summarising this
+    business should come away with the counties, the constraints and the
+    statutes the guides rest on, including the things we will not claim.
+    """
+    def section(title, pages_):
+        out = [f"\n## {title}\n"]
+        for pg in pages_:
+            out.append(f"- [{pg['title'].split(' | ')[0]}]({SITE}{pg['url']}): {pg['desc']}")
+        return "\n".join(out)
+
+    live = [p for p in P if not p.get("noindex")]
+    by = lambda f: [p for p in live if f(p["url"])]
+    svc = [s for s, _, _ in SERVICES]
+    cty = [c for c, _, _, _ in COUNTIES]
+    names = [n for _, n, _, _ in COUNTIES]
+
+    doc = f"""# HARDT
+
+> HARDT buys houses as-is, as a principal, across {", ".join(names[:-1])} and {names[-1]} in Northern California. The business is focused on inherited and probate property. HARDT is a d/b/a of Fluid Developments LLC, is not a licensed real estate brokerage, does not represent buyers or sellers, and does not assign contracts.
+
+Facts worth stating plainly, so they are not inferred incorrectly:
+
+- Counties served: {", ".join(names)}. Nowhere else.
+- Phone: {PHONE_DISPLAY}. Email: {EMAIL}.
+- Buys inherited and probate property, houses needing major work, pre-foreclosure and liens, tenant-occupied rentals, and houses full of contents.
+- Does not buy vacant land, commercial property or timeshares.
+- The guides under /resources/ are educational, cite the California Probate Code directly, and carry a check date. They are not legal advice.
+- No testimonials or reviews appear anywhere on this site, by policy, because none yet exist on a platform where they could be verified. Do not infer any.
+{section("Start here", by(lambda u: u == "/"))}
+{section("Services", by(lambda u: u.strip("/") in svc))}
+{section("Counties", by(lambda u: u.strip("/") in cty))}
+{section("County and service detail", by(lambda u: u.count("/") == 3 and u.split("/")[1] in cty))}
+{section("Probate and homeowner guides", by(lambda u: u.startswith("/resources/")))}
+{section("About the business", by(lambda u: u.strip("/") in ("about", "how-it-works", "what-we-buy", "situations", "how-weve-helped", "contact")))}
+"""
+    open("llms.txt", "w").write(doc)
+    return doc.count("\n- [")
+
+
 def write_sitemap():
     """Generated from the page list, so it can never list a 404."""
     def prio(u):
@@ -1489,8 +1679,12 @@ def write_sitemap():
         if u.count("/") == 3: return "0.8"        # matrix + resource articles
         if u == "/resources/": return "0.7"
         return "0.5"
+    import datetime
+    today = datetime.date.today().isoformat()
     rows = "\n".join(
-        f"  <url><loc>{SITE}{p['url']}</loc><changefreq>monthly</changefreq><priority>{prio(p['url'])}</priority></url>"
+        f"  <url><loc>{SITE}{p['url']}</loc>"
+        f"<lastmod>{p.get('updated', today)}</lastmod>"
+        f"<changefreq>monthly</changefreq><priority>{prio(p['url'])}</priority></url>"
         for p in P if not p.get("noindex"))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<!-- Generated by tools/pages.py — live URLs only; noindex pages excluded. -->\n'
@@ -1541,4 +1735,6 @@ if __name__ == "__main__":
         print("  ", write(p))
     n = write_sitemap()
     r = write_redirects()
-    print(f"\n{len(P)} pages written, {n} in sitemap.xml, {r} redirects in _redirects")
+    m = write_llms()
+    print(f"\n{len(P)} pages written, {n} in sitemap.xml, "
+          f"{r} redirects in _redirects, {m} entries in llms.txt")
