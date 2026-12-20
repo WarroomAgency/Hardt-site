@@ -390,6 +390,19 @@ because the circulating versions are wrong in specific, checkable ways:
 The dollar thresholds are the ones most likely to go stale: re-check them at
 each quarterly refresh, and in full on 1 April 2028.
 
+### Entity consolidation
+
+`SAME_AS` in `tools/build.py` feeds `sameAs` on both Organization and
+LocalBusiness. It holds the Google Business Profile (by Maps CID) and
+@hardtrealestate, both verified against the live panel in December 2026.
+**Only add a URL you have actually opened.** A wrong `sameAs` makes
+disambiguation worse, and this brand already shares the SERP with unrelated
+Hardt brokerages in Texas and Nebraska.
+
+The Business Profile is the other half of this and is **not** in the repo. Its
+description still named San Bernardino as of 20 Dec 2026 — see
+`BUILD-NOTES.md`. Site and profile must agree or neither ranks cleanly.
+
 ### Internal linking
 
 A page nobody links to is a page nobody finds, and this site had several.

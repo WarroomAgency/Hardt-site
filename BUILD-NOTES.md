@@ -227,3 +227,51 @@ Still open:
 - Three of the six explainers came in at 835-885 words against a 900-1,300
   target. They are dense rather than short, but there is room to extend them
   with genuinely new material if the cluster proves itself.
+
+
+---
+
+## December 2026 — what the Google knowledge panel showed
+
+Read from the live panel for "HARDT Real Estate" on 20 Dec 2026
+(Knowledge Graph id `/g/11yrwnwx44`). The profile is real and already on the
+Sacramento number. Two things on it are wrong or stale, and neither can be
+fixed from this repo.
+
+**1. The GBP description still names San Bernardino County.** It reads
+"Sacramento, San Joaquin, San Bernardino and Kern counties". San Bernardino
+was retired in the December pivot. The site, the schema and `llms.txt` all say
+Sacramento, San Joaquin and Kern. Google is being told something different by
+the business itself, which undercuts the entity work. **Peter or Michael must
+edit this in the Business Profile.**
+
+**2. Google is still serving the pre-pivot titles.** Search results read
+"HARDT: Sell Your House As-Is in Southern California" and "Get Your Cash Offer
+| HARDT Southern California". The pages themselves are correct; Google has not
+recrawled. Request indexing in Search Console for `/`, `/contact/`,
+`/areas/` and `/inherited-house/` rather than waiting.
+
+**3. The brand competes with unrelated Hardts.** Of the first ten results,
+seven are other businesses: Hardt Realty in Castroville and Dallas TX, David
+Hardt at Compass Austin, Gary Hardt on Zillow in Nebraska. This is the exact
+problem `sameAs` addresses, now added for the GBP and @hardtrealestate.
+
+**4. Google has modelled HARDT as a brokerage.** "People also search for"
+returns *Hardt real estate listings*, *for sale*, *rentals* — all three
+describe a company with inventory, which HARDT is not. The probate cluster and
+the Organization description are the long-term correction.
+
+**5. There is one Google review, rated 5.0.** This matters for the standing
+rule in CLAUDE.md: no testimonials until they exist on a platform where they
+can be verified. One now does. The rule was written to block unverifiable
+claims, not to block a real review forever, but a single review is thin and
+publishing a rating invites `AggregateRating` markup, which has its own FTC and
+Google exposure. **Michael's call.** Nothing has been published either way, and
+`llms.txt` now states only that this site publishes no ratings of its own.
+
+**6. The GBP category is "Real estate consultant".** Worth a look. Every page
+footer states HARDT is not a brokerage and does not represent buyers or
+sellers, and the foreclosure pages are written against Civil Code §§1695 and
+2945, which regulate *foreclosure consultants*. The category is Google
+taxonomy rather than a legal claim, so this is a flag for Blair's read rather
+than a defect.
