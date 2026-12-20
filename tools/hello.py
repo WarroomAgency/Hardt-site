@@ -96,7 +96,7 @@ def bottom(serif):
 
 HELLO = dict(
     url="/hello/", noindex=True,
-    title="What Can We Help You With? | HARDT Southern California",
+    title="What Can We Help You With? | HARDT Northern California",
     desc=("You scanned a HARDT sign. Sell a house, ask about the property the sign is on, "
           "call or text our team directly, or see how we work. One tap, no pressure."),
     og=og_img("og-hello"), ogalt="HARDT. What can we help you with?",
@@ -179,7 +179,7 @@ HELLO = dict(
 
 HELLO_THANKS = dict(
     url="/hello/thanks/", noindex=True,
-    title="Thanks, We've Got Your Question | HARDT Southern California",
+    title="Thanks, We've Got Your Question | HARDT Northern California",
     desc=("Your question about the property is in. We usually reply within 15 minutes between "
           "8am and 6pm, Monday to Saturday, and first thing next morning otherwise."),
     og=og_img("og-hello"), ogalt="HARDT. What can we help you with?",

@@ -11,10 +11,16 @@ Companion docs: `BUILD-NOTES.md` (placeholders + blockers).
 
 ## What this is
 
-Peter buys houses as-is, as a principal, across four Southern California
+Peter buys houses as-is, as a principal, across three Northern California
 counties. He does not broker, does not represent anyone, and does not assign
 contracts. The site's job is to rank locally, earn a call from someone having a
 bad year, and read as a person rather than a lead-gen funnel.
+
+**Probate leads the brand** (Michael, Dec 2026). Peter relocated to Northern
+California and the site was repositioned around inherited and probate property.
+The homepage, hero, meta and share cards all lead with probate; the other three
+service lines (as-is, foreclosure, rentals) stay live underneath for people who
+arrive with a different situation, but nothing points at them first.
 
 Stack is deliberately plain: hand-written HTML, one stylesheet, no framework, no
 build step. Netlify serves the repo root. Do not add a bundler, a CSS framework,
@@ -32,7 +38,7 @@ a bug, not a style preference.
 
 - **Never publish a number that isn't verified.** Peter's intake contained
   conflicting figures (see `BUILD-NOTES.md`). Until they're reconciled, the only
-  claims allowed are: *Since 2021*, *Four counties*, *~14 days*, *No assignments*.
+  claims allowed are: *Since 2021*, *Three counties*, *~14 days*, *No assignments*.
 - **No testimonials or reviews** until they exist on a platform where they can be
   verified, with attribution. FTC endorsement rules apply.
 - **Stock photography: free stock only (Pexels/Unsplash), hand-picked, licence
@@ -141,7 +147,7 @@ Every page needs, without exception:
 
 ### County × service matrix pages
 
-The ranking engine, and the easiest thing to get wrong. Sixteen pages at
+The ranking engine, and the easiest thing to get wrong. Twelve pages at
 `/{county}/{service}/`.
 
 **The 40% rule:** at least 40% of each page must be unique to that county and
@@ -152,9 +158,10 @@ separates this from the doorway-page farms Google filters.
 Unique material per county: recorder's office and recording turnaround, Superior
 Court probate division and typical wait, documentary transfer tax including city
 add-ons, trustee-sale timeline, permit department reality for unpermitted
-additions, dominant housing stock and era, local deal-killers (well and septic in
-the High Desert, Mello-Roos and solar/PACE liens in southwest Riverside, coastal
-permits and ADU potential in San Diego, ag-adjacent parcels and water in Kern).
+additions, dominant housing stock and era, local deal-killers (Natomas Basin flood
+designation and parcel-by-parcel flood determinations in Sacramento, Delta levee
+designation, peat subsidence and well/septic certification in San Joaquin,
+ag-adjacent parcels and SGMA groundwater in Kern).
 
 Every market figure gets a source and a date, and is refreshed quarterly.
 
@@ -187,11 +194,15 @@ python3 -m http.server 8100 &
 
 Do not invent these. They come from Peter's intake.
 
-**Counties and cities.** San Diego (San Diego, Chula Vista, Escondido, El Cajon,
-La Mesa, Santee, Lemon Grove, National City, Ramona) · Riverside (Riverside,
-Temecula, Murrieta, Perris) · San Bernardino (San Bernardino, Fontana, Rancho
-Cucamonga, Redlands, Highland) · Kern (Bakersfield, Shafter, Wasco, Tehachapi,
-Ridgecrest).
+**Counties and cities.** Sacramento (Sacramento, Elk Grove, Citrus Heights,
+Rancho Cordova, Folsom, Galt, Carmichael, Fair Oaks, Orangevale) · San Joaquin
+(Stockton, Lodi, Tracy, Manteca, Lathrop, Ripon, Escalon) · Kern (Bakersfield,
+Shafter, Wasco, Tehachapi, Ridgecrest).
+
+The three Southern California counties retired in December 2026 (San Diego,
+Riverside, San Bernardino) still have 301s in `_redirects`, generated from a
+`retired` list in `tools/pages.py`. Do not delete those: the URLs were
+indexed.
 
 **Won't buy:** under $100k · under ~50% equity · subject-to with no equity ·
 vacant land · commercial · timeshares · anything where title can't be cleared.
@@ -201,14 +212,15 @@ and water damage, inherited and probate, pre-foreclosure and NOD, liens and titl
 problems, tenant-occupied, houses full of contents.
 
 **Operations.** Do not publish where Peter is based, or name any city as his
-location — the site speaks in counties only. El Cajon may appear as a city he
+location — the site speaks in counties only. A city may appear as somewhere he
 *buys in*, never as a base. Subcontracts all renovation. ~14 days to close.
 Responds within 15 minutes, 8am–6pm. Handles ~50 web leads/month. Every lead goes
 to Peter directly — no call centre, no assistant screening.
 
 **Kern has no map presence.** Google caps a service area at roughly a two-hour
 drive from where he actually operates, and Bakersfield is well beyond that.
-Kern is covered by the website only.
+Kern is covered by the website only, and it is now the *southern* end of the
+territory rather than the northern one.
 Do not write copy implying a Bakersfield office.
 
 ---
@@ -243,25 +255,32 @@ keep working with JS disabled.
 
 ## State
 
-Built: 40 pages — the original 18, plus the sixteen county×service matrix
+Built: 39 pages — the original 18, plus the twelve county×service matrix
 pages, a Resources hub with four explainers, and the honest-math calculator
 (`/resources/cash-offer-vs-listing/`, progressive enhancement in `site.js`).
 The county research layer lives in `tools/research.py` — every figure has a
 source URL and a check date (**refresh quarterly**; a refresh is an edit
 there plus a re-run, not a copy hunt). Matrix copy lives in
-`tools/matrix.py`; each page is 1,100+ words and ≥75% unique vs its
-siblings (the 40% rule, measured, with margin). `sitemap.xml` is now
+`tools/matrix.py`; each page is 1,100+ words and ≥50% unique vs its
+siblings, measured as 8-word phrase overlap (the 40% rule, with margin).
+Measure phrasing, not vocabulary: a shared-word-set metric says every page
+fails and is wrong. `sitemap.xml` is now
 generated by `tools/pages.py` from the page list — never hand-edit it.
 
-Photography: hero + four county slots carry hand-picked Pexels photos
-(sources and licence notes in `photos-in/SOURCES.md`). Portrait,
+Photography: hero carries a hand-picked Pexels photo, as does the Kern county
+slot (sources and licence notes in `photos-in/SOURCES.md`). **Sacramento and
+San Joaquin have no county photo yet** and fall back to the generated SVG with
+the honest "Illustration" badge. Do not reuse a Southern California street for
+them. Portrait,
 before/after and project slots remain illustrations pending Peter's photos.
 Favicons and the og-home social card are real (og-home.jpg is generated in
 brand type from the package fonts).
 
 Blocking (all on Peter — see CLIENT-ACTIONS.md for the chase email):
-reconciled numbers, LA County yes/no, hours conflict, DBA filing + Blair's
-legal read, his project photos. Ops: Netlify form notifications + the
+reconciled numbers, hours conflict, DBA filing + Blair's legal read, his
+project photos. All five project photos are Southern California work
+(Bakersfield and Lancaster); a Northern California repositioning has no local
+photography behind it yet. Ops: Netlify form notifications + the
 RESimpli hop are documented in CLIENT-ACTIONS.md and not yet set up.
 
 **`/hello/` — job-site sign QR landing** (Oct 2026). Content in
@@ -271,3 +290,47 @@ RESimpli hop are documented in CLIENT-ACTIONS.md and not yet set up.
 it matches the printed sign. Own Netlify form `property-inquiry` →
 `/hello/thanks/`; enable its notifications in the Netlify UI. GA4 event
 `hello_choice` records which option a scanner picks.
+
+
+---
+
+## December 2026 — the Northern California / probate pivot
+
+Peter relocated north. In one pass: San Diego, Riverside and San Bernardino were
+retired; Sacramento and San Joaquin were added; Kern stayed. The phone moved to
+the Sacramento number **(279) 205-3490**. The brand was repositioned around
+probate.
+
+Research for the two new counties was read from primary sources and is in
+`tools/research.py` (checked December 2026). The facts that earn those pages:
+
+- **Sacramento probate is not downtown.** It is heard at the William R. Ridgeway
+  Family Relations Courthouse; records and kiosks are Room 214, photo ID
+  required. The court publishes *probate notes* listing a petition's defects
+  before the hearing, and trust/estate filings from Feb 2007 are on the portal.
+- **Sacramento transfer tax has a city/county split.** $1.10 per $1,000
+  countywide, plus $2.75 per $1,000 inside city limits (City Code §3.16.020),
+  collected at recording. $3.85 vs $1.10 across a line on a map.
+- **Natomas Basin carries an A99 flood designation** (since June 2015). Owners
+  with a federally-backed mortgage still need flood insurance because the levee
+  work is unfinished, and it is set parcel by parcel.
+- **San Joaquin's probate court says it is backlogged.** Its own page asks that
+  filings with a court date inside 30 days be brought in person rather than
+  e-filed, and asks people not to call to chase pending e-filings.
+- **San Joaquin transfer tax**: $0.55 per $500 county (R&T 11911), plus
+  Stockton's $0.275 per $500 (Muni Code §3.20.020, voter-adopted 1998). An old
+  $3.00-per-$1,000 figure still circulates; that was a superseded charter
+  ordinance. Do not publish it.
+- **Stockton deeds are fussy.** The transfer tax declaration must be inside the
+  body of the deed, signed by the grantor, naming the city or "unincorporated",
+  and an exemption needs its R&T code on the face plus an affidavit at the
+  counter.
+
+Still Southern California and needing a decision:
+
+- `/hello/` shows the printed sign number **(661) 493-9127**, a Bakersfield
+  area code, because it matches physical job-site signs. If those signs are gone
+  or being reprinted, change it in `tools/hello.py`.
+- `HANDOFF.md`, `COMPETITOR-NOTES.md` and `PHOTO-BRIEF.md` still describe the
+  original Southern California brief and competitor set. They are historical
+  records of that engagement, not current instructions.

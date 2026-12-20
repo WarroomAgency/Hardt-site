@@ -160,7 +160,7 @@ def shadow(x, base, w, skew=.5, op=.10):
             f'{x+w+w*skew:.0f},{base+w*.16:.0f} {x+w*skew:.0f},{base+w*.16:.0f}" fill="{INK}" opacity="{op}"/>')
 
 
-def street(w, h, seed, rows=3, dusk=False, mono=False):
+def street(w, h, seed, rows=3, dusk=False, mono=False, palms=True):
     """A whole scene: sky, sun, hills, a row of houses, planting, shadows."""
     r = random.Random(seed)
     hi, lo = ("#3A342C", "#241F1A") if dusk else (SKY_HI, SKY_LO)
@@ -188,7 +188,7 @@ def street(w, h, seed, rows=3, dusk=False, mono=False):
         maker = ranch_house if i % 2 else gable_house
         g.append(shadow(x, base, bw, .42, .09))
         g.append(maker(x, base, bw, hh, int(x) * 7 + seed, lit_bias=.8 if dusk else .3))
-        if r.random() < .5:
+        if palms and r.random() < .5:
             g.append(palm(x + bw * r.uniform(1.0, 1.1), base, h * r.uniform(.26, .40), int(x) + seed))
         g.append(shrub(x + bw * r.uniform(.05, .3), base, w * .05, int(x) + seed + 3))
         x += bw * r.uniform(1.16, 1.34)
@@ -222,8 +222,9 @@ files["before.svg"] = street(1200, 800, 91, mono=True)
 files["after.svg"] = street(1200, 800, 91)
 
 # county banners
-for slug, seed in [("san-diego", 101), ("riverside", 202), ("san-bernardino", 303), ("kern", 404)]:
-    files[f"county-{slug}.svg"] = street(1400, 640, seed)
+for slug, seed in [("sacramento", 101), ("san-joaquin", 202), ("kern", 404)]:
+    # Palms read as Southern California. The two valley counties go without.
+    files[f"county-{slug}.svg"] = street(1400, 640, seed, palms=(slug == "kern"))
 
 # founder portrait slot — a dusk street at portrait crop, mark held quietly
 _pt = street(900, 1150, 12, dusk=True)

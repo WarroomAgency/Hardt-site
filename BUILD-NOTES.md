@@ -158,3 +158,38 @@ DNS cutover or temporarily trim the nav.
    block
 6. **County research** — recorder, probate court, transfer tax, housing stock per
    county. This is what keeps the matrix pages off the doorway-page pile
+
+---
+
+## December 2026 — Northern California / probate pivot
+
+Peter relocated north. Counties are now **Sacramento, San Joaquin and Kern**;
+San Diego, Riverside and San Bernardino are retired (301s in `_redirects`).
+Phone is the Sacramento number **(279) 205-3490**. The brand leads with probate;
+the other three service lines stay live underneath.
+
+Open items created by the move:
+
+- **No county photography for Sacramento or San Joaquin.** Both slots fall back
+  to the generated SVG with the "Illustration" badge. They need two hand-picked
+  free-stock Northern California residential streets (Pexels/Unsplash), licence
+  logged in `photos-in/SOURCES.md`. Do not reuse the retired SoCal street
+  photos; the hero photo is also SoCal-sourced and should be reviewed.
+- **All five project photos are Southern California work** (Bakersfield,
+  Lancaster). They are still Peter's own work and still show the standard, but
+  there is no Northern California job on the site yet.
+- **`/hello/` still shows the printed sign number (661) 493-9127**, a
+  Bakersfield area code, deliberately matching physical job-site signs. If the
+  signs are gone or being reprinted, update `tools/hello.py`.
+- **Google Business Profile / citations** carry the old 619 number if any were
+  built. The site is now the only place the 279 number appears.
+- **Stockton city transfer tax**: current rate is $0.275 per $500 under Muni
+  Code §3.20.020. An older $3.00-per-$1,000 figure circulates widely; it is a
+  superseded charter ordinance. Do not publish it.
+- **Relocation-assistance amounts under Sacramento City Code ch. 5.156 are not
+  verified.** The copy deliberately carries no figure. Verify before adding one.
+
+Pre-existing, not introduced by this pivot: several pages carry no serif line
+(`what-we-buy`, `terms`, the matrix set) against CLAUDE.md's one-per-page rule,
+and `privacy` / `terms` / `accessibility` / `thank-you` have short titles and
+meta descriptions.

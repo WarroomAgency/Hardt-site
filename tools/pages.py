@@ -103,8 +103,8 @@ _HOME_EXTRA = """<section class="band paper">
 <section class="band">
   <div class="shell">
     <p class="eyebrow" data-reveal>Where we buy</p>
-    <h2 class="h-sect" data-reveal>Four counties, and we drive to all of them.</h2>
-    <p class="lede" data-reveal>Boots on the ground from the border to Bakersfield, and we do the walkthrough in person in every one of them.</p>
+    <h2 class="h-sect" data-reveal>Three counties, and we drive to all of them.</h2>
+    <p class="lede" data-reveal>Boots on the ground from the capital region down the valley, and we do the walkthrough in person in every one of them.</p>
     <div class="grid grid--4" style="margin-top:42px">
       {"".join(f'''<a class="county" href="/{s}/" data-reveal data-reveal-delay="{i*70}" style="padding:0;overflow:hidden">
         {pic(f"county-{img}", f"A residential street in {n}", "media media--4x3", w=1000, h=750)}
@@ -118,15 +118,15 @@ _HOME_EXTRA = """<section class="band paper">
 HOME_EXTRA = _HOME_EXTRA if SHOW_HOME_EXTRA else ""
 
 P.append(dict(
-    url="/", title="Sell Your House As-Is in Southern California | HARDT",
-    desc="Founder-led home buying across San Diego, Riverside, San Bernardino and Kern counties. We don't assign contracts. One walkthrough, one honest number.",
+    url="/", title="Sell an Inherited House in Northern California | HARDT",
+    desc="We buy inherited and probate houses across Sacramento, San Joaquin and Kern counties. As-is, contents included, on the court's timeline not ours.",
     body=f"""
 <section class="hero hero--art hero--banner" data-hero>
   <div class="hero__bg">{hero_img()}</div>
   <div class="shell">
-    <p class="eyebrow">San&nbsp;Diego &middot; Riverside &middot; San&nbsp;Bernardino &middot; Kern</p>
-    <h1 class="h-hero">Sell your house as&#8209;is, anywhere in Southern California.</h1>
-    <p class="hero__promise">One walkthrough. One honest number. And every option on the table, including the ones that don&rsquo;t involve us.</p>
+    <p class="eyebrow">Sacramento &middot; San&nbsp;Joaquin &middot; Kern</p>
+    <h1 class="h-hero">Sell an inherited house, anywhere in Northern California.</h1>
+    <p class="hero__promise">Probate takes as long as it takes. One walkthrough, one honest number, and we work to the court&rsquo;s calendar rather than against it.</p>
     <div class="btnrow"><a class="btn btn--ghost" href="#offer">Skip ahead and get my offer</a></div>
   </div>
 </section>
@@ -135,10 +135,10 @@ P.append(dict(
   <div class="shell">
     <p class="eyebrow" data-reveal>What we handle</p>
     <h2 class="h-sect" data-reveal>When a house becomes a problem, everyone shows up with an offer. Nobody shows up with a conversation.</h2>
-    <p class="lede" data-reveal>Four situations we deal with constantly. If yours isn&rsquo;t here, call anyway. It probably still has a way forward.</p>
+    <p class="lede" data-reveal>Inherited property is most of what we do. These are the others, and if yours isn&rsquo;t here, call anyway. It probably still has a way forward.</p>
     <div class="grid grid--4" style="margin-top:46px">
-      <a class="card" href="/sell-my-house-fast/" data-reveal><h3 class="h-card">The house needs work</h3><p>Deferred maintenance, a failed inspection, damage you&rsquo;d rather not pay to fix. As&#8209;is means as&#8209;is.</p><span class="card__link">Selling as-is</span></a>
-      <a class="card" href="/inherited-house/" data-reveal data-reveal-delay="80"><h3 class="h-card">You inherited it</h3><p>Probate, siblings, and a house that can come with everything still in it. We&rsquo;ll carry the heavy part.</p><span class="card__link">Inherited &amp; probate</span></a>
+      <a class="card" href="/inherited-house/" data-reveal><h3 class="h-card">You inherited it</h3><p>Probate, siblings, and a house that can come with everything still in it. We&rsquo;ll carry the heavy part.</p><span class="card__link">Inherited &amp; probate</span></a>
+      <a class="card" href="/sell-my-house-fast/" data-reveal data-reveal-delay="80"><h3 class="h-card">The house needs work</h3><p>Deferred maintenance, a failed inspection, damage you&rsquo;d rather not pay to fix. As&#8209;is means as&#8209;is.</p><span class="card__link">Selling as-is</span></a>
       <a class="card" href="/stop-foreclosure/" data-reveal data-reveal-delay="160"><h3 class="h-card">You&rsquo;re behind on payments</h3><p>A Notice of Default isn&rsquo;t the end of the road. There are more options than most people are told.</p><span class="card__link">Foreclosure &amp; liens</span></a>
       <a class="card" href="/sell-rental-property/" data-reveal data-reveal-delay="240"><h3 class="h-card">You&rsquo;re done being a landlord</h3><p>Tenants in place is fine. Truly. Occupied, mid&#8209;lease, deferred maintenance and all.</p><span class="card__link">Selling a rental</span></a>
     </div>
@@ -183,8 +183,8 @@ P.append(dict(
   </div>
   <div class="shell" style="margin-top:clamp(40px,5vw,60px)">
     <div class="trust trust--band" data-reveal>
-      <div class="trust__i"><span class="trust__k">Since 2021</span><span class="trust__v">Buying and renovating across Southern California</span></div>
-      <div class="trust__i"><span class="trust__k">Four counties</span><span class="trust__v">San Diego, Riverside, San Bernardino and Kern</span></div>
+      <div class="trust__i"><span class="trust__k">Since 2021</span><span class="trust__v">Buying and renovating across Northern California</span></div>
+      <div class="trust__i"><span class="trust__k">Three counties</span><span class="trust__v">Sacramento, San Joaquin and Kern</span></div>
       <div class="trust__i"><span class="trust__k">~14 days</span><span class="trust__v">Typical time from first call to close</span></div>
       <div class="trust__i"><span class="trust__k">No assignments</span><span class="trust__v">We don&rsquo;t sell your contract to somebody else</span></div>
     </div>
@@ -218,7 +218,7 @@ P.append(dict(
       <p class="eyebrow" data-reveal>Who you&rsquo;re dealing with</p>
       <h2 class="h-sect" data-reveal>Founder&#8209;led, with a team behind every deal.</h2>
       <p data-reveal style="margin-top:22px">HARDT was founded on a simple belief: homeowners in difficult situations deserve to be treated with respect, not pressure. Peter Eberhardt started the company after watching too many wholesalers take advantage of sellers already navigating foreclosure or probate, treating people as transactions instead of partners in a fair deal.</p>
-      <p data-reveal>A competitive BMX racer before he was an investor, he bought his first property at twenty-two and has been renovating houses across these four counties since. His eyes are on every house, with a team behind him that gets it done.</p>
+      <p data-reveal>A competitive BMX racer before he was an investor, he bought his first property at twenty-two and has been renovating houses across these counties since. His eyes are on every house, with a team behind him that gets it done.</p>
       <div class="btnrow"><a class="btn btn--ghost" href="/about/">About us</a></div>
     </div>
     <div data-reveal>{pic("portrait","Peter Eberhardt, founder of HARDT","media media--4x5",tag="Portrait to be shot",w=900,h=1150)}</div>
@@ -315,7 +315,7 @@ P.append(dict(
     url="/what-we-buy/", active="/what-we-buy/",
     trail=[("/what-we-buy/", "What we buy")],
     title="What We Buy, and What We Don't | HARDT",
-    desc="Single and multi-family up to about $1.2M, in any condition, across four Southern California counties. Our buying criteria, published in full.",
+    desc="Single and multi-family up to about $1.2M, in any condition, across three Northern California counties. Our buying criteria, published in full.",
     body=f"""
 <section class="band band--tight">
   <div class="shell">
@@ -379,14 +379,14 @@ P.append(dict(
 P.append(dict(
     url="/areas/", active="/areas/",
     trail=[("/areas/", "Where we buy")],
-    title="Where We Buy: Four Southern California Counties | HARDT",
-    desc="HARDT buys houses across San Diego, Riverside, San Bernardino and Kern counties, from the border up to Bakersfield, with every walkthrough done in person.",
+    title="Where We Buy: Three Northern California Counties | HARDT",
+    desc="HARDT buys houses across Sacramento, San Joaquin and Kern counties, from the capital region down the valley, with every walkthrough done in person.",
     body=f"""
 <section class="band band--tight">
   <div class="shell">
     <p class="eyebrow" data-reveal>Where we buy</p>
-    <h1 class="h-sect" data-reveal>Four counties, and we drive to all of them.</h1>
-    <p class="lede" data-reveal>We&rsquo;ll drive about four hours for a walkthrough, which covers everything from the border up to Bakersfield.</p>
+    <h1 class="h-sect" data-reveal>Three counties, and we drive to all of them.</h1>
+    <p class="lede" data-reveal>We&rsquo;ll drive about four hours for a walkthrough, which covers everything from Sacramento down the valley to Bakersfield.</p>
   </div>
 </section>
 
@@ -416,8 +416,8 @@ P.append(dict(
 P.append(dict(
     url="/about/", active="/about/",
     trail=[("/about/", "About us")],
-    title="About Us: The Team Behind HARDT | Southern California",
-    desc="HARDT is a founder-led team that buys, renovates and rebuilds houses across Southern California, and refuses to take advantage of people having a hard year.",
+    title="About Us: The Team Behind HARDT | Northern California",
+    desc="HARDT is a founder-led team that buys, renovates and rebuilds houses across Northern California, and refuses to take advantage of people having a hard year.",
     body=f"""
 <section class="band band--tight">
   <div class="shell split">
@@ -456,7 +456,7 @@ P.append(dict(
   <div class="shell shell--narrow">
     <p class="h-kicker" data-reveal>Why HARDT exists</p>
     <p data-reveal style="margin-top:14px">HARDT was founded on a simple belief: homeowners in difficult situations deserve to be treated with respect, not pressure. Peter Eberhardt started the company after watching too many wholesalers take advantage of sellers who were already navigating foreclosure, probate, or other hard circumstances, treating people as transactions instead of partners in a fair deal. He believed real estate investing could be done differently, and built HARDT to prove it.</p>
-    <p data-reveal>Peter&rsquo;s path here wasn&rsquo;t conventional. Raised in the mountains of Northern California, he spent his early twenties as a competitive BMX racer, funding his training by driving for Uber and eventually buying his first property, a condo, at twenty-two. That same discipline carried into real estate: a fourplex at twenty-six, then a shift into house flipping across Kern, San Bernardino, Riverside and San Diego counties.</p>
+    <p data-reveal>Peter&rsquo;s path here wasn&rsquo;t conventional. Raised in the mountains of Northern California, he spent his early twenties as a competitive BMX racer, funding his training by driving for Uber and eventually buying his first property, a condo, at twenty-two. That same discipline carried into real estate: a fourplex at twenty-six, then a shift into house flipping, built up over several years in Kern County and now centred on the capital region.</p>
     <p data-reveal>What started as a way to build his own future became a mission to do the same for others. Today, Peter leads HARDT with the same principle that got him here: quiet confidence, real respect, and deals structured so that homeowners, investors and the community all come out ahead.</p>
     <p class="serif" style="font-size:1.4rem;color:var(--bronze-ink);margin-top:32px" data-reveal>Every situation has a way forward.</p>
   </div>
@@ -480,7 +480,7 @@ P.append(dict(
   <div class="shell shell--narrow">
     <p class="eyebrow" data-reveal>The business</p>
     <h2 class="h-sect" data-reveal>Plainly stated.</h2>
-    <p data-reveal style="margin-top:22px">HARDT is a d/b/a of Fluid Developments LLC, operating across San Diego, Riverside, San Bernardino and Kern counties since 2021. We buy houses with our own money, renovate them using local subcontractors, and put them back into use.</p>
+    <p data-reveal style="margin-top:22px">HARDT is a d/b/a of Fluid Developments LLC, operating across Sacramento, San Joaquin and Kern counties. We buy houses with our own money, renovate them using local subcontractors, and put them back into use.</p>
     <p data-reveal>We buy as a principal for our own account. We are not a licensed real estate brokerage, we don&rsquo;t represent buyers or sellers, and we don&rsquo;t give legal, tax or financial advice. When you need that kind of advice (in a probate or a foreclosure you often do), we&rsquo;ll tell you to go get it.</p>
   </div>
 </section>
@@ -492,7 +492,7 @@ P.append(dict(
 P.append(dict(
     url="/contact/", active="/contact/",
     trail=[("/contact/", "Contact")],
-    title="Get Your Cash Offer | HARDT Southern California",
+    title="Get Your Cash Offer | HARDT Northern California",
     desc="Three questions and we'll be in touch, usually within 15 minutes between 8am and 6pm. No obligation, no pressure, and nobody else gets your information.",
     body=f"""
 <section class="band dark" id="offer">
@@ -562,7 +562,7 @@ P.append(dict(
       <div><p class="h-kicker">Email</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="small">Fine for documents and photos.</p></div>
       <div><p class="h-kicker">Hours</p><p>Monday&ndash;Saturday, 8am&ndash;6pm</p><p class="small">Outside those hours we&rsquo;ll reply first thing the next morning.</p></div>
     </div>
-    <p class="small" style="margin-top:28px">HARDT &middot; a d/b/a of Fluid Developments LLC. We buy across San Diego, Riverside, San Bernardino and Kern counties.</p>
+    <p class="small" style="margin-top:28px">HARDT &middot; a d/b/a of Fluid Developments LLC. We buy across Sacramento, San Joaquin and Kern counties.</p>
   </div>
 </section>
 """))
@@ -571,7 +571,7 @@ P.append(dict(
 SVC = {
  "sell-my-house-fast": dict(
    h1="Sell your house as&#8209;is, in any condition.",
-   title="Sell Your House Fast As-Is in Southern California | HARDT",
+   title="Sell Your House Fast As-Is in Northern California | HARDT",
    desc="Sell a house that needs work, without repairs, showings or commissions. One walkthrough, one number with the math shown, and a closing date you choose.",
    lede="Deferred maintenance, a failed inspection, damage you don't want to pay to fix. None of it disqualifies a house here.",
    body_intro="<p>The most common reason people call is simple: the house needs more work than they want to take on. Sometimes that's a roof and a kitchen. Sometimes it's a house that's been empty three years and everything in it has failed at once.</p><p>You don't need to fix any of it. We price the house as it stands today, and the work becomes our problem.</p>",
@@ -586,7 +586,7 @@ SVC = {
  "inherited-house": dict(
    h1="You inherited a house. Now what?",
    title="Selling an Inherited House in California | HARDT",
-   desc="Probate-fluent, patient, and willing to carry the heavy part, contents included. Sell an inherited house in Southern California without repairs or showings.",
+   desc="Probate-fluent, patient, and willing to carry the heavy part, contents included. Sell an inherited house in Northern California without repairs or showings.",
    lede="Probate, siblings, and a house that can come with everything still in it. This is the situation we're asked about most, and the one people are least prepared for.",
    body_intro="<p>Inheriting a house usually arrives alongside a death, which means the paperwork lands at the worst possible time. Most people have never been through probate and don't know what they're allowed to do or when.</p><p>We deal with this constantly. There's rarely a rush from our side, and we're comfortable waiting for the court where waiting is what's needed.</p>",
    points=["Property still going through probate",
@@ -599,7 +599,7 @@ SVC = {
         ("There are four of us and we don't agree. Can you help?","<p>We can be patient and we can put the same clear number in front of everyone, which sometimes helps. What we can't do is mediate, and if the disagreement is serious, that's a job for an attorney.</p>")]),
  "stop-foreclosure": dict(
    h1="A Notice of Default isn&rsquo;t the end of the road.",
-   title="Facing Foreclosure in Southern California? | HARDT",
+   title="Facing Foreclosure in Northern California? | HARDT",
    desc="Understand the California trustee-sale timeline and every option open to you, including those that don't involve selling. Straight information, no pressure.",
    lede="If you're behind on payments, the most valuable thing you can have right now is accurate information about your options, not another offer.",
    body_intro="<p>People in this situation usually get a stack of letters and a lot of pressure. What they rarely get is a plain explanation of how the process actually works and how much time is genuinely left.</p><p>So that's what this conversation is. Sometimes the answer is a reinstatement, a loan modification, or a short sale with your lender. Sometimes it's selling before the sale date. Occasionally it's letting it go, and if that's genuinely your best outcome, we'll say so.</p>",
@@ -615,7 +615,7 @@ SVC = {
  "sell-rental-property": dict(
    h1="Tenants in place is fine. Truly.",
    title="Sell a Rental Property With Tenants in Place | HARDT",
-   desc="Sell a tenant-occupied rental in Southern California as-is: mid-lease, Section 8, deferred maintenance and all. No showings, no evictions, no repairs.",
+   desc="Sell a tenant-occupied rental in Northern California as-is: mid-lease, Section 8, deferred maintenance and all. No showings, no evictions, no repairs.",
    lede="Most buyers want the property vacant, cleaned and repaired. That means evicting someone, and it means months of work before you can even list.",
    body_intro="<p>The usual advice to a landlord who wants out is to get the tenant out first. That's slow, expensive, and hard on somebody who probably hasn't done anything wrong.</p><p>We buy occupied. The tenancy transfers with the property, and in many cases the tenant simply stays, which is better for everyone and considerably faster for you.</p>",
    points=["Tenants mid-lease or month-to-month",
@@ -682,7 +682,7 @@ for slug, label, longname in SERVICES:
 <section class="band paper">
   <div class="shell">
     <p class="eyebrow" data-reveal>Where</p>
-    <h2 class="h-sect" data-reveal>We handle this across all four counties.</h2>
+    <h2 class="h-sect" data-reveal>We handle this across all three counties.</h2>
     <p style="margin-top:20px" data-reveal>{counties}</p>
     <p class="eyebrow" style="margin-top:48px" data-reveal>Other situations</p>
     <div class="grid grid--3" style="margin-top:16px">{others}</div>
@@ -694,18 +694,15 @@ for slug, label, longname in SERVICES:
 
 # ══════════════════════════════════════════════ COUNTIES
 CTY = {
- "san-diego-county": ("our home county",
-   "San Diego County is the heart of where we work. Anything here is a short drive and usually a same-week walkthrough.",
-   "Coastal North County, the inland valleys and the East County foothills are three different housing markets wearing one county's name. A 1950s East County ranch and a 1990s Chula Vista tract house need completely different work, and the number reflects that."),
- "riverside-county": ("the corridor",
-   "Riverside County runs from the Inland Empire down through the Temecula Valley, and we cover the western and southwestern side of it.",
-   "Newer subdivisions here often carry Mello-Roos assessments and solar or PACE liens attached to the property rather than the owner. Those don't stop a sale, but they have to be found early. They're a common reason a deal falls apart late with another buyer."),
- "san-bernardino-county": ("the inland empire",
-   "From the older neighbourhoods of San Bernardino and Redlands out through Fontana, Rancho Cucamonga and Highland.",
-   "The housing stock varies enormously by decade here, which matters for what's behind the walls: galvanised plumbing, aluminium wiring and panels that no longer pass inspection are all common in the older parts of the county."),
- "kern-county": ("the north end",
-   "Bakersfield and the surrounding towns are the northern end of what we cover. It's a long drive from the southern end of our territory, and we make it regularly.",
-   "Kern is where a good deal of our renovation work has been. Prices are lower than the coastal counties, which changes the arithmetic on what's worth doing to a house: a full renovation that pencils in Chula Vista may not pencil in Wasco, and vice versa."),
+ "sacramento-county": ("our home county",
+   "Sacramento County is the centre of where we work now. Anything here is a short drive and usually a same-week walkthrough.",
+   "The old annexed neighbourhoods, Land Park, Curtis Park, Tahoe Park and East Sacramento, are a different housing market from Elk Grove or Folsom, and they need completely different work. The number reflects which one you actually have. One local note worth knowing early: flood designation is set parcel by parcel here, and in the Natomas Basin a lender may still require flood insurance. It doesn't stop us. It is a common reason a financed sale stalls."),
+ "san-joaquin-county": ("down the valley",
+   "Stockton, Lodi, Tracy and Manteca are an easy run from the capital region, and we are down there regularly.",
+   "This county is several markets wearing one name: pre-war central Stockton, the post-war ranch rings, old in-town Lodi, and newer commuter tract in Tracy and Mountain House. Water is the thread that runs through all of it. Delta levee designation drives insurability, peat ground moves foundations, and the unincorporated parcels run on wells and septic. Those are the things that end conventional sales here."),
+ "kern-county": ("the south end",
+   "Bakersfield and the surrounding towns are the southern end of what we cover, and a good deal of our renovation history is there. It is a long drive now, and we still make it.",
+   "Kern is where much of our renovation work has been done. Prices are lower than the capital region, which changes the arithmetic on what is worth doing to a house: a full renovation that pencils in Sacramento may not pencil in Wasco, and the other way round."),
 }
 
 for slug, name, img, cities in COUNTIES:
@@ -819,9 +816,8 @@ for (cslug, sslug), d in M.items():
 
     # Walkthrough timing is genuinely different per county — say so.
     visit = {
-        "san-diego-county": "Usually within a day or two. This county is home.",
-        "riverside-county": "Within a few days. We batch southwest-county trips and work around your timing.",
-        "san-bernardino-county": "Within a few days, valley or High Desert. Tell us your timing and we&rsquo;ll route the trip around it.",
+        "sacramento-county": "Usually within a day or two. This county is home.",
+        "san-joaquin-county": "Within a few days. We batch valley trips and work around your timing.",
         "kern-county": "We&rsquo;re in Kern regularly. Walkthroughs usually land within the week, Ridgecrest included.",
     }[cslug]
 
@@ -1019,7 +1015,7 @@ _sit_html = "".join(
 
 P.append(dict(
     url="/situations/", trail=[("/situations/", "Situations we handle")],
-    title="Situations We Handle | HARDT Southern California",
+    title="Situations We Handle | HARDT Northern California",
     desc="Inherited, behind on payments, tenants in place, full of contents, fire damage or a divorce. Ten situations we handle, and what happens next in each.",
     og=og_img("og-situations"),
     ogalt="HARDT. However you got here, there is a way through it.",
@@ -1157,7 +1153,7 @@ LEGAL = {
  "terms": ("Terms of Use", "Terms governing use of the HARDT website, including our position as a principal buyer rather than a licensed brokerage.", f"""
 <p>By using this website you agree to these terms.</p>
 <h2 class="h-card" style="margin-top:34px">Who we are</h2>
-<p>HARDT is a d/b/a of Fluid Developments LLC, operating in Southern California. <strong>We buy property as a principal for our own account.</strong> We are not a licensed real estate brokerage, we do not represent buyers or sellers in transactions, and we do not act as agents for anyone.</p>
+<p>HARDT is a d/b/a of Fluid Developments LLC, operating in Northern California. <strong>We buy property as a principal for our own account.</strong> We are not a licensed real estate brokerage, we do not represent buyers or sellers in transactions, and we do not act as agents for anyone.</p>
 <h2 class="h-card" style="margin-top:30px">Not advice</h2>
 <p>Nothing on this site is legal, tax, financial or real estate advice. Content about probate, foreclosure, liens and title is general information and your situation will differ. Consult a qualified attorney, tax professional or HUD-approved housing counsellor about your circumstances.</p>
 <h2 class="h-card" style="margin-top:30px">No offer is made here</h2>
@@ -1373,7 +1369,7 @@ P.append(dict(
     <p>The Tenant Protection Act (Civil Code &sect;1946.2) covers most California rentals older than 15 years: after 12 months&rsquo; occupancy, terminating requires <em>just cause</em>. &ldquo;I&rsquo;m selling&rdquo; is not on the just-cause list. No-fault causes (owner move-in, withdrawal from the rental market, substantial remodel) exist but come with relocation assistance: generally one month&rsquo;s rent at the state level, and with paperwork that has to be right.</p>
 
     <h2 class="h-card" style="margin-top:30px">Local layers</h2>
-    <p>Cities can and do add stricter rules. The city of San Diego&rsquo;s 2023 Tenant Protections Ordinance, for example, tightens no-fault terminations and generally doubles relocation to two months&rsquo; rent. Always check the city&rsquo;s rules, not just the state&rsquo;s: the answer changes at municipal boundaries.</p>
+    <p>Cities can and do add stricter rules. The City of Sacramento&rsquo;s Tenant Protection Act (city code ch.&nbsp;5.156), for example, requires just cause to end a tenancy once a tenant has lived there twelve months, and covers most multi-unit buildings put up before February 1995. Stockton and Lodi rely on state law alone. Always check the city&rsquo;s rules, not just the state&rsquo;s: the answer changes at municipal boundaries.</p>
 
     <h2 class="h-card" style="margin-top:30px">Showings and entry</h2>
     <p>Entry to show the property requires proper notice: generally 24 hours, in writing, at reasonable times (Civil Code &sect;1954). Tenants don&rsquo;t have to make the place pretty, accommodate open houses, or tolerate a parade. This is a real friction of listing an occupied property on the open market, and essentially a non-issue in a direct sale with one scheduled walkthrough.</p>
@@ -1384,7 +1380,7 @@ P.append(dict(
     <h2 class="h-card" style="margin-top:30px">The two honest paths</h2>
     <p><strong>List it vacant:</strong> lawful where a no-fault ground genuinely applies, but slow and expensive once relocation, vacancy, turnover work and commissions stack up, and hard on a tenant who did nothing wrong. <strong>Sell it occupied:</strong> tenancy transfers intact, nobody is displaced, and the price reflects the building and the actual rent. Investors buy occupied buildings every day; the trick is finding one who&rsquo;ll show you the math.</p>
 
-    <p class="small" style="margin-top:34px">Sources: Civil Code &sect;&sect;1946.2 (just cause), 1954 (entry), 1950.5 (deposits) at <a href="https://leginfo.legislature.ca.gov" rel="noopener">leginfo.legislature.ca.gov</a>; City of San Diego Tenant Protections Ordinance (2023). Checked {CHECKED}. General information, not legal advice. Landlord-tenant law is fact-specific and locally variable.</p>
+    <p class="small" style="margin-top:34px">Sources: Civil Code &sect;&sect;1946.2 (just cause), 1954 (entry), 1950.5 (deposits) at <a href="https://leginfo.legislature.ca.gov" rel="noopener">leginfo.legislature.ca.gov</a>; City of Sacramento City Code ch. 5.156 (Tenant Protection Act). Checked {CHECKED}. General information, not legal advice. Landlord-tenant law is fact-specific and locally variable.</p>
   </div>
 </section>
 {cta("Done being a landlord?", "We buy occupied: mid-lease, Section 8, arrears and all. Nobody gets displaced.", href="/sell-rental-property/", label="Selling a rental")}
@@ -1514,9 +1510,24 @@ def write_redirects():
     Console sent. Rules are generated rather than hand-listed because a
     wildcard splat cannot match mid-path on Netlify.
     """
+    # Counties retired in the December 2026 move to Northern California.
+    # These URLs were indexed, so they redirect rather than 404: the county
+    # hubs to /areas/, each matrix page to its service hub.
+    retired = ["san-diego-county", "riverside-county", "san-bernardino-county"]
+
     lines = ["# Generated by tools/pages.py — do not hand-edit.",
              "# One 301 per page so /x/index.html can never rank instead of /x/.",
-             "/index.html    /    301!"]
+             "/index.html    /    301!",
+             "",
+             "# Retired Southern California counties (Dec 2026 relocation).",
+             ]
+    for c in retired:
+        for sslug, _s, _l in SERVICES:
+            lines.append(f"/{c}/{sslug}/*    /{sslug}/    301!")
+            lines.append(f"/{c}/{sslug}    /{sslug}/    301!")
+        lines.append(f"/{c}/*    /areas/    301!")
+        lines.append(f"/{c}    /areas/    301!")
+    lines.append("")
     for p in P:
         u = p["url"]
         if u != "/":

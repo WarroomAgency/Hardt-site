@@ -76,25 +76,23 @@ SITE = os.environ.get("HARDT_SITE_URL", "https://hardtrealestate.com").rstrip("/
 # faces was keeping third parties out of the way of first paint.
 GA_ID = "G-VYFJCJKCR5"
 
-PHONE_DISPLAY = "(619) 558-0369"
-PHONE_E164 = "+1-619-558-0369"
-PHONE_HREF = "tel:+16195580369"
+PHONE_DISPLAY = "(279) 205-3490"
+PHONE_E164 = "+1-279-205-3490"
+PHONE_HREF = "tel:+12792053490"
 EMAIL = "peter@hardtrealestate.com"
 
 SERVICES = [
-    ("sell-my-house-fast", "Sell as-is",          "Sell Your House As-Is"),
     ("inherited-house",    "Inherited &amp; probate", "Inherited &amp; Probate Property"),
+    ("sell-my-house-fast", "Sell as-is",          "Sell Your House As-Is"),
     ("stop-foreclosure",   "Foreclosure &amp; liens", "Foreclosure, Liens &amp; Title Problems"),
     ("sell-rental-property","Selling a rental",   "Selling a Tenant-Occupied Rental"),
 ]
 COUNTIES = [
-    ("san-diego-county",      "San Diego County",      "san-diego",
-     "San Diego, Chula Vista, Escondido, El Cajon, La Mesa, Santee, Lemon Grove, National City and Ramona"),
-    ("riverside-county",      "Riverside County",      "riverside",
-     "Riverside, Temecula, Murrieta and Perris"),
-    ("san-bernardino-county", "San Bernardino County", "san-bernardino",
-     "San Bernardino, Fontana, Rancho Cucamonga, Redlands and Highland"),
-    ("kern-county",           "Kern County",           "kern",
+    ("sacramento-county",  "Sacramento County",  "sacramento",
+     "Sacramento, Elk Grove, Citrus Heights, Rancho Cordova, Folsom, Galt, Carmichael, Fair Oaks and Orangevale"),
+    ("san-joaquin-county", "San Joaquin County", "san-joaquin",
+     "Stockton, Lodi, Tracy, Manteca, Lathrop, Ripon and Escalon"),
+    ("kern-county",        "Kern County",        "kern",
      "Bakersfield, Shafter, Wasco, Tehachapi and Ridgecrest"),
 ]
 
@@ -219,7 +217,7 @@ def footer():
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="lockup" href="/" aria-label="HARDT home">{MARK_LIGHT}<span class="lockup__hair"></span><span class="lockup__word" style="color:#F0EBE4;font-size:17px">HARDT</span></a>
-        <p style="margin-top:16px;max-width:30ch">Founder&#8209;led home buying across San Diego, Riverside, San Bernardino and Kern counties.</p>
+        <p style="margin-top:16px;max-width:30ch">Probate and inherited&#8209;property buyers across Sacramento, San Joaquin and Kern counties.</p>
         <p class="serif" style="color:var(--bronze-light);font-size:1.05rem;margin-top:20px">Built on Integrity.</p>
       </div>
       <div><p class="foot-h">Situations</p><ul class="foot-list">{svc}</ul></div>
@@ -243,7 +241,7 @@ def footer():
       </div>
     </div>
     <div class="foot-bottom">
-      <div>&copy; 2026 HARDT &middot; a d/b/a of Fluid Developments LLC &middot; Southern California</div>
+      <div>&copy; 2026 HARDT &middot; a d/b/a of Fluid Developments LLC &middot; Northern California</div>
       <div><a href="/privacy/">Privacy</a> &nbsp;&middot;&nbsp; <a href="/terms/">Terms</a> &nbsp;&middot;&nbsp; <a href="/accessibility/">Accessibility</a></div>
     </div>
     <p class="small" style="margin-top:26px;max-width:78ch;color:rgba(240,235,228,.38);font-size:.79rem">
@@ -267,7 +265,7 @@ def graph(p):
         "legalName": "Fluid Developments LLC", "alternateName": "HARDT",
         "url": f"{SITE}/", "logo": f"{SITE}/assets/img/mark.svg", "foundingDate": "2021",
         "slogan": "Every situation has a way forward.",
-        "description": ("Founder-led home buying and renovation across Southern California. HARDT buys "
+        "description": ("Probate and inherited-property home buying across Northern California. HARDT buys "
                         "houses as-is directly from owners, as a principal, without assigning contracts."),
         "founder": {"@id": f"{SITE}/#peter"},
         "areaServed": [{"@type": "AdministrativeArea", "name": f"{n}, California"} for _, n, _, _ in COUNTIES],

@@ -6,10 +6,10 @@ numbers. Every entry here was read from the cited source on the date given.
 Refresh quarterly: re-open each src URL, confirm the figure, update CHECKED.
 
 Rendering happens in pages.py. This file is data only, so a quarterly
-refresh is an edit here and a re-run, not a copy hunt across 34 pages.
+refresh is an edit here and a re-run, not a copy hunt across the pages.
 """
 
-CHECKED = "August 2026"
+CHECKED = "December 2026"
 
 # ── Statewide facts used on multiple pages ──────────────────────────────
 # California non-judicial foreclosure clock (Civil Code §2924 et seq.):
@@ -40,173 +40,151 @@ FORECLOSURE_STATE = (
 
 RESEARCH = {
 
-"san-diego-county": dict(
+"sacramento-county": dict(
     recorder=dict(
         h="Recording a deed",
-        html=("The county Assessor/Recorder/County Clerk records deeds at five "
-              "offices around the county, and title companies e-record the same "
-              "day in a normal escrow. One wrinkle worth knowing: since December "
-              "2024, state law (AB&nbsp;1785) removed parcel-number search from the "
-              "county&rsquo;s online records index. Looking up a property&rsquo;s recorded "
-              "history by APN now means a records kiosk at a county office."),
-        src="https://www.sdarcc.gov/content/arcc/home/divisions/recorder-clerk/recording.html",
-        srcname="SD Assessor/Recorder/County Clerk"),
+        html=("The County Clerk/Recorder handles recording, and in a normal "
+              "escrow the title company e-records the same day. The detail that "
+              "catches people out here is the transfer tax declaration: if the "
+              "house sits inside Sacramento city limits, the city&rsquo;s own tax has "
+              "to be identified on the first page of the deed or the recorder "
+              "cannot collect it, which sends the document back. Title handles "
+              "that for you. If you are clearing paperwork yourself, an "
+              "affidavit of death of joint tenant or a quitclaim, check that "
+              "line before you file."),
+        src="https://ccr.saccounty.gov/us/en/city-of-sacramento-additional-real-property-transfer-tax.html",
+        srcname="Sacramento County Clerk/Recorder"),
     dtt=dict(
         h="Transfer tax",
-        html=("Documentary transfer tax is $0.55 per $500 of price ($550 on a "
-              "$500,000 house), and none of the cities we buy in add a city tax "
-              "on top. A county proposal to raise the rate was dropped in "
-              "January 2026, so the number above is current."),
-        src="https://www.sdarcc.gov/content/arcc/home/divisions/recorder-clerk/recording.html",
-        srcname="SD Recorder; county news, Jan 2026"),
+        html=("Two rates, and which one you pay depends on a line on a map. "
+              "Countywide the documentary transfer tax is $0.55 per $500, so "
+              "$1.10 per thousand. Inside the City of Sacramento an additional "
+              "city transfer tax of $2.75 per thousand applies on top of it "
+              "(Sacramento City Code &sect;3.16.020), collected by the county at "
+              "recording. That is $3.85 per thousand in the city against $1.10 "
+              "just outside it: on a $450,000 house, about $1,733 versus $495. "
+              "Only the City of Sacramento levies one; Elk Grove, Citrus "
+              "Heights, Rancho Cordova, Folsom and the unincorporated county do "
+              "not."),
+        src="https://ccr.saccounty.gov/us/en/city-of-sacramento-additional-real-property-transfer-tax.html",
+        srcname="Sacramento County Clerk/Recorder, City Code &sect;3.16.020"),
     probate=dict(
         h="Probate here",
-        html=("Probate for the whole county is heard downtown at the Central "
-              "Courthouse, 1100 Union Street. Attorneys have been required to "
-              "e-file since April 2021; the probate examiners who review every "
-              "filing take calls for one half-hour window a day (10&ndash;10:30am), "
-              "which tells you most of what you need to know about the "
-              "calendar. Plan in months, not weeks."),
-        src="https://www.sdcourt.ca.gov/sdcourt/probate2",
-        srcname="Superior Court of California, County of San Diego"),
+        html=("Not the downtown courthouse, which is where most people drive "
+              "first. Sacramento hears probate at the William R. Ridgeway "
+              "Family Relations Courthouse on Power Inn Road, and the records "
+              "counter and public kiosks are in Room 214. Bring government "
+              "photo identification; they will not let you view a file without "
+              "it. Two things here genuinely help an executor. The court "
+              "publishes <em>probate notes</em> before a hearing, listing the "
+              "defects a petition still has to clear, so you can see what is "
+              "wrong before you stand up. And trust and estate filings from "
+              "February 2007 onward are viewable through the public portal, "
+              "which means you can often read the file without the drive."),
+        src="https://www.saccourt.ca.gov/divisions/probate/probate-records",
+        srcname="Sacramento Superior Court, Probate"),
     stock=dict(
         h="The housing stock",
-        html=("Three markets wearing one county&rsquo;s name. East County (El Cajon, "
-              "La Mesa, Santee, Lemon Grove) is dominated by 1950s&ndash;70s "
-              "single-storey ranches, which is the era of galvanised supply "
-              "lines, undersized panels and additions that never saw a permit. "
-              "Chula Vista splits in two: older stock west of the 805, and "
-              "1990s&ndash;2000s master-planned tract to the east, where Mello-Roos "
-              "special-tax districts ride on the tax bill. Near the coast, "
-              "anything inside the coastal zone can need a Coastal Development "
-              "Permit before it changes shape, which is one reason small old "
-              "coastal cottages sell to people with patience."),
-        src=None, srcname=None),
+        html=("The old core came in with the 1911 annexation: Land Park, Curtis "
+              "Park, Tahoe Park and East Sacramento, where pre-war bungalows sit "
+              "on raised foundations with knob and tube still in some walls and "
+              "original sewer laterals under the lawn. Oak Park and the central "
+              "grid are similar vintage and more varied in condition. Arden, "
+              "Carmichael and Citrus Heights are post-war ranch with the "
+              "mid-century panel and galvanised supply issues that go with it. "
+              "Elk Grove, Folsom and Natomas are newer tract. An inherited "
+              "house in this county is usually in the first group, and that is "
+              "the group lenders ask the most questions about."),
+        src="https://www.cityofsacramento.gov/community-development/planning/housing/sacramento-for-all--housing-education-resource-center/HousingHistory",
+        srcname="City of Sacramento, housing history"),
     killers=dict(
         h="What kills deals here",
-        html=("Unpermitted additions and garage conversions surface at "
-              "inspection constantly, East County especially. Mello-Roos in "
-              "eastern Chula Vista changes a buyer&rsquo;s monthly cost and gets "
-              "missed by out-of-area buyers. And ADU potential cuts the other "
-              "way: a lot that can legally hold a second unit is worth more "
-              "than the house on it suggests, and we price that in rather than "
-              "hoping you don&rsquo;t know."),
-        src=None, srcname=None),
+        html=("Flood designation, more than anything structural. The Natomas "
+              "Basin has carried an A99 designation since June 2015, which the "
+              "city still treats as high risk, and owners with a "
+              "federally&#8209;backed mortgage are required to carry flood "
+              "insurance because the levee improvements are not finished. That "
+              "requirement is set by the lender&rsquo;s flood determination on the "
+              "specific parcel, and it varies parcel to parcel, so an estate "
+              "that assumed the house was clear can lose a retail buyer late "
+              "when the determination comes back. The city&rsquo;s floodplain line "
+              "is (916)&nbsp;808-5061. Pockets of the Pocket and Greenhaven carry "
+              "the same question. We buy without needing that answer first."),
+        src="https://www.cityofsacramento.gov/utilities/flood-preparedness/flood-maps/natomas",
+        srcname="City of Sacramento, Natomas flood maps"),
 ),
 
-"riverside-county": dict(
+"san-joaquin-county": dict(
     recorder=dict(
         h="Recording a deed",
-        html=("The Assessor&ndash;County Clerk&ndash;Recorder records countywide, with "
-              "offices including Riverside and Temecula, and e-recording "
-              "through title companies is routine. The office also actively "
-              "pursues transfer tax on <em>unrecorded</em> changes of ownership "
-              "(entity transfers included), so &ldquo;we just won&rsquo;t record it&rdquo; is not "
-              "a strategy here."),
-        src="https://www.rivcoacr.org/documentary-transfer-tax-exemption",
-        srcname="Riverside County ACR"),
+        html=("The Recorder and County Clerk is in Stockton, and the county is "
+              "specific about how a deed has to be written. The transfer tax "
+              "declaration must be incorporated into the body of the document "
+              "and signed by the grantor, and it has to name the city or say "
+              "&ldquo;unincorporated&rdquo;. If you are claiming an exemption, and most "
+              "probate and family transfers are exempt, the exemption code has "
+              "to appear on the face of the document with an Affidavit of "
+              "Exemption submitted at the counter. Recorder staff are not "
+              "permitted to tell you which exemption applies, which is a "
+              "common place for a self-filed deed to stall."),
+        src="https://www.sanjoaquin.gov/department/assessor/recorder-county-clerk-information/recorder/documentary-transfer-tax/",
+        srcname="San Joaquin County Recorder"),
     dtt=dict(
         h="Transfer tax",
-        html=("Countywide the rate is $0.55 per $500. Inside the city of "
-              "Riverside it doubles to $1.10 per $500: the county&rsquo;s own "
-              "information sheet prints it in bold. Temecula, Murrieta and "
-              "Perris charge no city add-on. On a $500,000 sale that&rsquo;s $550 "
-              "in Temecula and $1,100 in the city of Riverside, which is worth knowing "
-              "before you compare net sheets."),
-        src="https://www.rivcoacr.org/media/Forms/Recorder/Recorder_Forms/documentary-transfer-tax-information-sheet---acr195_ada.pdf",
-        srcname="ACR form 195"),
+        html=("The county rate is the state standard, $0.55 per $500 on "
+              "anything over $100, computed net of liens already of record "
+              "(R&amp;T Code 11911). Stockton adds a modest city tax of its own, "
+              "$0.275 per $500 under Municipal Code &sect;3.20.020, the version "
+              "voters adopted in 1998. So a Stockton sale runs about $1.65 per "
+              "thousand and the rest of the county $1.10. Worth saying plainly "
+              "because an older note still floating around quotes Stockton at "
+              "$3.00 per thousand: that was a charter ordinance that has since "
+              "been replaced."),
+        src="https://ecode360.com/43418486",
+        srcname="Stockton Municipal Code ch. 3.20; San Joaquin Recorder"),
     probate=dict(
         h="Probate here",
-        html=("Where your case is heard depends on where you live: the "
-              "Historic Courthouse at 4050 Main Street downtown serves the "
-              "western county, and the Southwest Justice Center in Murrieta "
-              "serves Temecula, Murrieta and the surrounding valley, which spares "
-              "a Temecula estate the drive downtown. Filings go through the court&rsquo;s eSubmit portal, and "
-              "court-supervised sales use the county&rsquo;s own overbid form "
-              "(RI-PR008) at the confirmation hearing."),
-        src="https://www.riverside.courts.ca.gov/divisions/probate",
-        srcname="Superior Court of California, County of Riverside"),
+        html=("Probate is heard in Stockton on East Weber Avenue, and the court "
+              "is unusually candid about its own backlog. Its probate page "
+              "currently warns of a significant backlog in probate e-filing and "
+              "asks that anything with a court date inside thirty days be "
+              "filed in person instead, and that you not call to chase a "
+              "pending e-filing. For an executor that is useful rather than "
+              "discouraging: it tells you the calendar is the constraint, and "
+              "that a filing dropped in the portal three weeks before a hearing "
+              "may simply not be looked at in time. The court publishes probate "
+              "notes and tentative rulings in advance, so you can see where a "
+              "petition stands before the date."),
+        src="https://www.sjcourts.org/probate",
+        srcname="Superior Court of California, County of San Joaquin"),
     stock=dict(
         h="The housing stock",
-        html=("Southwest Riverside is overwhelmingly 1985&ndash;2010 tract housing: "
-              "big, newish, and built fast during two booms. What ages first "
-              "isn&rsquo;t structure, it&rsquo;s systems and stucco: original HVAC at end "
-              "of life, polybutylene-era plumbing in the early stock, and "
-              "twenty-year roofs on thirty-year houses. The city of Riverside "
-              "is a different animal, full of genuinely old neighbourhoods like the "
-              "Wood Streets, where the work is knob-and-tube-era wiring and "
-              "foundations, not cosmetics."),
+        html=("Central and downtown Stockton holds some of the oldest housing "
+              "in the valley, Victorians, Craftsman bungalows and early "
+              "cottages largely from the first four decades of the last "
+              "century, and condition there runs the full range street by "
+              "street. The 1950s through 1970s rings (Lincoln Village, Quail "
+              "Lakes, north Stockton) are ranch stock with the usual "
+              "mid-century systems. Lodi mixes genuinely old in-town housing "
+              "with newer edges. Tracy, Mountain House, Lathrop and Manteca are "
+              "largely newer commuter tract. Estates here skew heavily toward "
+              "the first category."),
         src=None, srcname=None),
     killers=dict(
         h="What kills deals here",
-        html=("Two liens ride on tax bills here more than anywhere else we "
-              "work. Mello-Roos special taxes are standard in the newer "
-              "Temecula, Murrieta and French Valley tracts. And PACE/HERO "
-              "solar and efficiency loans were <em>invented</em> here: the HERO "
-              "programme launched with the Western Riverside Council of "
-              "Governments in 2011, so a striking share of local houses carry "
-              "an assessment that must be paid or formally subordinated before "
-              "title transfers. Both are findable in a preliminary title "
-              "report, and both are exactly the sort of late surprise that "
-              "collapses a sale with an unprepared buyer."),
-        src="https://en.wikipedia.org/wiki/HERO_Program",
-        srcname="WRCOG / HERO programme history"),
-),
-
-"san-bernardino-county": dict(
-    recorder=dict(
-        h="Recording a deed",
-        html=("The Assessor&ndash;Recorder&ndash;Clerk records at the Hall of Records in "
-              "San Bernardino, publishes a fee calculator, and supports "
-              "same-day e-recording through authorised submitters, which in "
-              "an ordinary escrow means the deed records the day of closing. "
-              "Budget for the state&rsquo;s $75-per-document Building Homes and Jobs "
-              "Act fee on non-sale recordings; it surprises people doing "
-              "family transfers."),
-        src="https://arc.sbcounty.gov/document-recording/",
-        srcname="SB County Assessor-Recorder-Clerk"),
-    dtt=dict(
-        h="Transfer tax",
-        html=("Documentary transfer tax is the standard $0.55 per $500 of "
-              "price, and none of the cities we buy in (San Bernardino, "
-              "Fontana, Rancho Cucamonga, Redlands, Highland) levy a city "
-              "tax on top."),
-        src="https://arc.sbcounty.gov/document-recording/",
-        srcname="SB County Assessor-Recorder-Clerk"),
-    probate=dict(
-        h="Probate here",
-        html=("Since February 2024, probate isn&rsquo;t heard in downtown San "
-              "Bernardino at all: decedents&rsquo; estates are filed and heard at "
-              "the Fontana and Victorville districts. Probate notes, the "
-              "examiner&rsquo;s to-fix list for your petition, post to the court&rsquo;s "
-              "online portal two weeks before the hearing, and clearing them "
-              "before the date is the difference between one hearing and "
-              "three."),
-        src="https://sanbernardino.courts.ca.gov/divisions/probate",
-        srcname="Superior Court of California, County of San Bernardino"),
-    stock=dict(
-        h="The housing stock",
-        html=("The valley floor tells its age in decades: prewar and postwar "
-              "bungalows in central San Bernardino and older Redlands, "
-              "1960s&ndash;70s ranches through Highland and the mid-city, and "
-              "1980s-onward tract across Fontana and Rancho Cucamonga. The "
-              "older half is where inspection findings cluster: galvanised "
-              "supply lines, aluminium branch wiring from the late &rsquo;60s and "
-              "&rsquo;70s, and Federal Pacific panels that insurers increasingly "
-              "refuse outright."),
-        src=None, srcname=None),
-    killers=dict(
-        h="What kills deals here",
-        html=("In the High Desert (Phelan, Pi&ntilde;on Hills, the unincorporated "
-              "fringe), water and waste are private: wells, septic tanks, and "
-              "a county health department that wants a percolation test on "
-              "file before a septic permit moves. Financed buyers routinely "
-              "lose weeks to well tests and septic certifications, which is "
-              "why cash matters more up there than down the hill. On the "
-              "valley floor it&rsquo;s the older-stock trio above (plumbing, "
-              "wiring, panels) that resets buyers&rsquo; numbers at inspection."),
-        src="https://www.sbcounty.gov/uploads/dph/Documents/2018/09/All-inclusive-Septic-FAQ-9.10.18-1.pdf",
-        srcname="SB County Environmental Health septic FAQ"),
+        html=("Water, in two different ways. Much of the county sits behind "
+              "Delta levees, and flood designation drives both insurability and "
+              "what a lender will do, so two houses a mile apart can get very "
+              "different answers. On the Delta islands and their margins, peat "
+              "soils settle, and a foundation that has moved with the ground is "
+              "a repair a retail buyer&rsquo;s lender will usually want solved before "
+              "closing rather than after. Out in the unincorporated and "
+              "ag-adjacent parcels it is wells and septic: condition, permits "
+              "and whether the system can be certified at all. None of these "
+              "stop us. They are simply the things that make a conventional "
+              "sale take three tries."),
+        src="https://www.sanjoaquin.gov/department/assessor/recorder-county-clerk-information/recorder/documentary-transfer-tax/",
+        srcname="San Joaquin County; CA DWR Delta levee program"),
 ),
 
 "kern-county": dict(
@@ -238,7 +216,7 @@ RESEARCH = {
               "Justice Center at 2100 College Avenue in Bakersfield; call "
               "(661)&nbsp;610-6000, option 5. The court runs a dedicated probate "
               "examiner line and hears remote appearances in department J1, "
-              "which matters if the executor lives in San Diego or out of "
+              "which matters if the executor lives up the valley or out of "
               "state, as they often do for Kern estates."),
         src="https://www.kern.courts.ca.gov/divisions/probate",
         srcname="Superior Court of California, County of Kern"),
@@ -246,7 +224,7 @@ RESEARCH = {
         h="The housing stock",
         html=("Bakersfield&rsquo;s core (central, east, Oleander, La Cresta) is "
               "1950s&ndash;70s ranch stock, with the same mid-century plumbing and "
-              "panel issues as East San Diego County at half the price point. "
+              "panel issues as central Stockton, at a lower price point. "
               "The northwest and southwest are newer tract. In the smaller "
               "towns (Shafter, Wasco, Tehachapi, Ridgecrest), age and "
               "condition vary street by street, and comps are thin enough "
@@ -261,7 +239,7 @@ RESEARCH = {
               "are severed from the surface on much of the county: usually "
               "harmless, occasionally a title condition a lender balks at. "
               "And because prices are lower, renovation arithmetic is "
-              "unforgiving: work that pencils in Chula Vista can fail to "
+              "unforgiving: work that pencils in Sacramento can fail to "
               "pencil in Wasco, which is why some &ldquo;fixer&rdquo; listings sit."),
         src="https://sgma.water.ca.gov/basinmod/basindashboard",
         srcname="DWR SGMA basin prioritisation"),
@@ -270,25 +248,19 @@ RESEARCH = {
 
 # ── Tenant-rules notes for the sell-rental-property matrix pages ────────
 TENANT = {
-"san-diego-county": (
-    "Layered rules. Statewide just-cause and rent-cap law (AB&nbsp;1482) applies "
-    "to most older rentals, and the city of San Diego adds its own Tenant "
-    "Protections Ordinance (June 2023) with relocation payments "
-    "(typically two months&rsquo; rent) on no-fault terminations. Selling with the tenant in "
-    "place sidesteps the no-fault question entirely, which is a large part of "
-    "why landlords here call us."),
-"riverside-county": (
-    "State law is the layer that matters: AB&nbsp;1482 just-cause and rent-cap "
-    "rules for most rentals older than fifteen years. The newer southwest-"
-    "county stock is often young enough to sit outside AB&nbsp;1482, so check the "
-    "certificate of occupancy date before assuming either way. We buy with "
-    "tenants in place, so no termination is needed to sell."),
-"san-bernardino-county": (
-    "State rules (AB&nbsp;1482) are the operative layer for most of the county&rsquo;s "
-    "older rental stock. The practical issue we see isn&rsquo;t the law. It&rsquo;s "
-    "condition: rentals here often carry a decade of deferred maintenance, "
-    "and we price that plainly instead of asking you to fix it between "
-    "tenancies."),
+"sacramento-county": (
+    "Statewide just-cause and rent-cap law (AB&nbsp;1482) is the operative layer "
+    "for most older rentals, and the City of Sacramento adds its own Tenant "
+    "Protection and Relief Act on top of it, including relocation assistance on "
+    "no-fault terminations. Selling with the tenant in place avoids the "
+    "no-fault question altogether, which is most of why landlords here call "
+    "us."),
+"san-joaquin-county": (
+    "State law (AB&nbsp;1482) is the framework and neither Stockton nor Lodi "
+    "layers a local ordinance on top of it. A good share of the county&rsquo;s "
+    "rental stock is Section 8, and that is no obstacle: the housing authority "
+    "relationship runs with the property, and we have carried tenancies through "
+    "closing without disturbing a voucher."),
 "kern-county": (
     "State law (AB&nbsp;1482) is the framework; Bakersfield doesn&rsquo;t add a city "
     "ordinance on top of it. Kern rentals are frequently Section 8, and that&rsquo;s "

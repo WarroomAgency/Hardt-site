@@ -18,60 +18,28 @@ Structure per entry:
 # so the main entries stay readable. Foreclosure pages don't need one — the
 # statutory-clock paragraph already carries them past the word floor.
 NARR_EXTRA = {
-("san-diego-county", "sell-my-house-fast"):
-  "<p>One more local honesty: this county&rsquo;s prices mean even a tired house is a serious asset, "
-  "and you should treat offers accordingly. Get ours in writing with the math attached, then show "
-  "it to an agent you trust and ask what they&rsquo;d net you after repairs, commissions and time. If "
-  "their answer beats ours, take it. We mean that, and the fact that almost nobody else in this "
-  "category will say it is most of why people end up calling us anyway.</p>",
-("san-diego-county", "inherited-house"):
-  "<p>A word on timing pressure: nothing about San Diego probate rewards rushing, and nobody "
-  "should sell an estate house to the first postcard that arrives. The court&rsquo;s calendar gives "
-  "you weeks to gather real numbers: ours in writing, an agent&rsquo;s in writing, and the estate "
-  "owes the heirs that comparison. We&rsquo;re comfortable being compared. The buyers who aren&rsquo;t are "
-  "telling you something.</p>",
-("san-diego-county", "sell-rental-property"):
-  "<p>If your building is in one of the county&rsquo;s other cities (Chula Vista, El Cajon, La Mesa) "
-  "the city ordinance question changes at each boundary, but the economics rarely do: vacancy, "
-  "turnover work and commissions cost what they cost everywhere. We&rsquo;ll tell you plainly which "
-  "rules apply to your address, because we have to know anyway to buy it properly.</p>",
-("riverside-county", "sell-my-house-fast"):
-  "<p>Distance deserves a straight word too. Some southwest-county owners assume a San Diego&ndash;based "
-  "buyer treats Temecula as a stretch. The 15 corridor is our commute, the subcontractors we use "
-  "work both counties, and the comps we price from are Riverside County comps, not coastal "
-  "numbers with a discount guessed on top. The walkthrough happens in person, same as everywhere "
-  "we buy.</p>",
-("riverside-county", "inherited-house"):
-  "<p>Estates here also collide with the county&rsquo;s commuting reality: heirs scattered between "
-  "Orange County, San Diego and out of state, a house in Menifee or Murrieta nobody can check on "
-  "weekly. Vacant houses in tract neighbourhoods draw attention: HOA letters first, worse "
-  "occasionally. Part of what an as-is sale buys an estate is simply ending the vacancy before "
-  "it becomes its own problem.</p>",
-("riverside-county", "sell-rental-property"):
-  "<p>And if the rental is the house you yourself lived in before moving up or out (the classic "
-  "southwest-county story), check with a CPA about the capital-gains exclusion clock before "
-  "deciding when to sell. The window on the old primary-residence exclusion closes a few years "
-  "after you move out, and we&rsquo;ve seen owners time a sale badly by weeks. It&rsquo;s your accountant&rsquo;s "
-  "question, but it belongs on your list.</p>",
-("san-bernardino-county", "sell-my-house-fast"):
-  "<p>Worth saying plainly: this county gets treated as the region&rsquo;s discount bin by out-of-area "
-  "buyers, and owners get offers priced off that prejudice rather than off the actual house. "
-  "Fontana and Rancho Cucamonga carry real values; Redlands has streets that outprice parts of "
-  "San Diego. We price the house and the street it&rsquo;s actually on, and we show the comps we "
-  "used, which makes lazy lowballing impossible to disguise, including ours.</p>",
-("san-bernardino-county", "inherited-house"):
-  "<p>One more thing heirs here run into: the family house often secured the family&rsquo;s other "
-  "obligations: a reverse mortgage, a HELOC from 2006, sometimes an old judgment lien nobody "
-  "mentioned. None of these stop a sale; all of them come out of the proceeds through escrow. "
-  "Pull a preliminary title report early. We&rsquo;ll arrange it at no cost, so the estate plans "
-  "from the real number rather than the imagined one.</p>",
-("san-bernardino-county", "sell-rental-property"):
-  "<p>High Desert landlords, one extra note: a rental on well and septic adds infrastructure "
-  "questions to the tenancy questions, and financed investors typically want both resolved "
-  "before closing. We don&rsquo;t need the well tested to a lender&rsquo;s standard to commit. We test "
-  "for our own information and carry the risk ourselves, which is usually the difference "
-  "between a sale that closes and a listing that expires up there. Down the hill, the same "
-  "commitment just means fewer contingencies and a date that holds.</p>",
+("sacramento-county", "sell-my-house-fast"):
+  "<p>One thing we will say plainly, because it cuts against our own interest: the retail market "
+  "in this county is steadier than in most of the places we work. State government payrolls keep "
+  "demand on the ground even in a slow year, so a sound, well-presented house in Land Park or "
+  "Folsom usually can be listed successfully. If that is your house, list it. Our offer is for "
+  "the house that needs sixty thousand dollars of work before a lender will look at it, or for "
+  "the owner who cannot manage a four-month escrow from another state.</p>",
+("sacramento-county", "inherited-house"):
+  "<p>Two situations come up here often enough to name. The first is heirs in three different "
+  "states, which the court&rsquo;s public portal makes far easier than it used to be: the file can be "
+  "read from anywhere, so nobody has to take the word of whichever sibling lives closest. The "
+  "second is harder. Often someone is still living in the house, a surviving partner, an adult "
+  "child, a long-term lodger with no lease. That is a human problem before it is a legal one, and "
+  "it does not have to be solved before we price the house. We buy occupied, we talk to whoever "
+  "is there like an adult, and nobody gets served papers by surprise because of us.</p>",
+("sacramento-county", "sell-rental-property"):
+  "<p>Worth being concrete about why the city&rsquo;s rules push these calls our way. Inside Sacramento, "
+  "ending a tenancy for a no-fault reason can carry relocation assistance on top of the notice "
+  "period, and the clock and the cost both land on the owner. Selling with the tenant in place "
+  "removes that question entirely rather than managing it: there is no termination, so there is "
+  "nothing to pay relocation on, and the tenant keeps their home. That is a better outcome for "
+  "everyone than a vacancy engineered to make a house easier to sell.</p>",
 ("kern-county", "sell-my-house-fast"):
   "<p>The smaller towns deserve their own sentence. Shafter and Wasco run on ag and logistics "
   "payrolls, Tehachapi on the pass economy, Ridgecrest on the base, and each has streets "
@@ -96,42 +64,30 @@ NARR_EXTRA = {
 # A fourth FAQ per page, split out so the main entries above stay readable.
 # Each is unique to its county-service intersection — no recycling.
 FAQ_EXTRA = {
-("san-diego-county", "sell-my-house-fast"):
-  ("Do you buy condos and townhomes here too?",
-   "<p>Yes, and in this county that question matters, because HOA health is part of the price. We read the HOA documents, reserves and any pending special assessments or litigation before the offer, so the number already reflects them. A troubled HOA narrows your buyer pool badly; it doesn&rsquo;t remove us from it.</p>"),
-("san-diego-county", "inherited-house"):
-  ("The house is in a trust, not probate. Is that simpler?",
-   "<p>Usually much simpler: a successor trustee can generally sell without the court&rsquo;s calendar, on the trust&rsquo;s own timeline. You&rsquo;ll want the trust document and a death certificate for title, and the sale itself works exactly like any other as-is purchase: one walkthrough, contents in place, your schedule.</p>"),
-("san-diego-county", "stop-foreclosure"):
-  ("What if I owe more than the house is worth?",
-   "<p>Then the honest route is a short sale (your lender agreeing to accept less than the balance), and that&rsquo;s a conversation to have with the lender and a HUD-approved counsellor or an agent experienced in them, not primarily with a cash buyer. In equity-rich San Diego it&rsquo;s the rarer case, but when it&rsquo;s yours, we&rsquo;ll say so instead of wasting your clock.</p>"),
-("san-diego-county", "sell-rental-property"):
-  ("There&rsquo;s an occupied ADU on the property. Can you deal with that?",
-   "<p>Yes. San Diego is the ADU capital of the state, and two tenancies on one parcel is a configuration we know well. Both tenancies transfer at close, each on its own terms, and the ADU&rsquo;s permit status gets read honestly into the price rather than discovered later.</p>"),
-("riverside-county", "sell-my-house-fast"):
-  ("My insurer non-renewed over wildfire risk. Does that affect the sale?",
-   "<p>It affects financed buyers badly: no insurance, no loan, which is exactly why it doesn&rsquo;t affect us the same way. We buy for cash, arrange our own cover, and price the insurance reality of the location honestly. In the hills around the valley this has become one of the commonest reasons owners call.</p>"),
-("riverside-county", "inherited-house"):
-  ("Do I keep paying the HOA and Mello-Roos while the estate is open?",
-   "<p>They keep accruing either way: HOA dues, special taxes and utilities are estate expenses, and letting them lapse invites liens and late penalties the estate pays eventually anyway. Budget for them in the estate accounting, and factor the carrying cost into how quickly the estate wants the house sold.</p>"),
-("riverside-county", "stop-foreclosure"):
-  ("My HOA is threatening its own foreclosure over unpaid dues. Is that real?",
-   "<p>Real, and in this county&rsquo;s tract communities, common. California HOAs can foreclose on assessment liens separately from your mortgage. It runs on different rules and timelines than the bank&rsquo;s process. Bring the HOA letters to whatever professional you consult; in a sale, the arrears simply pay off through escrow like any other lien.</p>"),
-("riverside-county", "sell-rental-property"):
-  ("There&rsquo;s a property manager under contract. Do they have to sign off?",
-   "<p>No: the management agreement is between you and them, and it doesn&rsquo;t give the manager a veto on your sale. Check your contract&rsquo;s termination clause for notice and any fee, keep them paid through close so records and keys transfer cleanly, and we&rsquo;ll coordinate the walkthrough with them if that&rsquo;s easier for the tenant.</p>"),
-("san-bernardino-county", "sell-my-house-fast"):
-  ("The house had a grow operation in it. Will anyone touch it?",
-   "<p>We will, with eyes open. The county takes contamination and unpermitted electrical work seriously, and remediation orders follow the property, so the price reflects testing, cleanup and the electrical repair honestly. The rare cases we can&rsquo;t buy are the ones where title or health-order problems can&rsquo;t be cleared; we&rsquo;ll tell you which case you&rsquo;re in after the walkthrough, not after a contract.</p>"),
-("san-bernardino-county", "inherited-house"):
-  ("I&rsquo;m in Orange County and the house is in Victorville. How many trips is this?",
-   "<p>Often none, sometimes one. Probate hearings for High Desert houses sit in Victorville, but attorneys handle most appearances and the court&rsquo;s portal handles the paper. On our side: the walkthrough is us, escrow signs by mobile notary wherever you are, and the house&rsquo;s keys, contents and condition stop being your problem at close.</p>"),
-("san-bernardino-county", "stop-foreclosure"):
-  ("I&rsquo;m behind on property taxes too. Is that a second foreclosure?",
-   "<p>It&rsquo;s a second, slower clock: tax-defaulted property becomes subject to the county&rsquo;s power to sell after five years of delinquency, separate from your lender&rsquo;s process. The good news: tax arrears redeem through escrow in any sale, and five years is a far kinder timeline than 111 days. List both debts when you tally where you stand.</p>"),
-("san-bernardino-county", "sell-rental-property"):
-  ("It&rsquo;s rented by the room with nothing in writing. Can that even be sold?",
-   "<p>Yes. Informal arrangements are still tenancies in California (month-to-month by operation of law), and they transfer like any other. We document what exists honestly (who pays what, since when), price around it, and handle the human side lawfully after close. It&rsquo;s a worse situation to keep than to sell.</p>"),
+("sacramento-county", "sell-my-house-fast"):
+  ("How do I find out if the house is in a flood zone?",
+   "<p>The city runs a floodplain line on (916)&nbsp;808-5061 and FEMA publishes the rate maps, but the answer that actually governs a sale is the lender&rsquo;s flood determination on your specific parcel, and neighbouring parcels can come back differently. If you are selling to us you do not need to chase it first. If you are listing, get a determination through your title company early rather than discovering it with a buyer attached.</p>"),
+("sacramento-county", "inherited-house"):
+  ("The house is in a trust rather than probate. Is that easier?",
+   "<p>Usually much easier. A successor trustee can generally sell on the trust&rsquo;s own timeline without the court&rsquo;s calendar, which means none of the Power Inn Road scheduling applies. Title will want the trust document and a death certificate. The sale itself runs like any other as-is purchase: one walkthrough, contents in place, your schedule.</p>"),
+("sacramento-county", "stop-foreclosure"):
+  ("My lender added insurance to my loan and the payment jumped. What is that?",
+   "<p>Force-placed insurance. If a policy lapses, or if a flood determination says coverage is required and none is in place, the servicer buys cover itself and bills it to the loan. It is typically far more expensive than a policy you would arrange, and it is a common reason arrears accelerate faster than people expect around here. Ask the servicer in writing what triggered it, and whether proof of your own policy will remove it.</p>"),
+("sacramento-county", "sell-rental-property"):
+  ("Can I sell if the tenancy is covered by just-cause rules?",
+   "<p>Yes, and that is rather the point. Just-cause rules govern ending a tenancy, not selling the property. Because the tenant stays and the tenancy transfers untouched, no just-cause reason is needed and no relocation payment is triggered. Selling occupied is the route that keeps you clear of all of it.</p>"),
+("san-joaquin-county", "sell-my-house-fast"):
+  ("Are there levee or reclamation district assessments on the property?",
+   "<p>In parts of the county, yes. Land behind Delta levees often sits in a reclamation or assessment district that charges for levee maintenance, and it appears on the tax bill rather than in the loan. It is not a dealbreaker and it does not change our interest; it is simply something we read off the bill and price, instead of letting a buyer find it in escrow.</p>"),
+("san-joaquin-county", "inherited-house"):
+  ("Some of the heirs want to sell and some do not. What then?",
+   "<p>That is a legal question before it is ours, and the answer depends on whether the estate is still in probate, where a representative with authority can usually sell, or already distributed, where the heirs are co-owners and a sale generally needs all of them or a partition action. We will happily hold a number while a family works it out. What we will not do is take sides or lean on the holdout.</p>"),
+("san-joaquin-county", "stop-foreclosure"):
+  ("There is a second mortgage or a HELOC as well. Does that change anything?",
+   "<p>It changes the arithmetic, not the route. Junior liens are paid in order out of escrow, and if the price does not cover the second, that lender has to agree to release for less before a sale can close. Sometimes they will. It is worth starting that conversation early because it is the slowest part of the file, and a trustee&rsquo;s sale date does not wait for it.</p>"),
+("san-joaquin-county", "sell-rental-property"):
+  ("The tenant is a relative and pays under market. Is that a problem?",
+   "<p>No, and it is more common than people admit. We price the building on what it actually produces, not on a market rent nobody is paying. If the family member is to stay on, the tenancy transfers as it is and we will put the arrangement in writing so everyone knows where they stand. If they are planning to leave anyway, tell us and we will price it either way.</p>"),
 ("kern-county", "sell-my-house-fast"):
   ("Half the houses here cool with swamp coolers. Do you mark that down?",
    "<p>We price it as the system it is: evaporative cooling is normal for Kern&rsquo;s climate and buyers here expect it. What moves the number isn&rsquo;t the cooler on the roof, it&rsquo;s the condition of what&rsquo;s under it: roof penetrations, duct state, and whether summer electrical load has been doing damage. That&rsquo;s a walkthrough question, not a penalty.</p>"),
@@ -148,495 +104,354 @@ FAQ_EXTRA = {
 
 M = {
 
-# ═══════════════════════════════════ SAN DIEGO ═══════════════════════════════════
+# ═══════════════════════════════════ SACRAMENTO ═══════════════════════════════════
 
-("san-diego-county", "sell-my-house-fast"): dict(
-  h1="Sell a house as&#8209;is in San Diego County.",
-  title="Sell Your House Fast in San Diego County | HARDT",
-  desc="Sell as-is anywhere in San Diego County: El Cajon ranches, Chula Vista tract, coastal cottages. One walkthrough, one honest number, no repairs.",
-  lede="This is our home county. A call in the morning is usually a walkthrough the same week: often the same day.",
+("sacramento-county", "inherited-house"): dict(
+  h1="An inherited house in Sacramento County.",
+  title="Sell an Inherited House in Sacramento County | HARDT",
+  desc="Sacramento hears probate at the Ridgeway courthouse on Power Inn Road, not downtown. We buy inherited houses as-is, contents and all.",
+  lede="Probate has its own calendar, and it is nobody&rsquo;s fault that it moves the way it does. We work to it rather than against it.",
   intro=(
-    "<p>Most of the as-is houses we buy in San Diego County are East County "
-    "houses: 1950s&ndash;70s ranches in El Cajon, Santee, La Mesa and Lemon Grove "
-    "whose owners are staring down a roof, a repipe and a panel upgrade all at "
-    "once. On a seventy-year-old house those aren&rsquo;t three surprises. They&rsquo;re "
-    "the same surprise, and it arrives at inspection whoever the buyer is.</p>"
-    "<p>We price that work as builders rather than negotiators. You see the "
-    "finished value, the renovation budget and the margin, and if a "
-    "contractor you trust says our repair number is inflated, we&rsquo;d genuinely "
-    "rather hear it before closing than have you wonder after.</p>"),
+    "<p>The first thing worth knowing is where to go, because almost everyone "
+    "guesses wrong. Sacramento does not hear probate at the main downtown "
+    "courthouse. It hears it at the William R. Ridgeway Family Relations "
+    "Courthouse on Power Inn Road, and the records counter and the public "
+    "kiosks are in Room 214. Bring a government photo ID, because they will "
+    "not open a file for you without one.</p>"
+    "<p>The second thing is genuinely useful. Before a hearing, the court "
+    "publishes <em>probate notes</em> on the case: a list of the defects a "
+    "petition still has to clear. You can read what is wrong with a filing "
+    "before you ever stand up in front of a judge. Trust and estate filings "
+    "from February 2007 onward are visible through the public portal too, so "
+    "an executor working from out of town can often follow the case without "
+    "making the drive at all.</p>"),
+  facts=("probate", "stock", "recorder"),
+  narr_h="The pre&#8209;war estate house",
+  narr=(
+    "<p>The inherited house we are called about most in this county came in "
+    "with the 1911 annexation: a bungalow in Land Park, Curtis Park, Tahoe "
+    "Park or East Sacramento, owned outright for forty years, original "
+    "everything. Those houses are lovely and they are old in specific ways. A "
+    "raised foundation with a crawlspace nobody has been under since the "
+    "Clinton administration. Knob and tube still live in a back bedroom. An "
+    "original clay sewer lateral under a lawn with a seventy-year-old tree "
+    "growing over it.</p>"
+    "<p>Heirs get told to fix it up first. On a house you do not live in, "
+    "managed from another city, in the middle of grief, that advice turns into "
+    "a rewire, a lateral and a roof, a year of carrying costs, and a net that "
+    "often lands close to what as-is money would have paid on the first day. "
+    "We will show you both numbers and you are welcome to have a contractor "
+    "you trust check ours. If listing is genuinely the better outcome for the "
+    "estate, we would rather tell you that than win the deal.</p>"),
+  faq=[
+    ("Where is probate actually heard in Sacramento?",
+     "<p>At the William R. Ridgeway Family Relations Courthouse on Power Inn Road, not the downtown courthouse. Records and the public kiosks are in Room 214, and you will need photo identification to view a file. Your attorney can e-file, and the court posts probate notes before the hearing so you can see what still needs clearing.</p>"),
+    ("Can you buy before the probate is finished?",
+     "<p>Often, yes. It turns on the authority the court granted the representative and on how title was held. With full authority under the Independent Administration of Estates Act the sale can usually proceed; with limited authority it may need court confirmation. That call belongs to the estate&rsquo;s attorney, not to a buyer. We fit either path.</p>"),
+    ("The house is full and I live out of state. What do I have to do?",
+     "<p>Very little. We buy contents in place as a matter of course: furniture, the garage, the paperwork, the forty years of it. Take the photographs and the few things that matter, by one trip or a shipping box, and leave the rest where it sits. Clearing it is our job, not yours.</p>")],
+),
+
+("sacramento-county", "sell-my-house-fast"): dict(
+  h1="Sell a house as&#8209;is in Sacramento County.",
+  title="Sell Your House Fast in Sacramento County | HARDT",
+  desc="Sell as-is anywhere in Sacramento County: pre-war bungalows, Arden and Carmichael ranches, Elk Grove tract. One walkthrough, one honest number.",
+  lede="One walkthrough, one number, and the repairs stay ours.",
+  intro=(
+    "<p>Sacramento County holds two quite different kinds of house, and they "
+    "fail in different ways. The pre-war core, the bungalows and cottages of "
+    "the central grid and the old annexed neighbourhoods, carries foundation, "
+    "lateral and wiring questions. The post-war ring through Arden, "
+    "Carmichael, Citrus Heights and North Highlands carries the mid-century "
+    "set: original panels, galvanised supply lines, a roof at the end of its "
+    "second life. Either way the owner is usually looking at three large "
+    "repairs arriving in the same season.</p>"
+    "<p>On a house of that age those are not three surprises. They are one "
+    "surprise, and it turns up at inspection whoever the buyer is. We price "
+    "that work the way a builder prices it, and we show you the arithmetic: "
+    "the finished value, the renovation budget, the margin. If a contractor "
+    "you trust tells you our repair number is high, we would genuinely rather "
+    "hear it before closing than have you wonder afterwards.</p>"),
   facts=("stock", "killers", "dtt"),
   narr_h="What as&#8209;is actually means here",
   narr=(
-    "<p>San Diego&rsquo;s market punishes half-fixed houses. A partly permitted "
-    "addition or a DIY kitchen doesn&rsquo;t add value on the open market. It adds "
-    "questions, and financed buyers&rsquo; lenders ask them in writing. So when we "
-    "say as-is, we mean it structurally: unpermitted garage conversion, "
-    "original galvanised plumbing, a Federal Pacific panel an insurer just "
-    "refused. All priced in, none of it yours to fix.</p>"
-    "<p>The other thing being local buys you is speed without shortcuts. "
-    "Because the drive is short, the walkthrough happens fast; because we "
-    "renovate here constantly, the repair estimate doesn&rsquo;t need a week of "
-    "sub quotes. Fourteen days from first call to close is typical when the "
-    "title is clean, and this county&rsquo;s title records are the one place "
-    "we&rsquo;ve had to slow down lately, since parcel-history searches moved "
-    "back to in-person kiosks.</p>"),
+    "<p>A half-fixed house is worth less than an honest one. A partly "
+    "permitted addition or a kitchen somebody did themselves does not read as "
+    "value on the open market; it reads as questions, and a financed buyer&rsquo;s "
+    "lender asks them in writing. So when we say as-is we mean it "
+    "structurally. An unpermitted garage conversion, a failing lateral, a "
+    "panel an insurer has just declined to cover: priced in, and none of it "
+    "yours to solve.</p>"
+    "<p>There is one Sacramento-specific wrinkle worth naming, because it "
+    "ends more conventional sales here than bad inspections do. Flood "
+    "designation is set parcel by parcel, and a lender&rsquo;s flood determination "
+    "can come back differently than the seller expected, late, with a buyer "
+    "already attached. We do not need that answer before we commit. We price "
+    "the house knowing the question exists.</p>"),
   faq=[
-    ("How fast can you actually close in San Diego County?",
-     "<p>With clean title, about two weeks from first call, and the walkthrough usually happens within a day or two because this is home. Liens or probate add time, but that&rsquo;s the paperwork, not us.</p>"),
-    ("The house has an unpermitted addition. Problem?",
-     "<p>Common here, especially in East County. It changes the number. We price the cost of legalising or removing it, but it doesn&rsquo;t stop the sale. Bring whatever paperwork exists and we&rsquo;ll sort out the rest.</p>"),
-    ("Do I pay transfer tax when I sell to you?",
-     "<p>The county documentary transfer tax is $0.55 per $500 of price, and no San Diego County city we buy in adds its own on top. Who pays it is negotiable in the offer, and unlike commissions, it&rsquo;s the only percentage in the deal.</p>")],
+    ("How fast can you actually close?",
+     "<p>About two weeks from the first call when title is clean, and the walkthrough usually happens within a few days. Liens, a probate, or an unresolved flood determination add time, but that is the paperwork moving, not us slowing down.</p>"),
+    ("Do I pay transfer tax when I sell?",
+     "<p>It depends which side of the city line the house sits on, and the gap is real. Countywide the documentary transfer tax is $0.55 per $500, which is $1.10 per thousand. Inside the City of Sacramento an additional city transfer tax of $2.75 per thousand applies on top, so $3.85 per thousand against $1.10 just outside. On a $450,000 house that is roughly $1,733 versus $495. Elk Grove, Citrus Heights, Rancho Cordova, Folsom and the unincorporated county add nothing. Who pays it is negotiable in the offer.</p>"),
+    ("The house has an unpermitted addition. Is that a problem?",
+     "<p>It is common and it is not a dealbreaker. It changes the number, because we price what it costs to legalise or remove it, but it does not stop the sale. Bring whatever paperwork exists and we will work out the rest.</p>")],
 ),
 
-("san-diego-county", "inherited-house"): dict(
-  h1="An inherited house in San Diego County.",
-  title="Sell an Inherited House in San Diego County | HARDT",
-  desc="Probate runs through San Diego's Central Courthouse and takes months. We buy inherited houses as-is, contents included, on the court's timeline.",
-  lede="The probate calendar downtown moves at its own pace. We work to the court&rsquo;s timeline, not against it, and the house can wait full of everything it holds.",
+("sacramento-county", "stop-foreclosure"): dict(
+  h1="Behind on payments in Sacramento County.",
+  title="Facing Foreclosure in Sacramento County? | HARDT",
+  desc="How California's foreclosure timeline runs in Sacramento County, what your options are at each stage, and straight answers with no pressure.",
+  lede="There is usually more time than the letters suggest, and more than one way out of this.",
   intro=(
-    "<p>Every San Diego County probate runs through one building: the Central "
-    "Courthouse at 1100 Union Street. One venue for three-plus million people "
-    "sets the tempo: petitions are examined before they&rsquo;re heard, examiners "
-    "take calls half an hour a day, and hearing dates land weeks out. None of "
-    "that is a problem for us. It&rsquo;s simply the schedule the sale lives on.</p>"
-    "<p>What we actually do in the meantime is carry the house: it doesn&rsquo;t "
-    "need to be emptied, cleaned, or shown. Take the photographs and the tools "
-    "that matter, and leave the other forty years where they sit.</p>"),
-  facts=("probate", "stock", "recorder"),
-  narr_h="The East County estate house",
+    "<p>A Notice of Default recorded against a Sacramento County house starts "
+    "a clock written in state law, not one the servicer sets by mood. Three "
+    "months before a Notice of Trustee&rsquo;s Sale can even be recorded, and at "
+    "least twenty days after that before an auction. In practice the whole "
+    "run is rarely under about a hundred and eleven days, and it is usually "
+    "longer.</p>"
+    "<p>What that clock is worth depends on equity, and in this county a "
+    "homeowner in default very often still has real equity behind the "
+    "arrears. That is the part the collection letters do not mention. This "
+    "page explains what happens at each stage and what the options are. It is "
+    "not foreclosure consulting, we do not charge for advice, and if the "
+    "better answer for you is a listing or a reinstatement rather than "
+    "selling to anybody, that is what we will tell you.</p>"),
+  facts=("killers", "stock", "recorder"),
+  narr_h="Where the time actually goes",
   narr=(
-    "<p>The inherited house we see most in this county is specific: a "
-    "1950s&ndash;60s ranch in El Cajon, La Mesa or Santee, owned outright for "
-    "decades, original everything, deferred everything. Heirs get told to "
-    "&ldquo;fix it up first&rdquo;, but a repipe, a rewire and a roof on a house you "
-    "don&rsquo;t live in, managed from another city, mid-grief, is how estates "
-    "burn a year and a renovation budget to net roughly what as-is money "
-    "would have paid on day one. We&rsquo;ll show you both numbers and you can "
-    "check our math with anyone.</p>"
-    "<p>If the estate qualifies for the small-estate shortcuts or the house "
-    "was held in a trust, the court may barely be involved and we can move "
-    "on your schedule instead. That determination belongs to a probate "
-    "attorney, not to a buyer. We&rsquo;ll work to whatever they say.</p>"),
+    "<p>The delay that catches Sacramento sellers at this stage is rarely the "
+    "lender. It is title and insurability. If the house sits in the Natomas "
+    "Basin or one of the other designated areas, a buyer&rsquo;s lender will want "
+    "a flood determination, and if the parcel comes back requiring coverage "
+    "the financing has to absorb it. On a clock that is already running, a "
+    "sale that has to pause for that is a sale that can miss the sale "
+    "date.</p>"
+    "<p>We buy without financing, so there is no determination to wait on and "
+    "no appraisal to satisfy. Right up until the auction actually takes "
+    "place, a sale that pays the lender in escrow stops the process. It gets "
+    "tight in the last fortnight and title has to move, which is the honest "
+    "argument for starting the conversation early rather than in the final "
+    "week.</p>"),
   faq=[
-    ("Where is probate actually handled here?",
-     "<p>At the Central Courthouse, 1100 Union Street, downtown San Diego. Probate for the whole county is heard there. Your attorney files electronically; hearings are typically set weeks out, so build the calendar around that.</p>"),
-    ("Can you buy before the probate is finished?",
-     "<p>Sometimes. It depends on the authority the court granted the representative and how title was held. With full independent authority, often yes; with limited authority, the sale may need court confirmation. Ask your probate attorney; we&rsquo;ll fit either path.</p>"),
-    ("The house is full and I live out of state. Realistically, what do I do?",
-     "<p>Realistically: nothing. We buy contents-in-place constantly: furniture, garage, paperwork, all of it. You take what matters by shipping box or by one trip, and the rest is our job, not yours.</p>")],
+    ("Can I still sell after a Notice of Default is recorded?",
+     "<p>Yes. A recorded NOD does not take the house or your right to sell it. Until the trustee&rsquo;s sale actually happens, a sale that pays the loan off through escrow ends the foreclosure. Earlier is easier, but late is not the same as impossible.</p>"),
+    ("What if I owe more than the house is worth?",
+     "<p>Then the honest route is probably a short sale, where the lender agrees to take less than the balance, and that is a conversation for the lender and a HUD-approved counsellor or an agent who does them regularly, not mainly for a cash buyer. It is the less common case in this county, but when it is yours we will say so rather than spend your clock.</p>"),
+    ("Will talking to you cost me anything or commit me?",
+     "<p>No. There is no fee, no agreement to sign to get a number, and no obligation after you have one. We buy as a principal for our own account; we are not foreclosure consultants and we do not take a payment to advise you.</p>")],
 ),
 
-("san-diego-county", "stop-foreclosure"): dict(
-  h1="Behind on payments in San Diego County.",
-  title="Facing Foreclosure in San Diego County? | HARDT",
-  desc="How California's foreclosure timeline plays out in San Diego County, what your options are at each stage, and straight answers with no pressure.",
-  lede="The letters make it sound like next week. The statute says otherwise, and knowing where you actually stand is worth more than any offer.",
+("sacramento-county", "sell-rental-property"): dict(
+  h1="Selling a tenant&#8209;occupied rental in Sacramento County.",
+  title="Sell a Rental Property in Sacramento County | HARDT",
+  desc="Sell a tenant-occupied Sacramento rental without an eviction, a turnover or a vacancy. The tenancy transfers at close on its existing terms.",
+  lede="Nobody has to move for this sale to happen.",
   intro=(
-    "<p>A Notice of Default recorded against a San Diego County house starts "
-    "the same statutory clock as everywhere in California: three months to "
-    "reinstate before a sale can even be noticed, about 111 days minimum "
-    "before an auction can happen, usually more. What&rsquo;s local is what the "
-    "clock is worth: San Diego equity. Most people in default here still own "
-    "real value, and every option below works better when you use the time "
-    "rather than the last week of it.</p>"
-    "<p>The options, plainly: reinstate if you can; ask the lender about a "
-    "modification or forbearance; sell before the sale date and keep your "
-    "equity; or talk to a HUD-approved counsellor about the rest. Selling to "
-    "us is one branch of one option, and if listing would net you more and "
-    "your timeline allows it, we&rsquo;ll say so on the first call.</p>"),
-  facts=("recorder", "dtt", "stock"),
-  narr_h="Why equity changes the calculus",
-  narr=(
-    "<p>In a county where even tired East County ranches carry substantial "
-    "equity, letting a trustee sale happen is usually the worst financial "
-    "outcome on the table. Auction bidders price in their risk, and what "
-    "they don&rsquo;t bid, you don&rsquo;t keep. A sale you control, at a price you saw "
-    "the math on, closed before the auction date, preserves what the years "
-    "of payments built.</p>"
-    "<p>Two mechanical things worth knowing locally: the NOD and any Notice "
-    "of Trustee&rsquo;s Sale are recorded documents, so confirming exactly what&rsquo;s "
-    "been filed against your house takes one records check, and since "
-    "parcel-number search moved off the county&rsquo;s website, that means a "
-    "kiosk at a county office or a title contact who&rsquo;ll pull it. We do the "
-    "second routinely, and knowing your true dates is free whether or not "
-    "you ever talk to us again.</p>"),
-  faq=[
-    ("How much time do I really have?",
-     "<p>Count from the recording date of the Notice of Default: three months before a sale can be noticed, then at least twenty more days before an auction, and the recorded documents, not the collection letters, are the truth of where you are. We can help you confirm what&rsquo;s actually on file.</p>"),
-    ("Can I sell after a sale date is set?",
-     "<p>Often, yes. Right up until the auction actually happens, a sale that pays the lender off in escrow stops the process. It gets tight and title has to move fast, which is one reason a cash buyer with a San Diego escrow team matters at that stage. Sooner is better; the last week is a bad plan.</p>"),
-    ("Is talking to you a foreclosure-rescue service?",
-     "<p>No. California regulates foreclosure consultants; we are not one, we charge nothing at any point, and we don&rsquo;t take fees to &ldquo;help.&rdquo; We buy houses as a principal. If buying yours makes sense we&rsquo;ll offer; if it doesn&rsquo;t, we&rsquo;ll tell you what we&rsquo;d do in your place, and a HUD-approved counsellor is free and on your side either way.</p>")],
-  legal=True,
-),
-
-("san-diego-county", "sell-rental-property"): dict(
-  h1="Done being a landlord in San Diego County.",
-  title="Sell a Tenant-Occupied Rental in San Diego County | HARDT",
-  desc="San Diego layers city tenant protections on state law. Selling with tenants in place sidesteps the hardest parts: no evictions, no vacancy, no repairs.",
-  lede="Between state law and the city&rsquo;s own ordinance, the expensive path is emptying the building. So don&rsquo;t.",
-  intro=(
-    "<p>San Diego is the strictest rental market we buy in. Statewide "
-    "just-cause rules cover most older rentals, and inside the city of San "
-    "Diego the 2023 Tenant Protections Ordinance goes further: no-fault "
-    "terminations come with relocation payments, typically two months&rsquo; rent, "
-    "and the ordinance is enforced. The traditional advice (&ldquo;get the unit "
-    "vacant, renovate, then list&rdquo;) now means months of carrying costs plus "
-    "a relocation cheque before you&rsquo;ve earned a dollar.</p>"
-    "<p>Selling occupied deletes that whole chapter. The tenancy transfers "
-    "with the deed, the tenant&rsquo;s rights ride along undisturbed, and you&rsquo;re "
-    "out at a number you saw the math on, without ever serving a notice.</p>"),
-  facts=("stock", "dtt", "recorder"),
-  narr_h="The maths of vacant-first, locally",
-  narr=(
-    "<p>Run the vacant-first plan against a real East County duplex: a "
-    "no-fault termination with relocation assistance, a month or three of "
-    "vacancy, a renovation on a 1960s building where the plumbing predates "
-    "everyone involved, then commissions on the resale. It&rsquo;s common for "
-    "that path to net less than an honest occupied price, before counting "
-    "the risk that a termination is challenged, which in this city is a "
-    "risk with teeth.</p>"
-    "<p>We take the building as it stands: mid-lease or month-to-month, "
-    "Section 8 with the housing authority paperwork, deposits prorated "
-    "through escrow like any other credit. Your tenants keep their home; "
-    "you keep your equity and your weekends.</p>"),
-  faq=[
-    ("Does the city&rsquo;s ordinance apply to my rental?",
-     "<p>If the property is inside San Diego city limits, very likely: the 2023 ordinance covers most tenancies, with relocation payments on no-fault terminations. County-area and other-city rentals answer mainly to state law. Either way, selling with the tenant in place means the question never gets tested.</p>"),
-    ("My tenant is behind on rent. Can I still sell?",
-     "<p>Yes. Arrears, a payment plan, even an eviction already in motion. We&rsquo;ve bought through all of it. The situation gets priced honestly and handled after close by us, within the law, rather than by you under deadline.</p>"),
-    ("Do I have to tell my tenant I&rsquo;m selling?",
-     "<p>You have to respect notice rules for any entry. We schedule the single walkthrough legally and around their day. There&rsquo;s no requirement to market the sale to them, and because nobody is being displaced, the conversation is usually easier than landlords fear.</p>")],
-),
-
-# ═══════════════════════════════════ RIVERSIDE ═══════════════════════════════════
-
-("riverside-county", "sell-my-house-fast"): dict(
-  h1="Sell a house as&#8209;is in Riverside County.",
-  title="Sell Your House Fast in Riverside County | HARDT",
-  desc="Sell as-is in Temecula, Murrieta, Perris or Riverside. We price Mello-Roos, PACE liens and tract-stock repairs honestly. One walkthrough, one number.",
-  lede="The southwest county&rsquo;s tract stock is young enough to look fine and old enough to need everything at once. We price what&rsquo;s actually there.",
-  intro=(
-    "<p>Riverside County as-is sales have a particular shape. The house is "
-    "usually 1985&ndash;2010 tract (Temecula, Murrieta, Perris), and what&rsquo;s "
-    "wrong isn&rsquo;t romantic old-house trouble, it&rsquo;s systems hitting end of "
-    "life together: original HVAC, a twenty-year roof in year twenty-eight, "
-    "early-90s plumbing. Cosmetically fine, mechanically due, and the open "
-    "market prices that gap harshly once inspectors put it in writing.</p>"
-    "<p>We&rsquo;d rather price it plainly at the start. You see finished value, "
-    "the systems budget, the margin, and the offer doesn&rsquo;t shrink at "
-    "week three, because there is no week three.</p>"),
-  facts=("killers", "stock", "dtt"),
-  narr_h="The two liens to find before anyone opens escrow",
-  narr=(
-    "<p>More Riverside County sales die late over tax-bill liens than "
-    "anywhere else we work, and it&rsquo;s not the sellers&rsquo; fault. PACE/HERO "
-    "financing was born in this county, so solar and efficiency assessments "
-    "are everywhere; Mello-Roos rides on most of the newer tracts. Neither "
-    "stops a sale. Both have to be found, priced, and paid or subordinated "
-    "through escrow, and a buyer who discovers them in week four is a "
-    "buyer who renegotiates or leaves.</p>"
-    "<p>We pull the preliminary title report early and read the tax bill "
-    "line by line, because we&rsquo;ve closed around both a hundred times. If "
-    "your house is in the city of Riverside proper, we&rsquo;ll also flag the "
-    "one local cost quirk: transfer tax there is double the county rate,"
-    " which is worth knowing before comparing offers net-to-net.</p>"),
-  faq=[
-    ("There&rsquo;s a solar loan on the house. Can you still buy it?",
-     "<p>Yes. This is the county where solar liens were invented, and we deal with them weekly. Leased panels, owned-but-financed, PACE assessments on the tax bill: each has a clean path through escrow. Bring whatever paperwork you have and we&rsquo;ll identify which one you&rsquo;ve got.</p>"),
-    ("What&rsquo;s my Mello-Roos and does it kill my price?",
-     "<p>It&rsquo;s on your property-tax bill as a special-district line, common across newer Temecula, Murrieta and French Valley tracts. It doesn&rsquo;t kill anything. It&rsquo;s a known monthly cost we and every informed buyer price in. Surprises kill deals; the assessment itself doesn&rsquo;t.</p>"),
-    ("How fast can you close out here?",
-     "<p>Around two weeks with clean title. We batch southwest-county trips, so tell us your timing. Walkthroughs usually land within a few days, and the eSubmit-era county machinery records same-day through the title company.</p>")],
-),
-
-("riverside-county", "inherited-house"): dict(
-  h1="An inherited house in Riverside County.",
-  title="Sell an Inherited House in Riverside County | HARDT",
-  desc="Riverside probate splits by region: Temecula cases go to Murrieta, not downtown. We buy inherited houses as-is, on the court's timeline.",
-  lede="Which courthouse hears the estate depends on where the house sits, and for the southwest county, that&rsquo;s Murrieta, not a drive downtown.",
-  intro=(
-    "<p>Riverside County runs probate through regional venues: the Historic "
-    "Courthouse downtown for the western county, the Southwest Justice "
-    "Center in Murrieta for Temecula, Murrieta and the valley around them. "
-    "For heirs, that geography is good news: a Temecula estate is handled "
-    "twenty minutes away, filings go through the court&rsquo;s online portal, and "
-    "out-of-area executors can keep the whole thing at arm&rsquo;s length.</p>"
-    "<p>Our part is the house itself. Contents stay, maintenance stops "
-    "being your problem at close, and if the court&rsquo;s calendar says three "
-    "months, we&rsquo;re the buyer still standing there in three months.</p>"),
-  facts=("probate", "stock", "dtt"),
-  narr_h="Court confirmation, and the overbid that can help you",
-  narr=(
-    "<p>If the representative&rsquo;s authority is limited, a Riverside probate "
-    "sale gets confirmed in court, and this county runs its overbid "
-    "process on its own local form, with competing bidders invited to raise "
-    "the price at the confirmation hearing. Sellers fear that step; it can "
-    "actually work for the estate, since our offer sets a court-tested "
-    "floor and any overbid only raises what the heirs receive. We stay in "
-    "at our number and we don&rsquo;t flinch if someone outbids us honestly.</p>"
-    "<p>One estate-specific cost note: inherited southwest-county houses "
-    "often carry the same PACE assessments and Mello-Roos as everything "
-    "else built there since the nineties. Those surface in the estate&rsquo;s "
-    "title report, not as a crisis, just as line items the offer already "
-    "accounts for.</p>"),
-  faq=[
-    ("Which court will the estate go through?",
-     "<p>By region: southwest-county houses (Temecula, Murrieta, the valley) are heard at the Southwest Justice Center in Murrieta; western-county houses at the Historic Courthouse downtown. Your attorney files either way through the court&rsquo;s eSubmit portal.</p>"),
-    ("What if the court has to confirm the sale?",
-     "<p>Then the hearing includes the county&rsquo;s overbid procedure: open competitive bidding above our accepted offer, on the court&rsquo;s local form. It adds a few weeks and can only raise the estate&rsquo;s proceeds. We&rsquo;re comfortable with it and will walk you through what to expect.</p>"),
-    ("Grandma&rsquo;s house has solar panels she financed. Whose problem is that now?",
-     "<p>The estate&rsquo;s, technically, but practically, ours to solve in escrow. Financed panels and PACE assessments follow the property, get paid or subordinated at close, and are priced into the offer so there&rsquo;s no late surprise for the heirs.</p>")],
-),
-
-("riverside-county", "stop-foreclosure"): dict(
-  h1="Behind on payments in Riverside County.",
-  title="Facing Foreclosure in Riverside County? | HARDT",
-  desc="California's foreclosure clock in Riverside County, why PACE liens make defaults here different, and every option on the table, stated plainly.",
-  lede="Same statewide clock as everywhere, with one local twist: the other liens on the tax bill, and what they do to your real number.",
-  intro=(
-    "<p>The timeline itself is state law: a recorded Notice of Default, "
-    "three months to reinstate, then at least twenty days&rsquo; notice before "
-    "any auction: about 111 days minimum, usually more. Use the early "
-    "part. Reinstatement, a lender modification, a counselled workout, or "
-    "a controlled sale all work better with weeks in hand than days.</p>"
-    "<p>What&rsquo;s distinctly Riverside about default is the second lien "
-    "stack. This county pioneered PACE financing, and a default here often "
-    "involves a mortgage <em>plus</em> a tax-bill assessment plus, in the newer "
-    "tracts, Mello-Roos, which changes both your payoff math and what a "
-    "rescue plan has to cover. Getting the full lien picture is step one, "
-    "and it&rsquo;s free.</p>"),
-  facts=("killers", "dtt", "recorder"),
-  narr_h="Your equity math has more lines here",
-  narr=(
-    "<p>People in default usually know their mortgage balance and guess at "
-    "the rest. In southwest Riverside the rest matters: a PACE assessment "
-    "can be tens of thousands senior to everything, arrears accrue on the "
-    "special taxes too, and an auction pays that stack before you see a "
-    "dollar. A controlled sale prices the same stack transparently. We "
-    "show the payoff lines one by one, and what&rsquo;s left is genuinely "
-    "yours rather than what an auction happened to leave.</p>"
-    "<p>And because the county recorder actively pursues even unrecorded "
-    "transfers for tax, beware of anyone proposing clever title moves to "
-    "&ldquo;buy time.&rdquo; The lawful options are the boring ones listed above. "
-    "They&rsquo;re also the ones that actually preserve money.</p>"),
-  faq=[
-    ("What&rsquo;s actually recorded against my house?",
-     "<p>The Notice of Default and any sale notice are public records with the county recorder, and your full lien picture (mortgage, PACE, special taxes) shows in a preliminary title report. We&rsquo;ll help you pull both so you&rsquo;re planning from facts. No charge, no obligation.</p>"),
-    ("Can a sale still happen if there&rsquo;s no equity left after everything?",
-     "<p>Sometimes: a short sale with lender approval, but that&rsquo;s a lender-and-counsellor conversation first, and we&rsquo;ll say so honestly rather than string you along. Where there is equity, which is common here, a pre-auction sale protects it.</p>"),
-    ("Are you a foreclosure consultant?",
-     "<p>No, and California law is strict about who is. We charge no fees, offer no rescue services, and buy property only as a principal. Free help exists: a HUD-approved housing counsellor can review every option with no stake in your answer, and we&rsquo;ll tell you the same thing on the phone.</p>")],
-  legal=True,
-),
-
-("riverside-county", "sell-rental-property"): dict(
-  h1="Done being a landlord in Riverside County.",
-  title="Sell a Rental With Tenants in Riverside County | HARDT",
-  desc="Sell a tenant-occupied Riverside County rental as-is: mid-lease, Section 8, or behind on rent. The tenancy transfers with the deed. No evictions.",
-  lede="The rental you bought in 2005 did its job. Getting out shouldn&rsquo;t require getting anyone else out.",
-  intro=(
-    "<p>A lot of Riverside County rentals are accidental: the starter house "
-    "kept after a move, the 2009 foreclosure-era buy that became someone&rsquo;s "
-    "home for a decade. Now the owner is done, and discovers the exit the "
-    "internet recommends means terminating a tenancy under state just-cause "
-    "rules, floating a vacant tract house through a renovation, then paying "
-    "commissions on the resale.</p>"
-    "<p>The occupied sale is simpler in every dimension: the lease and the "
-    "deposit transfer through escrow, rent prorates to the day of closing, "
-    "and the tenant&rsquo;s next landlord is a company that fixes things. One "
-    "walkthrough, scheduled inside the legal notice rules and around your "
-    "tenant&rsquo;s shift pattern.</p>"),
+    "<p>Most landlords who call us about a Sacramento rental are not trying "
+    "to get rid of a tenant. They are trying to get out of being a landlord, "
+    "and they have been told the house has to be empty and presentable before "
+    "it can be sold. It does not. We buy with the tenancy in place, on "
+    "whatever terms it already runs, and the tenant keeps living there "
+    "through the sale and after it.</p>"
+    "<p>That matters more here than it used to. Statewide just-cause rules "
+    "apply to most older rentals, and the City of Sacramento layers its own "
+    "tenant protections on top, including relocation assistance on no-fault "
+    "terminations. Selling with the tenant in place sidesteps the no-fault "
+    "question completely, which is a large part of why those calls come.</p>"),
   facts=("stock", "killers", "dtt"),
-  narr_h="What we actually check on a tract rental",
+  narr_h="The tired rental, honestly priced",
   narr=(
-    "<p>The southwest county&rsquo;s rental stock is mostly the same 1985&ndash;2010 "
-    "tract as its owner-occupied stock, and it ages the same way: HVAC, "
-    "roof, water heater, sometimes the early-90s plumbing. Long tenancies "
-    "hide this. Nobody calls about the roof until it leaks, so we "
-    "assume systems-age by era rather than trusting a quick look, and the "
-    "offer says so line by line. No post-inspection renegotiation, because "
-    "the inspection thinking already happened.</p>"
-    "<p>Two paper items to have handy: the lease (for the transfer) and "
-    "the property-tax bill (because if there&rsquo;s Mello-Roos or a PACE "
-    "assessment riding on it, and out here there often is. We price "
-    "around it upfront). Section 8? The housing-authority relationship "
-    "transfers; your tenant&rsquo;s voucher isn&rsquo;t disturbed.</p>"),
+    "<p>Rentals in this county are frequently the post-war ranch stock of "
+    "Arden, North Highlands, Rancho Cordova and the central grid, and they "
+    "frequently carry a decade of deferred maintenance that a tenancy made "
+    "easy to postpone. We are not going to ask you to fix that between "
+    "tenancies. We read it into the price plainly and take it on.</p>"
+    "<p>We also do not need the house staged, emptied or shown on weekends. "
+    "One walkthrough, arranged at a time that respects the tenant&rsquo;s notice "
+    "rights, is enough for us to price it. Section 8 is no obstacle either: "
+    "the housing authority relationship runs with the property, and we have "
+    "carried vouchers through closing without disturbing anyone.</p>"),
   faq=[
-    ("My tenant&rsquo;s lease runs another 14 months. Do I wait?",
-     "<p>No: the lease conveys with the property. We step into it exactly as written, terms and deposit intact, and the tenant&rsquo;s situation on the day after closing looks identical to the day before, minus the deferred maintenance.</p>"),
-    ("Is my newer rental even covered by AB 1482?",
-     "<p>Much of the southwest county&rsquo;s stock is young enough that the state law&rsquo;s fifteen-year rolling exemption matters, so check the certificate-of-occupancy date rather than guessing. Either way it doesn&rsquo;t change our process: we buy occupied and nobody needs terminating.</p>"),
-    ("The tenants stopped paying during COVID and never caught up. Now what?",
-     "<p>We&rsquo;ve bought through exactly this. Arrears get disclosed and priced, any case in progress transfers to us to resolve lawfully, and you stop accruing the problem the day escrow closes. It&rsquo;s a worse story to carry than to sell.</p>")],
+    ("Does my tenant have to move out before closing?",
+     "<p>No. That is the point of selling to us. The tenancy transfers with the property on its existing terms, the deposit transfers with it, and the tenant simply gets a new owner and new payment instructions. No notice, no eviction, no vacancy.</p>"),
+    ("What if the tenant is behind on rent, or the lease is a handshake?",
+     "<p>Both are common and neither stops the sale. Tell us what the arrangement actually is rather than what it is supposed to be, and we price from the truth. Arrears are our problem after closing, not a reason to retrade.</p>"),
+    ("Do I need to give notice or disclose the sale to my tenant?",
+     "<p>You will need to give proper notice to enter for the walkthrough, and after closing the tenant has to be told who owns it and where the rent goes. Beyond that, selling an occupied rental is ordinary. We will coordinate the handover so the tenant hears it clearly and once.</p>")],
 ),
 
-# ══════════════════════════════ SAN BERNARDINO ══════════════════════════════
+# ═══════════════════════════════════ SAN JOAQUIN ═══════════════════════════════════
 
-("san-bernardino-county", "sell-my-house-fast"): dict(
-  h1="Sell a house as&#8209;is in San Bernardino County.",
-  title="Sell a House Fast in San Bernardino County | HARDT",
-  desc="Sell as-is in San Bernardino, Fontana, Rancho Cucamonga, Redlands or Highland. Old-stock wiring, panels and plumbing priced honestly. One number.",
-  lede="Half this county&rsquo;s housing tells its age at inspection: wiring, panels, plumbing. We price it like the builders we are and skip the theatre.",
+("san-joaquin-county", "inherited-house"): dict(
+  h1="An inherited house in San Joaquin County.",
+  title="Sell an Inherited House in San Joaquin County | HARDT",
+  desc="Stockton's probate court is openly backlogged on e-filing. We buy inherited houses as-is, contents included, and work to the court's calendar.",
+  lede="The court will tell you plainly that it is behind. Knowing that early is worth more than being reassured.",
   intro=(
-    "<p>The as-is call from San Bernardino County usually starts the same "
-    "way: the house is solid, but something an inspector will write in bold "
-    "has surfaced. Aluminium branch wiring from the &rsquo;60s and &rsquo;70s. A "
-    "Federal Pacific panel the insurer suddenly won&rsquo;t cover. Galvanised "
-    "supply lines running rusty. In the older halves of San Bernardino, "
-    "Redlands and Highland these aren&rsquo;t defects so much as the era, and "
-    "financed buyers&rsquo; lenders and insurers have grown allergic to all "
-    "three.</p>"
-    "<p>We buy the era on purpose. The renovation plan already includes the "
-    "rewire or the repipe, so the offer doesn&rsquo;t collapse when the "
-    "inspection tells us what we already priced.</p>"),
+    "<p>San Joaquin hears probate in Stockton, on East Weber Avenue, and the "
+    "court is unusually honest about its own position. Its probate page "
+    "currently warns of a significant backlog in probate e-filing, asks that "
+    "anything with a court date inside thirty days be filed in person instead "
+    "of through the portal, and asks people not to call to chase a pending "
+    "e-filing.</p>"
+    "<p>For an executor that is genuinely useful information rather than bad "
+    "news. It tells you the calendar is the real constraint, and that a "
+    "petition dropped into the portal three weeks before a hearing may simply "
+    "not be reached in time. It also tells you to build the sale around the "
+    "court rather than around a buyer&rsquo;s deadline. The court does publish "
+    "probate notes and tentative rulings ahead of the date, so you can see "
+    "where a petition stands before you appear.</p>"),
+  facts=("probate", "recorder", "stock"),
+  narr_h="The old Stockton estate house",
+  narr=(
+    "<p>Central and downtown Stockton holds some of the oldest housing in the "
+    "valley: Victorians, Craftsman bungalows and early cottages, most of them "
+    "from the first four decades of the last century. An estate house here is "
+    "usually in that group, and condition runs the full range street by "
+    "street, which is exactly why a formula cannot price it and why out-of-"
+    "town buyers get it wrong in both directions.</p>"
+    "<p>There is a paperwork trap worth knowing about too, because it stalls "
+    "more self-filed deeds in this county than anything else. The transfer "
+    "tax declaration has to be written into the body of the deed and signed "
+    "by the grantor, and it has to name the city or say unincorporated. If "
+    "you are claiming an exemption, and most transfers out of an estate are "
+    "exempt, the exemption code has to appear on the face of the document "
+    "with an affidavit handed in at the counter. Recorder staff are not "
+    "permitted to tell you which exemption applies. A title company does this "
+    "in its sleep; a grieving family filing by hand often does not.</p>"),
+  faq=[
+    ("How long does probate take here?",
+     "<p>Longer than the statute suggests, and the court says so itself: it is carrying a significant e-filing backlog and asks that filings with a hearing inside thirty days be brought in person. Plan in months. Probate notes and tentative rulings are published ahead of hearings, so your attorney can see what needs clearing before the date.</p>"),
+    ("Can you buy before the probate closes?",
+     "<p>Frequently, yes, depending on the authority the court gave the representative and how title was held. Full authority usually allows the sale to proceed; limited authority may require court confirmation. Your probate attorney makes that determination and we work to whichever answer comes back.</p>"),
+    ("The house is full of forty years of belongings. Do I have to clear it?",
+     "<p>No. We buy contents in place, routinely. Take what matters to you and leave everything else, including the garage and the paperwork. Emptying the house is the part families dread most and it is the part we take on.</p>")],
+),
+
+("san-joaquin-county", "sell-my-house-fast"): dict(
+  h1="Sell a house as&#8209;is in San Joaquin County.",
+  title="Sell Your House Fast in San Joaquin County | HARDT",
+  desc="Sell as-is anywhere in San Joaquin County: old Stockton cottages, north Stockton ranches, Lodi, Tracy and Manteca. One walkthrough, one number.",
+  lede="We price the street the house is actually on, not the county average.",
+  intro=(
+    "<p>This county is really several markets wearing one name. Central "
+    "Stockton is pre-war housing where condition changes block to block. The "
+    "1950s through 1970s rings, Lincoln Village, Quail Lakes and north "
+    "Stockton, are ranch stock with the usual mid-century systems behind the "
+    "walls. Lodi mixes genuinely old in-town housing with much newer edges. "
+    "Tracy, Mountain House, Lathrop and Manteca are largely newer commuter "
+    "tract that fails in entirely different ways.</p>"
+    "<p>An average price for San Joaquin County is close to meaningless "
+    "across that spread, which is why a lot of out-of-area cash offers here "
+    "are either insulting or quietly withdrawn after inspection. We price "
+    "from the street, show the arithmetic behind the number, and hold it. If "
+    "a contractor you trust says our repair figure is inflated, tell us "
+    "before closing rather than wondering afterwards.</p>"),
   facts=("stock", "killers", "dtt"),
-  narr_h="Valley floor and High Desert are different sales",
+  narr_h="What as&#8209;is actually means here",
   narr=(
-    "<p>Down the hill, the sale is straightforward: e-recording works "
-    "same-day through the title company, city stock is on city services, "
-    "and with clean title we close in about two weeks. Up the Cajon Pass "
-    "it&rsquo;s a different transaction: wells, septic, and a county health "
-    "department that wants a percolation test on file before septic "
-    "permits move. Financed buyers routinely lose escrow weeks to well "
-    "flow tests and septic certifications; cash exists to skip exactly "
-    "that queue, and it&rsquo;s much of why we&rsquo;re useful to High Desert "
-    "sellers.</p>"
-    "<p>Either side of the pass, what you don&rsquo;t do is fix anything first. "
-    "The number reflects the house as it stands, and the math behind it "
-    "is on the table, not behind a curtain.</p>"),
+    "<p>When we say as-is we mean it structurally, not cosmetically. A "
+    "foundation that has moved, a roof past its second life, original "
+    "galvanised supply, a panel an insurer has declined: all priced in, none "
+    "of it yours to fix. A half-finished repair is usually worth less than no "
+    "repair at all on the open market, because it converts into questions a "
+    "financed buyer&rsquo;s lender puts in writing.</p>"
+    "<p>The county-specific one is water. Much of San Joaquin sits behind "
+    "Delta levees, and flood designation drives both insurability and what a "
+    "lender will agree to, so two houses a mile apart can get very different "
+    "answers. On the Delta margins, peat soils settle, and a foundation that "
+    "has moved with the ground is the sort of repair a retail buyer&rsquo;s lender "
+    "wants solved before closing rather than after. We do not need those "
+    "answers in hand before we commit.</p>"),
   faq=[
-    ("The insurance company just non-renewed over the electrical panel. Can you still buy?",
-     "<p>Yes. Federal Pacific and Zinsco panels are a known quantity for us; the panel swap is in our renovation budget before we ever see yours. Your sale doesn&rsquo;t need the insurer&rsquo;s blessing; our purchase doesn&rsquo;t either.</p>"),
-    ("My house is on a well and septic near Phelan. Does that slow you down?",
-     "<p>Less than it slows anyone else. County health wants its paperwork (percolation records for septic work, and buyers typically want well tests), but as a cash buyer we&rsquo;re not waiting on a lender&rsquo;s checklist. We test for our own information and close on schedule.</p>"),
-    ("What does closing actually cost me here?",
-     "<p>Transfer tax is $0.55 per $500 with no city add-ons in the cities we buy in, escrow and title fees are negotiated in the offer, and there are no commissions because nobody is brokering anything. The offer states who pays what, in writing.</p>")],
+    ("How fast can you close?",
+     "<p>Roughly two weeks from the first call when title is clean, with the walkthrough in the first few days. A lien, a probate or an unresolved septic or flood question adds time, but that is paperwork moving rather than us stalling.</p>"),
+    ("Do I pay transfer tax when I sell?",
+     "<p>The county documentary transfer tax is $0.55 per $500 on anything over $100, computed net of liens already of record, which is $1.10 per thousand. Stockton adds a small city tax of its own, $0.275 per $500, so a Stockton sale runs about $1.65 per thousand and the rest of the county $1.10. One note, because an old figure still circulates: Stockton is sometimes quoted at $3.00 per thousand. That was a charter ordinance that has since been replaced.</p>"),
+    ("The house is on a well and septic. Will you still buy it?",
+     "<p>Yes. Out in the unincorporated and ag-adjacent parts of the county that is normal, and it is one of the main reasons conventional sales here fall through, because a lender wants the system certified and sometimes it cannot be. We price the condition and the permit history as they are and take the risk on ourselves.</p>")],
 ),
 
-("san-bernardino-county", "inherited-house"): dict(
-  h1="An inherited house in San Bernardino County.",
-  title="Inherited a House in San Bernardino County? | HARDT",
-  desc="San Bernardino probate is heard in Fontana and Victorville, not downtown. We buy inherited houses as-is, contents included, on the court's clock.",
-  lede="Probate here moved. Fontana and Victorville hear the county&rsquo;s estates now. The house, meanwhile, can wait exactly as it is.",
+("san-joaquin-county", "stop-foreclosure"): dict(
+  h1="Behind on payments in San Joaquin County.",
+  title="Facing Foreclosure in San Joaquin County? | HARDT",
+  desc="How California's foreclosure timeline runs in San Joaquin County, what your options are at each stage, and straight answers with no pressure.",
+  lede="The letters are designed to feel final. The calendar underneath them usually is not.",
   intro=(
-    "<p>First practical fact most San Bernardino County heirs learn: since "
-    "early 2024, probate isn&rsquo;t heard at the downtown Justice Center. "
-    "Decedents&rsquo; estates are filed and heard in Fontana, or Victorville "
-    "for the High Desert, and the examiner&rsquo;s &ldquo;probate notes&rdquo; on your "
-    "petition post to the court&rsquo;s portal two weeks before the hearing. "
-    "Clear those notes early and the estate moves; ignore them and the "
-    "hearing continues to a later date, which is how six months becomes "
-    "ten.</p>"
-    "<p>None of that requires the house to be touched. We buy estate "
-    "houses full, tired, and exactly as the last decade left them.</p>"),
-  facts=("probate", "stock", "killers"),
-  narr_h="The estate house, valley and desert editions",
+    "<p>Foreclosure in California runs on a statutory clock rather than the "
+    "servicer&rsquo;s discretion. A recorded Notice of Default opens a three-month "
+    "window in which the loan can be reinstated. Only after that can a Notice "
+    "of Trustee&rsquo;s Sale be recorded, and the auction itself comes no sooner "
+    "than twenty days later. About a hundred and eleven days at the absolute "
+    "minimum, and in practice usually more.</p>"
+    "<p>This page sets out what happens at each stage and what the real "
+    "options are, including the ones that do not involve selling to us. We "
+    "are not foreclosure consultants, we do not charge for a conversation, "
+    "and if reinstating or listing is the better outcome for you we will say "
+    "so. Nothing on this page is legal or financial advice.</p>"),
+  facts=("killers", "stock", "recorder"),
+  narr_h="Where the time actually goes",
   narr=(
-    "<p>The valley-floor estate house is the county&rsquo;s old stock in "
-    "concentrate: a Redlands or San Bernardino bungalow owned since the "
-    "&rsquo;70s, original wiring and plumbing, and forty years of contents. "
-    "Heirs get quoted renovation numbers that assume a live-in owner&rsquo;s "
-    "patience. We quote as-is and take the contents question off the "
-    "table entirely.</p>"
-    "<p>The High Desert estate house adds infrastructure: well, septic, "
-    "maybe a parcel line nobody ever surveyed. Out-of-town heirs "
-    "underestimate how much these complicate a financed sale (well "
-    "tests, septic pump-and-certify, county health paperwork), and "
-    "overestimate what the market pays for acreage. We&rsquo;ve bought both "
-    "editions; the honest number comes with the reasoning attached.</p>"),
+    "<p>At this stage the thing that most often costs a San Joaquin seller "
+    "their remaining weeks is not the lender. It is a conventional buyer "
+    "whose financing runs into the county&rsquo;s standing questions: a flood "
+    "designation behind a Delta levee, a septic system that will not certify, "
+    "a foundation that has settled on peat ground. Each of those sends an "
+    "underwriter back for more, and an escrow that pauses while the trustee&rsquo;s "
+    "sale date keeps coming is the worst position to be in.</p>"
+    "<p>Because we buy for our own account without financing, there is no "
+    "appraisal and no determination to wait on. A sale that pays the lender "
+    "through escrow stops the foreclosure right up until the auction "
+    "actually happens. It gets genuinely tight in the final two weeks, which "
+    "is the honest reason to make the call early rather than at the end.</p>"),
   faq=[
-    ("Where does the estate get filed now?",
-     "<p>Fontana District for most of the county, Victorville for the High Desert. Downtown San Bernardino stopped hearing probate in February 2024. Your attorney will know; if you&rsquo;re doing it yourself, check the court&rsquo;s &ldquo;where probate cases are filed&rdquo; order before driving anywhere.</p>"),
-    ("What are probate notes and why do they matter to selling?",
-     "<p>They&rsquo;re the court examiner&rsquo;s published list of what&rsquo;s missing or defective in a filing, posted online about two weeks pre-hearing. Estates that clear their notes keep their dates; estates that don&rsquo;t get continued. Since our purchase rides the court&rsquo;s calendar, those notes are effectively the sale&rsquo;s schedule too.</p>"),
-    ("The family house is in Phelan on a well. Will that sink the estate sale?",
-     "<p>No. It narrows the buyer pool to people who understand wells and septic, which is a category we&rsquo;re squarely in. We price the infrastructure honestly, handle the county-health paperwork, and don&rsquo;t need a lender&rsquo;s comfort to close.</p>")],
+    ("Can I still sell after a Notice of Default?",
+     "<p>Yes. The NOD does not take the house or your right to sell. Until the trustee&rsquo;s sale takes place, paying the loan off through escrow ends the process. Sooner is easier, but late is not the same as too late.</p>"),
+    ("What happens if it goes to auction anyway?",
+     "<p>Even then state law gives eligible owner-occupant bidders and tenants a window after the auction to match or beat the winning bid on properties of one to four units. It is a narrow path and it is worth asking a lawyer about rather than relying on, but it exists.</p>"),
+    ("Does talking to you obligate me to anything?",
+     "<p>No. No fee, nothing to sign to get a number, no obligation once you have one. If the better answer is a reinstatement, a loan modification or a listing, we will tell you that and you will not hear from us again unless you call.</p>")],
 ),
 
-("san-bernardino-county", "stop-foreclosure"): dict(
-  h1="Behind on payments in San Bernardino County.",
-  title="Facing Foreclosure in San Bernardino County? | HARDT",
-  desc="The California foreclosure timeline as it plays out in San Bernardino County, your options at each stage, and honest answers without the pressure.",
-  lede="The clock is state law. What you do with it (reinstate, negotiate, sell, or get counselled) is the part you still control.",
+("san-joaquin-county", "sell-rental-property"): dict(
+  h1="Selling a tenant&#8209;occupied rental in San Joaquin County.",
+  title="Sell a Rental Property in San Joaquin County | HARDT",
+  desc="Sell a tenant-occupied Stockton or Lodi rental with no eviction and no vacancy. The tenancy and the deposit transfer at close, on existing terms.",
+  lede="Nobody has to move for this sale to happen.",
   intro=(
-    "<p>From the day a Notice of Default records with the county, "
-    "California gives you three months before a sale can even be noticed, "
-    "and at least twenty more days before an auction: roughly 111 days "
-    "minimum, longer in practice. San Bernardino&rsquo;s recorder runs same-day "
-    "e-recording, so the documents in your mail are usually current; the "
-    "dates on them, not the tone of the letters around them, are what "
-    "matter.</p>"
-    "<p>Every option stays on this table until late: reinstatement, a "
-    "modification or forbearance from the lender, a HUD-counselled plan, "
-    "or a sale you control before the auction controls it for you. We&rsquo;re "
-    "the last of those, and only when it&rsquo;s genuinely your best number.</p>"),
-  facts=("recorder", "stock", "dtt"),
-  narr_h="Equity in an affordable county",
+    "<p>The landlords who call us here are usually not trying to remove a "
+    "tenant. They are trying to stop being a landlord, often after years of "
+    "it, and somebody has told them the house needs to be empty and tidy "
+    "before anyone will buy it. That is not true. We buy with the tenancy in "
+    "place, on the terms it already runs, and the tenant stays through the "
+    "sale and afterwards.</p>"
+    "<p>State just-cause and rent-cap law is the operative layer for most "
+    "older rentals in this county, and neither Stockton nor Lodi adds a local "
+    "ordinance on top of it. A good share of the rental stock here is Section "
+    "8, and that is not an obstacle: the housing authority relationship runs "
+    "with the property, and we have carried vouchers through closing without "
+    "disturbing a tenancy.</p>"),
+  facts=("stock", "killers", "dtt"),
+  narr_h="The long&#8209;held rental",
   narr=(
-    "<p>San Bernardino has long been where Southern California&rsquo;s "
-    "first-time buyers could actually buy, which means many defaults "
-    "here sit on houses bought years ago with real appreciation behind "
-    "them. That equity is precisely what an auction burns: bidders "
-    "discount for unknowns, and the discount comes out of your side of "
-    "the ledger. A controlled pre-auction sale converts the same equity "
-    "at a price you examined, with the payoff lines shown.</p>"
-    "<p>If the arithmetic is thinner (recent purchase, low equity), "
-    "we&rsquo;ll say that plainly too, because a short sale or a counselled "
-    "workout beats pretending. The conversation costs nothing and "
-    "commits you to nothing; the recorded dates cost nothing to check, "
-    "and we&rsquo;ll help you check them.</p>"),
+    "<p>A lot of the rentals we are shown in this county have been held for "
+    "twenty years or more, often in central Stockton or the north Stockton "
+    "ranch tracts, and they carry the maintenance a long tenancy makes easy "
+    "to defer. We are not going to ask you to catch that up between tenants "
+    "or to make the house presentable for weekend showings. We read the "
+    "condition into the price and take it from there.</p>"
+    "<p>One walkthrough, arranged with proper notice and at a time that "
+    "respects the tenant, is enough for us to price the property. If the "
+    "paperwork is thin, a lease that ran out years ago and became a monthly "
+    "arrangement, a deposit nobody can document, that is ordinary and we work "
+    "with what actually exists rather than what should.</p>"),
   faq=[
-    ("How do I find out exactly what&rsquo;s been recorded?",
-     "<p>The NOD and any sale notice are public at the county recorder: the office e-records same-day, so the record is current. We&rsquo;ll pull what&rsquo;s filed against your address and read you the actual dates, free, whether or not we ever talk again.</p>"),
-    ("The house needs work I can&rsquo;t afford. Does that close the sale option?",
-     "<p>No. It just changes which buyers are real. This county&rsquo;s older stock in default often needs the classic trio (wiring, panel, plumbing), which financed buyers struggle with on a deadline. We price the work in and close on the calendar you&rsquo;re actually facing.</p>"),
-    ("Someone offered to &ldquo;take over my payments.&rdquo; Should I?",
-     "<p>Be very careful. Subject-to arrangements on a house in default are where sellers get hurt, and California law regulates equity purchases from owners in foreclosure for exactly that reason. Have any such offer read by an attorney or HUD counsellor first. Our approach is the boring one: a recorded sale, escrow, your payoff shown line by line.</p>")],
-  legal=True,
-),
-
-("san-bernardino-county", "sell-rental-property"): dict(
-  h1="Done being a landlord in San Bernardino County.",
-  title="Sell a Rental in San Bernardino County | HARDT",
-  desc="Sell a tenant-occupied San Bernardino County rental as-is: deferred maintenance, Section 8, arrears and all. The tenancy transfers. No evictions.",
-  lede="A decade of deferred maintenance between tenancies is normal here. We price it plainly. You don&rsquo;t fix it, and nobody gets displaced.",
-  intro=(
-    "<p>The San Bernardino County rental we see most is a workhorse: "
-    "bought affordably, rented continuously, maintained reactively. After "
-    "ten or fifteen years the gap between rent-ready and market-ready has "
-    "grown to a renovation, and the owner is being told to empty the "
-    "house, spend the renovation, and list, all to reach buyers who&rsquo;ll "
-    "then inspect the &rsquo;60s wiring anyway.</p>"
-    "<p>Selling occupied skips the whole sequence. State just-cause law "
-    "keeps termination genuinely costly; transferring the tenancy costs "
-    "nothing. Lease, deposit and the housing-authority relationship (if "
-    "it&rsquo;s a Section 8 tenancy) all move through escrow, and your tenant&rsquo;s "
-    "Tuesday is undisturbed.</p>"),
-  facts=("stock", "dtt", "recorder"),
-  narr_h="Pricing the workhorse honestly",
-  narr=(
-    "<p>We assume era-typical systems rather than hoping: galvanised "
-    "plumbing and aluminium-wiring-vintage electrics in the older valley "
-    "stock, roofs by decade, panels by brand. Long tenancies mask "
-    "condition: tenants report failures, not fatigue, so our number "
-    "is built from what the era says is behind the walls, and we show "
-    "that reasoning instead of discovering it dramatically after a "
-    "contract is signed.</p>"
-    "<p>Bring the lease and the last tax bill to the first call. "
-    "Everything else (the walkthrough inside legal notice rules, the "
-    "deposit proration, the arrears conversation if there is one) is "
-    "process we&rsquo;ve run many times, and it lands gently on the person "
-    "living there.</p>"),
-  faq=[
-    ("My rental is in rough shape and occupied. Do you need it vacant to assess it?",
-     "<p>No. One walkthrough, legally noticed and scheduled around your tenant, is enough, and where access is genuinely difficult we can work from era, exterior and what you can tell us, with the assumptions written into the offer.</p>"),
-    ("It&rsquo;s a Section 8 tenancy. Does that complicate the sale?",
-     "<p>It changes the paperwork, not the outcome. The housing-authority contract moves with ownership, inspections continue on their cycle, and the voucher is untouched. We&rsquo;ve carried Section 8 tenancies through closing repeatedly. It&rsquo;s routine.</p>"),
-    ("Can I sell if I&rsquo;ve already started an eviction?",
-     "<p>Yes. Disclose where the case stands and we&rsquo;ll price and plan around it. The matter transfers with the property and we resolve it lawfully after close. It&rsquo;s usually better for everyone than racing the courthouse.</p>")],
+    ("Does the tenant have to leave before closing?",
+     "<p>No. The tenancy transfers with the property on its existing terms, the deposit transfers with it, and the tenant gets a new owner and new payment details. No notice to vacate, no eviction, no vacancy in between.</p>"),
+    ("The tenant is behind, or there is no written lease. Does that kill it?",
+     "<p>Neither does. Tell us the real arrangement instead of the official one and we price from that. Arrears become our problem after closing, not a reason to come back and renegotiate.</p>"),
+    ("What about a Section 8 tenancy?",
+     "<p>No problem at all. The housing authority contract runs with the property and we take it over at close. The tenant keeps the voucher, the home and the terms. We handle the paperwork with the authority.</p>")],
 ),
 
 # ══════════════════════════════════ KERN ══════════════════════════════════
@@ -655,13 +470,13 @@ M = {
     "guessing either lowballs you to stay safe or renegotiates when the "
     "guess breaks. We don&rsquo;t need to do either.</p>"
     "<p>The stock we buy most is Bakersfield&rsquo;s 1950s&ndash;70s core: same "
-    "mid-century systems story as coastal counties, at a price point where "
+    "mid-century systems story as the capital region, at a price point where "
     "every repair dollar shows in the outcome.</p>"),
   facts=("stock", "killers", "recorder"),
   narr_h="Tight math, stated out loud",
   narr=(
     "<p>Here&rsquo;s the honest version of Kern economics: a renovation that "
-    "pencils easily in Chula Vista can fail to pencil in Wasco, because "
+    "pencils easily in Sacramento can fail to pencil in Wasco, because "
     "the finished value ceiling is lower while the cost of a roof is not. "
     "That&rsquo;s why some Kern &ldquo;fixer&rdquo; listings sit for months: the math "
     "doesn&rsquo;t work at the asking price, and everyone who runs it walks. "
@@ -686,7 +501,7 @@ M = {
   h1="An inherited house in Kern County.",
   title="Sell an Inherited House in Kern County, CA | HARDT",
   desc="Kern probate files at the Juvenile Justice Center in Bakersfield, and heirs often live hours away. We buy estate houses as-is, contents and all.",
-  lede="Kern estates usually come with distance: heirs in San Diego or out of state, a house in Bakersfield, and a court system nobody knows.",
+  lede="Kern estates usually come with distance: heirs up the valley or out of state, a house in Bakersfield, and a court system nobody knows.",
   intro=(
     "<p>Kern probate starts somewhere nobody guesses: the Juvenile Justice "
     "Center on College Avenue in Bakersfield. That&rsquo;s simply where the "
@@ -788,7 +603,7 @@ M = {
   narr_h="Out-of-town owner, local building",
   narr=(
     "<p>A striking share of Kern rentals belong to owners who&rsquo;ve never "
-    "lived in Kern: bought for the yield from LA or San Diego, managed "
+    "lived in Kern: bought for the yield from somewhere else, managed "
     "by phone ever since. If that&rsquo;s you, the sale can stay remote: one "
     "noticed walkthrough that we handle with the tenant directly, "
     "documents by mobile notary, proceeds by wire. The management "
