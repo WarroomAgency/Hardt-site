@@ -81,6 +81,17 @@ PHONE_E164 = "+1-279-205-3490"
 PHONE_HREF = "tel:+12792053490"
 EMAIL = "peter@hardtrealestate.com"
 
+# Entity consolidation. Only URLs verified against the live Google panel go
+# here: a sameAs pointing somewhere wrong actively confuses the entity it is
+# meant to disambiguate, and "HARDT Real Estate" already competes on the SERP
+# with unrelated Hardt brokerages in Texas and Nebraska.
+#
+# The Maps CID below is HARDT's Google Business Profile, read from the
+# knowledge panel on 20 Dec 2026. Add the Instagram profile here once the
+# exact handle is confirmed from the panel's Profiles link.
+GOOGLE_CID = "0x2d9b6e19eff2a739:0xd1af2c19b0900e9c"
+SAME_AS = [f"https://maps.google.com/maps?cid={GOOGLE_CID}"]
+
 SERVICES = [
     ("inherited-house",    "Inherited &amp; probate", "Inherited &amp; Probate Property"),
     ("sell-my-house-fast", "Sell as-is",          "Sell Your House As-Is"),
@@ -268,6 +279,7 @@ def graph(p):
         "description": ("Probate and inherited-property home buying across Northern California. HARDT buys "
                         "houses as-is directly from owners, as a principal, without assigning contracts."),
         "founder": {"@id": f"{SITE}/#peter"},
+        "sameAs": SAME_AS,
         "areaServed": [{"@type": "AdministrativeArea", "name": f"{n}, California"} for _, n, _, _ in COUNTIES],
         "contactPoint": {"@type": "ContactPoint", "telephone": PHONE_E164, "contactType": "sales",
                          "areaServed": "US-CA", "availableLanguage": "English"},
@@ -275,6 +287,7 @@ def graph(p):
     biz = {
         "@type": "LocalBusiness", "@id": f"{SITE}/#business", "name": "HARDT",
         "parentOrganization": {"@id": f"{SITE}/#org"}, "url": f"{SITE}/",
+        "sameAs": SAME_AS,
         "image": SITE + og_img("og-home"), "telephone": PHONE_E164, "email": EMAIL,
         "priceRange": "$$",
         # Service-area business: no locality published. The verification address
