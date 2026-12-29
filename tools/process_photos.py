@@ -15,9 +15,9 @@ before the extension is what matters:
     photos-in/before.jpg            -> left side of the comparison slider
     photos-in/after.jpg             -> right side (shoot from the SAME spot)
     photos-in/project-1.jpg ... -4  -> the recent-work strip
-    photos-in/county-san-diego.jpg
-    photos-in/county-riverside.jpg
-    photos-in/county-san-bernardino.jpg
+    photos-in/county-sacramento.jpg
+    photos-in/county-san-joaquin.jpg
+    photos-in/county-fresno.jpg
     photos-in/county-kern.jpg
     photos-in/og-home.jpg           -> the social share card
 
@@ -52,9 +52,9 @@ SLOTS = {
     "project-4":             (4 / 3,   1000),
     "project-5":             (4 / 3,   1000),
     "project-6":             (4 / 3,   1000),
-    "county-san-diego":      (4 / 3,   1000),
-    "county-riverside":      (4 / 3,   1000),
-    "county-san-bernardino": (4 / 3,   1000),
+    "county-sacramento":     (4 / 3,   1000),
+    "county-san-joaquin":    (4 / 3,   1000),
+    "county-fresno":         (4 / 3,   1000),
     "county-kern":           (4 / 3,   1000),
     "og-home":               (1200 / 630, 1200),
     # Team headshots — square crop for the About team cards. Peter and

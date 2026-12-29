@@ -317,7 +317,7 @@ P.append(dict(
     url="/what-we-buy/", active="/what-we-buy/",
     trail=[("/what-we-buy/", "What we buy")],
     title="What We Buy, and What We Don't | HARDT",
-    desc="Single and multi-family up to about $1.2M, in any condition, across three Northern California counties. Our buying criteria, published in full.",
+    desc="Single and multi-family up to about $1.2M, in any condition, across four Northern California counties. Our buying criteria, published in full.",
     body=f"""
 <section class="band band--tight">
   <div class="shell">
@@ -381,7 +381,7 @@ P.append(dict(
 P.append(dict(
     url="/areas/", active="/areas/",
     trail=[("/areas/", "Where we buy")],
-    title="Where We Buy: Three Northern California Counties | HARDT",
+    title="Where We Buy: Four Northern California Counties | HARDT",
     desc="HARDT buys houses across Sacramento, San Joaquin, Fresno and Kern counties, from the capital region down the valley, with every walkthrough done in person.",
     body=f"""
 <section class="band band--tight">
