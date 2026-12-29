@@ -244,10 +244,112 @@ RESEARCH = {
         src="https://sgma.water.ca.gov/basinmod/basindashboard",
         srcname="DWR SGMA basin prioritisation"),
 ),
+
+ # ═══════════════════════════════════════════════════════ FRESNO COUNTY
+ # Read at source December 2026. The three facts that make Fresno different
+ # from its neighbours: a genuinely flat transfer tax, a recorder index that
+ # stops being searchable at 1981, and a rental registry with a local-contact
+ # requirement that catches out-of-area owners.
+ "fresno-county": {
+   "recorder": dict(
+     h="Recording a deed",
+     html=("The Recorder is downtown, and the thing worth knowing before you go hunting for an "
+           "old deed is where the index stops. Documents recorded on or after "
+           "<strong>1 January 1981</strong> sit in a searchable self-service index by grantor, grantee, "
+           "date, document number and type. Anything older than that &mdash; and in a county recording "
+           "since 1856, that is a great deal &mdash; exists only as scanned images of the original paper "
+           "books, with no search at all. You read them the way a clerk did in 1950, by going to the "
+           "right volume and turning pages. For an estate chasing a chain of title back through a "
+           "grandparent, that is the difference between an afternoon and a week. Staff are barred by "
+           "state law from helping prepare or advise on a document."),
+     src="https://www.fresnocountyca.gov/Departments/Recorder/Recorded-Documents",
+     srcname="Fresno County Recorder"),
+
+   "dtt": dict(
+     h="What transfer tax costs",
+     html=("Fresno is the simple one. Documentary transfer tax is <strong>$0.55 per $500</strong> of "
+           "value under Revenue &amp; Taxation Code &sect;11911, which is $1.10 per $1,000, and the "
+           "county states plainly that this is the only transfer tax imposed: any tax charged by an "
+           "incorporated city is contained within that same rate rather than added on top. There are "
+           "no monument fees here either. That matters more than it sounds. In Sacramento the same "
+           "sale inside city limits runs $3.85 per $1,000, so an estate selling a $400,000 house pays "
+           "about $440 in Fresno against roughly $1,540 in the City of Sacramento. A declaration has "
+           "to be completed and signed on every deed conveying an interest, and if no tax is due you "
+           "still enter &ldquo;0&rdquo;, sign it, and explain the reason on the document or a separate "
+           "statement under &sect;11932."),
+     src="https://www.fresnocountyca.gov/Departments/Recorder/Recorded-Documents",
+     srcname="Fresno County Recorder"),
+
+   "probate": dict(
+     h="Probate here",
+     html=("Probate is heard at the <strong>B.F. Sisk Courthouse, 1130 O Street, third floor</strong>, "
+           "and filing a petition with the Probate Clerk is what starts the proceeding. Two local "
+           "details save wasted trips. First, the probate clerk&rsquo;s counter keeps shorter hours than "
+           "the building: <strong>Monday to Thursday 8am to 3pm, and Friday only 8am to noon</strong>, "
+           "while the courthouse itself is open until five. Turning up at half past three on a Thursday "
+           "gets you nothing. Second, a Probate Examiner reviews every petition before the hearing and "
+           "publishes <strong>Probate Examiner Notes</strong> listing any deficiencies. Those notes are "
+           "a gift if you read them early, because they tell you exactly what the court wants fixed. "
+           "They have to be cured by filing a declaration, amendment or supplement &mdash; the court is "
+           "explicit that emails and faxes to the examiners do not cure anything. Since "
+           "<strong>1 July 2025</strong>, a represented party who has appeared must accept electronic "
+           "service under Code of Civil Procedure &sect;1010.6."),
+     src="https://www.fresno.courts.ca.gov/divisions/probate",
+     srcname="Superior Court of California, County of Fresno"),
+
+   "stock": dict(
+     h="What the housing is",
+     html=("Fresno is really three building eras wearing one city name, and they fail in different "
+           "ways. The pre-war core around the Tower District and Huntington Boulevard is bungalows and "
+           "period revival, built when the Tower Theatre went up in 1939 and earlier: lath and plaster, "
+           "original galvanised supply lines, foundations that have moved, and wiring that has been "
+           "added to by six owners. North and east of there the post-war tract runs for miles, and its "
+           "problems are mechanical rather than structural &mdash; original sewer laterals, "
+           "forty-year-old cooling, aluminium branch wiring in a particular late-sixties window. Then "
+           "Clovis and north Fresno, newer, bigger and generally sound. Out in the county, Sanger, "
+           "Reedley, Selma, Kingsburg, Kerman and the west-side towns are their own markets, often on "
+           "well and septic. A valley summer is the real test of all of it: anything with failing "
+           "cooling or no insulation shows itself by July."),
+     src="https://www.fresnocountyca.gov/Departments/Recorder/Recorded-Documents",
+     srcname="Fresno County Recorder"),
+
+   "killers": dict(
+     h="What ends a sale here",
+     html=("<strong>Water, on the rural parcels.</strong> The subbasins under this county are "
+           "<strong>critically overdrafted</strong> and managed under the Sustainable Groundwater "
+           "Management Act: the Kings subbasin is high priority and critically overdrafted with a "
+           "sustainability plan approved by the Department of Water Resources in August 2023, and the "
+           "Delta-Mendota subbasin on the west side runs an average annual deficit of roughly 140,000 "
+           "acre-feet. For a house in town on city water none of that touches the sale. For a parcel on "
+           "a domestic well it is the whole sale, because a well that is producing poorly, or has been "
+           "deepened, or sits next to agricultural pumping, is a financing problem and a habitability "
+           "problem at once. Test the well and pull the completion report before anyone writes a "
+           "number. <strong>In the city, the rental registry.</strong> Fresno requires rental property "
+           "to be registered, and an unregistered property is added to the registry as noncompliant "
+           "with fines attached. The rest is ordinary valley trouble: unpermitted garage conversions "
+           "and additions, septic on the older county parcels, and cooling that cannot hold a house in "
+           "August."),
+     src="https://water.ca.gov/programs/groundwater-management/basin-prioritization",
+     srcname="California Department of Water Resources"),
+ },
 }
 
 # ── Tenant-rules notes for the sell-rental-property matrix pages ────────
 TENANT = {
+ "fresno-county": ("State law (AB&nbsp;1482) does the work here: Fresno has not adopted its own "
+   "just-cause ordinance on top of it, so the statewide rules on just cause after twelve months and "
+   "relocation for a no-fault termination are the framework. What Fresno does have, and what catches "
+   "owners out, is the <strong>Rental Housing Improvement Act</strong>. Rental property in the city "
+   "has to be registered. Registration is free, but a property that does not respond is added to the "
+   "registry as noncompliant and the owner is exposed to fines, and the registry is publicly "
+   "searchable, so a buyer can look your property up before they ever call you. Inspections are "
+   "scheduled by mail at least two weeks ahead, and the owner or their local contact has to be there. "
+   "That local contact is the part that bites an out-of-area owner or an executor three states away: "
+   "the city requires someone local with full authority to act, so City notices can be personally "
+   "served. Units under ten years old, or inspected by another government agency, can apply for "
+   "exemption after registering. Regulations were updated effective 1 March 2025. None of it stops a "
+   "sale to us, and we buy occupied either way."),
+
 "sacramento-county": (
     "Statewide just-cause and rent-cap law (AB&nbsp;1482) is the operative layer "
     "for most older rentals, and the City of Sacramento adds its own Tenant "

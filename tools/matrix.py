@@ -18,6 +18,16 @@ Structure per entry:
 # so the main entries stay readable. Foreclosure pages don't need one — the
 # statutory-clock paragraph already carries them past the word floor.
 NARR_EXTRA = {
+("fresno-county", "inherited-house"):
+  "<p>One quiet piece of good news for a Fresno estate: transfer tax here is about as low as "
+  "California gets, and no city in the county stacks its own on top. An estate selling a $400,000 "
+  "house pays roughly $440, against about $1,540 for the same sale inside the City of Sacramento. It "
+  "is not a reason to sell. It is simply one line that will not surprise you.</p>",
+("fresno-county", "sell-rental-property"):
+  "<p>If the units are under ten years old, or another government agency already inspects them, the "
+  "city allows an application for exemption once registration is done. Worth checking before you "
+  "assume an inspection is coming.</p>",
+
 ("sacramento-county", "sell-my-house-fast"):
   "<p>One thing we will say plainly, because it cuts against our own interest: the retail market "
   "in this county is steadier than in most of the places we work. State government payrolls keep "
@@ -64,6 +74,33 @@ NARR_EXTRA = {
 # A fourth FAQ per page, split out so the main entries above stay readable.
 # Each is unique to its county-service intersection — no recycling.
 FAQ_EXTRA = {
+("fresno-county", "inherited-house"):
+  ("We cannot find an old deed in the county index. What now?",
+   "<p>If it was recorded before 1981 that is expected rather than alarming: the searchable index "
+   "begins there, and older records are scanned images of the original books with no search. They are "
+   "findable, just slowly, and a title officer or estate attorney does this routinely. Build the extra "
+   "time into your expectations rather than into a closing date you have already promised "
+   "somebody.</p>"),
+("fresno-county", "sell-my-house-fast"):
+  ("The house is on a well. Does that change things?",
+   "<p>It changes what we check, not whether we are interested. The subbasins here are critically "
+   "overdrafted, so we want the well tested and the completion report pulled before anybody commits to "
+   "a number. If it is a strong well we price it as a straightforward county property. If it is "
+   "marginal, we would both rather know at the start.</p>"),
+("fresno-county", "stop-foreclosure"):
+  ("Can I check what has been recorded against my house myself?",
+   "<p>Yes, and you should. The county&rsquo;s self-service index covers documents from 1 January 1981 "
+   "onward, searchable by name and date. Anything recorded against your property, a Notice of Default "
+   "included, appears there with its date. That date is the fact everything else depends on, so it is "
+   "worth ten minutes of your own time rather than taking a letter&rsquo;s word for it.</p>"),
+("fresno-county", "sell-rental-property"):
+  ("I inherited a rental in Fresno and I live out of state. What should I know?",
+   "<p>Two things, quickly. The city expects rental property to be registered and expects a local "
+   "contact with authority to act for the owner, which an out-of-state heir usually does not have. And "
+   "if the estate is still open, whether you can sell at all depends on the authority in the Letters. "
+   "Neither stops the property being sold as it stands, and we buy occupied rentals out of estates "
+   "regularly, but both are far better handled early than at closing.</p>"),
+
 ("sacramento-county", "sell-my-house-fast"):
   ("How do I find out if the house is in a flood zone?",
    "<p>The city runs a floodplain line on (916)&nbsp;808-5061 and FEMA publishes the rate maps, but the answer that actually governs a sale is the lender&rsquo;s flood determination on your specific parcel, and neighbouring parcels can come back differently. If you are selling to us you do not need to chase it first. If you are listing, get a determination through your title company early rather than discovering it with a buyer attached.</p>"),
@@ -125,6 +162,7 @@ M = {
     "from February 2007 onward are visible through the public portal too, so "
     "an executor working from out of town can often follow the case without "
     "making the drive at all.</p>"),
+  ans=("Yes, you can usually sell an inherited Sacramento house before probate closes. It depends on the authority in the Letters: full authority needs a 15-day notice to heirs, limited authority needs a court hearing. Probate is heard at the Ridgeway courthouse, not downtown."),
   facts=("probate", "stock", "recorder"),
   narr_h="The pre&#8209;war estate house",
   narr=(
@@ -172,6 +210,7 @@ M = {
     "the finished value, the renovation budget, the margin. If a contractor "
     "you trust tells you our repair number is high, we would genuinely rather "
     "hear it before closing than have you wonder afterwards.</p>"),
+  ans=("You can sell a Sacramento house as-is without repairs, showings or commission. Condition changes the price, not whether a sale is possible. Transfer tax runs $3.85 per $1,000 inside city limits against $1.10 outside, so the city boundary matters more than most people expect."),
   facts=("stock", "killers", "dtt"),
   narr_h="What as&#8209;is actually means here",
   narr=(
@@ -216,6 +255,7 @@ M = {
     "not foreclosure consulting, we do not charge for advice, and if the "
     "better answer for you is a listing or a reinstatement rather than "
     "selling to anybody, that is what we will tell you.</p>"),
+  ans=("California forecloses out of court on most home loans, so the timeline runs from the date the Notice of Default was recorded with Sacramento County. Find that date first. Reinstating, a modification or a short sale may beat selling, and a HUD-approved counsellor advises free."),
   facts=("killers", "stock", "recorder"),
   narr_h="Where the time actually goes",
   narr=(
@@ -258,6 +298,7 @@ M = {
     "tenant protections on top, including relocation assistance on no-fault "
     "terminations. Selling with the tenant in place sidesteps the no-fault "
     "question completely, which is a large part of why those calls come.</p>"),
+  ans=("You can sell a tenant-occupied Sacramento rental without evicting anyone. The tenancy transfers with the property. Sacramento City Code chapter 5.156 adds just-cause protection after 12 months for most pre-1995 multi-unit buildings, on top of state law."),
   facts=("stock", "killers", "dtt"),
   narr_h="The tired rental, honestly priced",
   narr=(
@@ -301,6 +342,7 @@ M = {
     "court rather than around a buyer&rsquo;s deadline. The court does publish "
     "probate notes and tentative rulings ahead of the date, so you can see "
     "where a petition stands before you appear.</p>"),
+  ans=("San Joaquin probate is heard in Stockton on East Weber Avenue, and the court states openly that it is carrying an e-filing backlog. It asks that anything with a hearing inside 30 days be filed in person. Selling before probate closes is usually possible with the right authority."),
   facts=("probate", "recorder", "stock"),
   narr_h="The old Stockton estate house",
   narr=(
@@ -347,6 +389,7 @@ M = {
     "from the street, show the arithmetic behind the number, and hold it. If "
     "a contractor you trust says our repair figure is inflated, tell us "
     "before closing rather than wondering afterwards.</p>"),
+  ans=("You can sell a Stockton or Lodi house as-is, including unpermitted work and deferred maintenance. Water is the local variable: Delta levee designation drives insurability and peat ground moves foundations, both of which end conventional sales more often than condition does."),
   facts=("stock", "killers", "dtt"),
   narr_h="What as&#8209;is actually means here",
   narr=(
@@ -389,6 +432,7 @@ M = {
     "are not foreclosure consultants, we do not charge for a conversation, "
     "and if reinstating or listing is the better outcome for you we will say "
     "so. Nothing on this page is legal or financial advice.</p>"),
+  ans=("The San Joaquin County foreclosure timeline runs from the recording date of the Notice of Default, not from the letters you have been receiving. Confirm that date before deciding anything. Selling is one option among reinstatement, modification and short sale."),
   facts=("killers", "stock", "recorder"),
   narr_h="Where the time actually goes",
   narr=(
@@ -431,6 +475,7 @@ M = {
     "8, and that is not an obstacle: the housing authority relationship runs "
     "with the property, and we have carried vouchers through closing without "
     "disturbing a tenancy.</p>"),
+  ans=("A tenant-occupied rental in Stockton, Lodi or Tracy can be sold with the tenancy intact and no eviction. State law AB 1482 is the framework; San Joaquin cities do not add their own rent ordinances on top of it."),
   facts=("stock", "killers", "dtt"),
   narr_h="The long&#8209;held rental",
   narr=(
@@ -472,6 +517,7 @@ M = {
     "<p>The stock we buy most is Bakersfield&rsquo;s 1950s&ndash;70s core: same "
     "mid-century systems story as the capital region, at a price point where "
     "every repair dollar shows in the outcome.</p>"),
+  ans=("Bakersfield and the Kern towns sell as-is without repairs or showings. Prices here are lower than the capital region, which changes the arithmetic: a full renovation that pencils in Sacramento may not pencil in Wasco, and that shows up honestly in the number."),
   facts=("stock", "killers", "recorder"),
   narr_h="Tight math, stated out loud",
   narr=(
@@ -514,6 +560,7 @@ M = {
     "need emptying, checking on, or a local cousin managing keys. We "
     "carry it as it stands, on the court&rsquo;s timeline, while you handle "
     "the estate from wherever you are.</p>"),
+  ans=("Kern probate is heard at the Juvenile Justice Center on College Avenue in Bakersfield, which is not the courthouse most people expect. An inherited Kern house can usually be sold before the estate closes, depending on the authority the Letters grant."),
   facts=("probate", "recorder", "stock"),
   narr_h="Settling an estate from three hundred miles away",
   narr=(
@@ -557,6 +604,7 @@ M = {
     "lender workout, HUD-counselled plan, controlled sale: the full "
     "menu applies here, and the earlier weeks buy more than the later "
     "ones.</p>"),
+  ans=("A Kern County trustee sale runs on statutory timelines that start when the Notice of Default is recorded. Establish that date before acting on any letter. Reinstatement, modification and short sale are all live options, and free HUD-approved counselling exists to weigh them."),
   facts=("recorder", "stock", "dtt"),
   narr_h="Where the equity math lands here",
   narr=(
@@ -599,6 +647,7 @@ M = {
     "deposit, the housing-authority contract if there is one) transfers "
     "through escrow intact, the tenant keeps their home with a landlord "
     "who fixes things, and you exit at a number whose math you&rsquo;ve seen.</p>"),
+  ans=("Kern rentals sell occupied, Section 8 included, with the housing authority relationship transferring to the new owner. State law AB 1482 governs; Bakersfield adds no city ordinance of its own."),
   facts=("stock", "recorder", "dtt"),
   narr_h="Out-of-town owner, local building",
   narr=(
@@ -622,4 +671,190 @@ M = {
     ("It&rsquo;s vacant between tenants and I don&rsquo;t want to re-let. Still interested?",
      "<p>Yes: a vacant Kern rental is carrying insurance and utilities against no income, which is its own clock. We can move at vacancy speed: walkthrough this week, close in about two.</p>")],
 ),
+
+# ═══════════════════════════════════ FRESNO ═══════════════════════════════════
+
+("fresno-county", "inherited-house"): dict(
+  h1="An inherited house in Fresno County.",
+  title="Sell an Inherited House in Fresno County | HARDT",
+  desc="Probate is heard at the B.F. Sisk Courthouse and the clerk's counter shuts at three. We buy inherited Fresno houses as-is, contents and all.",
+  lede="The court tells you what is wrong with your petition before the hearing. Almost nobody reads it in time.",
+  intro=("<p>Fresno hears probate at the B.F. Sisk Courthouse on O Street, third floor, and filing the "
+         "petition with the Probate Clerk is what starts the proceeding. Two things about that counter "
+         "are worth knowing before you drive down. It keeps shorter hours than the building around it, "
+         "Monday to Thursday until three and Friday only until noon, so a late-afternoon trip is a "
+         "wasted one. And a Probate Examiner reads every petition before it reaches the judge.</p>"
+         "<p>That examiner publishes notes. If your petition has a defect, those notes say so, by name, "
+         "before the hearing rather than at it. An executor who finds them in time cures the problem "
+         "with a declaration or an amendment and keeps the date. One who does not turns up to be "
+         "continued, and a continuance on a probate calendar is rarely a short one.</p>"),
+  ans=("Fresno probate is heard at the B.F. Sisk Courthouse, 1130 O Street, third floor. The probate clerk's counter closes at 3pm and at noon on Friday. A Probate Examiner publishes notes listing any defect in your petition before the hearing, and those defects must be cured by filing, not by email."),
+  facts=("probate", "recorder", "dtt"),
+  narr_h="Why the 1981 line matters to an estate",
+  narr=("<p>Fresno County has been recording documents since 1856, but the searchable index only "
+        "reaches back to the first of January 1981. Everything before that exists as scanned images of "
+        "the original bound books, with no search of any kind. You find a 1963 deed the way a clerk "
+        "found it in 1963: by working out which volume it ought to be in and turning pages.</p>"
+        "<p>This lands on estates harder than on anybody else, because an estate is precisely the "
+        "situation where somebody needs a document from decades ago. A parent bought in 1971. A "
+        "quitclaim went between siblings in 1978. An old deed of trust was paid off but nobody is "
+        "certain it was ever reconveyed. In a county with a deep digital index those are an "
+        "afternoon&rsquo;s work. Here they can take a week, and the week tends to arrive at the exact "
+        "point everyone assumed the sale was nearly done.</p>"
+        "<p>We budget for that rather than being surprised by it, and where a chain is genuinely "
+        "tangled we would rather the estate&rsquo;s attorney and the title officer sort it properly than "
+        "paper over it. A title problem buried at closing is a title problem that comes back.</p>"),
+  faq=[("How long does probate take in Fresno?",
+        "<p>The statutory shape is the same as anywhere in California, and the calendar decides the "
+        "rest. What you can control is not being continued: read the Probate Examiner Notes for your "
+        "matter as soon as they appear and cure anything listed by filing a declaration, amendment or "
+        "supplement. The court is explicit that an email or a fax to the examiner cures nothing, which "
+        "is a mistake people make in good faith and pay for with another hearing date.</p>"),
+       ("Can we sell before the probate is finished?",
+        "<p>Often, yes. It turns on the authority the court granted the personal representative and on "
+        "how title was held. With full authority a sale typically proceeds after a Notice of Proposed "
+        "Action given at least fifteen days ahead; with limited authority it goes to a confirmation "
+        "hearing where it can be overbid. Ask the estate&rsquo;s attorney which the Letters give, and we "
+        "will work to whatever that requires. Our "
+        "<a href=\"/resources/full-vs-limited-authority/\">guide to the two authorities</a> shows how "
+        "to read it.</p>"),
+       ("The house still has everything in it. Is that a problem?",
+        "<p>No, and it is the most common version of this. We buy contents in place. Take the "
+        "photographs and the few things that matter to your family, and leave the furniture, the "
+        "garage, the shed and the paperwork where they sit. For an executor handling a Fresno estate "
+        "from out of state, that is usually the difference between several flights and one.</p>")]),
+
+("fresno-county", "sell-my-house-fast"): dict(
+  h1="Sell a Fresno house as-is, in any condition.",
+  title="Sell Your House Fast As-Is in Fresno County | HARDT",
+  desc="Tower District bungalow, post-war tract, or a county parcel on a well. We price Fresno houses as they stand, with the repair math shown.",
+  lede="Three building eras, one city name, and three completely different repair bills.",
+  intro=("<p>Pricing a Fresno house means first working out which Fresno it is in. The pre-war core "
+         "around the Tower District and Huntington Boulevard is bungalows and period revival from the "
+         "era of the 1939 Tower Theatre and earlier: lath and plaster, original galvanised supply "
+         "lines, foundations that have settled, and wiring that six owners have each added to.</p>"
+         "<p>North and east of that the post-war tract runs for miles, and its trouble is mechanical "
+         "rather than structural &mdash; original sewer laterals, cooling at the end of its life, a "
+         "particular late-sixties window of aluminium branch wiring. Then Clovis and north Fresno, "
+         "newer and generally sound. Out in the county, Sanger, Reedley, Selma, Kingsburg, Kerman and "
+         "the west-side towns are their own markets again, frequently on well and septic.</p>"),
+  ans=("A Fresno house sells as-is in any condition, including unpermitted garage conversions that would stop a financed buyer. Which of the city's three building eras it belongs to decides the repair bill: pre-war Tower District, post-war tract, or newer Clovis and north Fresno."),
+  facts=("stock", "killers", "dtt"),
+  narr_h="What a valley summer finds out",
+  narr=("<p>Heat is the honest inspector in this county. A house with failing cooling, thin insulation "
+        "or a roof at the end of its life can look perfectly reasonable in February and be close to "
+        "uninhabitable by late July. If a house has sat empty through a Fresno summer, assume the "
+        "cooling needs attention and assume anything with a seal in it has worked harder than the "
+        "calendar suggests.</p>"
+        "<p>Then there is the paperwork version of the same problem. Converted garages and added-on "
+        "rooms are everywhere here and a good number never saw a permit. That does not stop us buying "
+        "and it barely moves our number, because we are pricing the work rather than the file. It very "
+        "much stops a financed buyer, whose appraiser will not count unpermitted square footage and "
+        "whose lender will not finance around it.</p>"
+        "<p>On a county parcel the first question is water. The subbasins beneath Fresno County are "
+        "critically overdrafted, and a domestic well producing poorly, or already deepened once, is a "
+        "financing problem and a habitability problem at the same time. We would rather test it and "
+        "price it honestly than discover it in escrow.</p>"),
+  faq=[("The house needs more work than it is worth. Will you still look?",
+        "<p>Yes, and that is a large share of what we buy. Condition changes the number rather than our "
+        "interest. The only genuine disqualifiers are on our "
+        "<a href=\"/what-we-buy/\">what we buy</a> page, and none of them are about condition.</p>"),
+       ("There is a garage conversion with no permit. Does that kill it?",
+        "<p>Not with us. We buy it as it stands and the permit question becomes ours. It is worth "
+        "understanding that this is exactly where conventional Fresno sales fall apart, because an "
+        "appraiser will not count unpermitted square footage and a lender will not finance around it. "
+        "If an agent has told you the conversion must be legalised before you can sell, that is true "
+        "of a financed sale and not of ours.</p>"),
+       ("How do you work out the number?",
+        "<p>We show you. Finished value for that specific part of Fresno, the cost of the work at "
+        "subcontractor pricing, the cost of holding and reselling, and the margin. If the repair figure "
+        "looks high, have a contractor check it &mdash; we would rather you did. The "
+        "<a href=\"/resources/cash-offer-vs-listing/\">offer-versus-listing calculator</a> puts it next "
+        "to what a listing would net after commission, repairs and carrying.</p>")]),
+
+("fresno-county", "stop-foreclosure"): dict(
+  h1="A Notice of Default in Fresno County.",
+  title="Facing Foreclosure in Fresno County, California | HARDT",
+  desc="How California's trustee-sale timeline runs in Fresno, what gets recorded when, and every option open to you, including those that are not selling.",
+  lede="The letters will tell you it is urgent. The statute will tell you how much time there actually is.",
+  intro=("<p>Almost everyone in this position has a stack of mail designed to make them move quickly "
+         "and very little that explains the process. California forecloses out of court on most "
+         "residential loans, which means the steps and the waiting periods are set by statute rather "
+         "than by how motivated anybody happens to be.</p>"
+         "<p>So the first useful thing is not an offer. It is establishing exactly what has been "
+         "recorded against your property in Fresno County and on what date, because that fixes where "
+         "you sit on the timeline and how much room is left. Everything else &mdash; reinstating, a "
+         "modification, a short sale, selling, or deciding to let it go &mdash; follows from that.</p>"),
+  ans=("In Fresno County you can confirm your own position for free. The recorder's self-service index covers documents recorded from 1 January 1981 onward, searchable by name and date, so a Notice of Default against your property appears there with the date the statutory clock runs from."),
+  facts=("killers", "recorder", "dtt"),
+  narr_h="Working out where you actually are",
+  narr=("<p>What has been recorded is public record, and Fresno&rsquo;s self-service index covers anything "
+        "from 1981 onward by grantor, grantee, date and document type. A Notice of Default or a Notice "
+        "of Trustee&rsquo;s Sale against your property will be in it, with its recording date, which is "
+        "the fact the whole timeline hangs from. If you are not certain what stage you are at, that "
+        "index will tell you in an afternoon, for nothing.</p>"
+        "<p>Worth saying plainly: selling is one option among several and frequently not the best one. "
+        "A reinstatement, a modification, a repayment plan or a short sale with the lender may leave "
+        "you better off, and a HUD-approved housing counsellor will work through all of them with you "
+        "at no cost and with no stake in which you choose. We have a stake. Weigh what we say "
+        "accordingly, and go and get the free advice first.</p>"
+        "<p>If selling does turn out to be right, Fresno at least keeps the mechanics cheap. Transfer "
+        "tax is a flat $1.10 per $1,000 with no city tax stacked on top, so there is no boundary line "
+        "in this county that quietly costs you more than the next street over.</p>"),
+  faq=[("How much time do I have?",
+        "<p>It depends entirely on what has been recorded and when. The statutory periods run from the "
+        "recording of the Notice of Default, so that document&rsquo;s date is the one that matters. Look "
+        "it up on the county index, or ask a housing counsellor to, and do that before making any "
+        "decision based on what a letter claims.</p>"),
+       ("Do you charge anything for this?",
+        "<p>No, for this or for anything else. We are not foreclosure consultants, we do not take fees "
+        "to help with a default, and we buy only as a principal for our own account. California "
+        "regulates foreclosure consultants and equity purchasers closely under Civil Code sections "
+        "1695 and 2945, and the short version is that anybody asking for money up front to stop a "
+        "foreclosure deserves a very hard look.</p>"),
+       ("Is selling better for my credit than foreclosure?",
+        "<p>Often, but that is a question for a HUD-approved housing counsellor or an attorney rather "
+        "than for the person who would like to buy your house. We are not going to advise you about "
+        "your credit in order to get a contract signed.</p>")]),
+
+("fresno-county", "sell-rental-property"): dict(
+  h1="Selling a tenant-occupied rental in Fresno.",
+  title="Sell a Rental Property With Tenants in Fresno County | HARDT",
+  desc="Registered or not, inspected or not, mid-lease or month-to-month. We buy Fresno rentals occupied, tenancy intact, with no eviction first.",
+  lede="Most buyers want it empty. Emptying it is the slowest and least kind part of the whole process.",
+  intro=("<p>The standard advice to a Fresno landlord who wants out is to get the property vacant "
+         "first, then repair it, then list it. That is months of work, real money, and it usually means "
+         "moving somebody who has done nothing wrong.</p>"
+         "<p>We buy occupied. The tenancy transfers with the property and in most cases the tenant "
+         "simply stays, which is faster for you and considerably better for them. Mid-lease, "
+         "month-to-month, Section 8, behind on rent, or a tenancy the last owner never documented "
+         "properly: none of it disqualifies the property.</p>"),
+  ans=("A Fresno rental can be sold with tenants in place and no eviction. The city requires rental property to be registered and requires a local contact with authority to act for the owner, which is what catches out-of-state heirs and absentee landlords."),
+  facts=("killers", "recorder", "stock"),
+  narr_h="The register, and who it catches out",
+  narr=("<p>The part of a Fresno rental sale that surprises owners is not the tenant. It is the "
+        "register. Rental property inside the city is meant to be on it, and the obligation sits with "
+        "the owner rather than waiting on a notice from the city. Registration itself is free, so there "
+        "is no good reason to be off it, and a property that stays unresponsive is added as "
+        "noncompliant with fines attached.</p>"
+        "<p>The requirement that catches people hardest is the local contact. The city wants somebody "
+        "local, with full authority to act for the owner, who can be personally served with notices. An "
+        "owner who moved away years ago, or an heir administering an estate from another state, often "
+        "has no such person and does not find that out until something needs serving. If you have "
+        "inherited a Fresno rental and are reading this from out of state, that is worth checking this "
+        "week rather than at closing.</p>"
+        "<p>None of it stops a sale to us. We take the property as it stands, register status included, "
+        "and deal with the compliance ourselves afterwards.</p>"),
+  faq=[("Do I have to evict before selling to you?",
+        "<p>No, and we would rather you did not. We buy with the tenancy in place and the lease "
+        "transfers with the property. In most cases nothing about the tenant&rsquo;s situation changes at "
+        "all, which is rather the point.</p>"),
+       ("My tenant is behind on rent. Does that change your number?",
+        "<p>It is a factor, honestly, though a far smaller one than people expect, and it certainly "
+        "does not stop us. What we will not do is ask you to resolve it first. Arrears are a normal "
+        "part of what we take on.</p>"),
+       ("The property is not registered with the city. Is that a dealbreaker?",
+        "<p>No. It is worth knowing about, because it may carry fines, but it is not a reason we walk "
+        "away and not something you need to fix before talking to us. Tell us where it stands and we "
+        "will price it accordingly rather than find out late.</p>")]),
 }

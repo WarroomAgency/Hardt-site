@@ -37,10 +37,11 @@ CARDS = {
     "og-hello":                ("project-6", "What can we help you with?"),   # /hello/ — sign QR landing
     "og-sacramento-county":    ("county-sacramento", "Sacramento County"),
     "og-san-joaquin-county":   ("county-san-joaquin", "San Joaquin County"),
+    "og-fresno-county":        ("county-fresno", "Fresno County"),
     "og-kern-county":          ("county-kern", "Kern County"),
 }
 PLACE_CARDS = {"og-sacramento-county", "og-san-joaquin-county",
-               "og-kern-county"}
+               "og-fresno-county", "og-kern-county"}
 
 
 def _bg(slot):

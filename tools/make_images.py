@@ -222,7 +222,7 @@ files["before.svg"] = street(1200, 800, 91, mono=True)
 files["after.svg"] = street(1200, 800, 91)
 
 # county banners
-for slug, seed in [("sacramento", 101), ("san-joaquin", 202), ("kern", 404)]:
+for slug, seed in [("sacramento", 101), ("san-joaquin", 202), ("fresno", 303), ("kern", 404)]:
     # Palms read as Southern California. The two valley counties go without.
     files[f"county-{slug}.svg"] = street(1400, 640, seed, palms=(slug == "kern"))
 

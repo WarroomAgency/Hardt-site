@@ -106,6 +106,8 @@ COUNTIES = [
      "Sacramento, Elk Grove, Citrus Heights, Rancho Cordova, Folsom, Galt, Carmichael, Fair Oaks and Orangevale"),
     ("san-joaquin-county", "San Joaquin County", "san-joaquin",
      "Stockton, Lodi, Tracy, Manteca, Lathrop, Ripon and Escalon"),
+    ("fresno-county",      "Fresno County",      "fresno",
+     "Fresno, Clovis, Sanger, Reedley, Selma, Kingsburg, Fowler, Kerman and Coalinga"),
     ("kern-county",        "Kern County",        "kern",
      "Bakersfield, Shafter, Wasco, Tehachapi and Ridgecrest"),
 ]
@@ -231,7 +233,7 @@ def footer():
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="lockup" href="/" aria-label="HARDT home">{MARK_LIGHT}<span class="lockup__hair"></span><span class="lockup__word" style="color:#F0EBE4;font-size:17px">HARDT</span></a>
-        <p style="margin-top:16px;max-width:30ch">Probate and inherited&#8209;property buyers across Sacramento, San Joaquin and Kern counties.</p>
+        <p style="margin-top:16px;max-width:30ch">Probate and inherited&#8209;property buyers across Sacramento, San&nbsp;Joaquin, Fresno and Kern counties.</p>
         <p class="serif" style="color:var(--bronze-light);font-size:1.05rem;margin-top:20px">Built on Integrity.</p>
       </div>
       <div><p class="foot-h">Situations</p><ul class="foot-list">{svc}</ul></div>

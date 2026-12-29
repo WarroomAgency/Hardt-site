@@ -275,3 +275,35 @@ sellers, and the foreclosure pages are written against Civil Code §§1695 and
 2945, which regulate *foreclosure consultants*. The category is Google
 taxonomy rather than a legal claim, so this is a flag for Blair's read rather
 than a defect.
+
+
+---
+
+## December 2026 — Fresno County
+
+Fourth county. 50 pages now (was 45): the Fresno hub plus four matrix pages.
+
+Shipped: verified research layer, four matrix pages at 1,600-1,760 words,
+county hub, cross-links from the three sibling hubs, Fresno rows added to the
+transfer-tax table on `/areas/` and the probate-venue table on
+`/inherited-house/`, generated banner art and share card, and a bespoke
+extractable answer block on all sixteen matrix pages.
+
+Open:
+
+- **No Fresno photography.** `county-fresno` falls back to the generated SVG
+  with the honest "Illustration" badge, same as Sacramento and San Joaquin.
+  Only Kern has a real county photo. Free-stock only, licence logged in
+  `photos-in/SOURCES.md`, and do not reuse a Southern California street.
+- **The Google Business Profile still lists San Bernardino and does not list
+  Fresno.** It needs both fixes in one edit. The site now says four counties
+  and the profile says something else, which is exactly the inconsistency that
+  undercuts the `sameAs` work.
+- **Fresno matrix pages run 1,600-1,760 words** against the 1,100-1,600 target
+  in CLAUDE.md. That is dense sourced material rather than padding, but it is
+  over the stated ceiling and worth a look if the pages underperform.
+- **Request indexing** for the five new Fresno URLs in Search Console rather
+  than waiting for a crawl.
+- The rental registry detail came from the city's own FAQ PDF. **Re-check it at
+  the quarterly refresh** — the regulations were updated effective 1 March 2025
+  and this is the kind of programme that changes.

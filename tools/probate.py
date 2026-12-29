@@ -117,7 +117,7 @@ PAGES.append(_page(
     <p>For years the honest answer to &ldquo;can we avoid probate?&rdquo; in California was
     usually no, because the small-estate threshold sat far below the price of
     any house. That changed. A separate procedure now exists specifically for
-    a decedent&rsquo;s home, and in Sacramento, San Joaquin and Kern counties a
+    a decedent&rsquo;s home, and in Sacramento, San Joaquin, Fresno and Kern counties a
     large share of estate houses fall underneath its ceiling.</p>
 
     {keyfacts([

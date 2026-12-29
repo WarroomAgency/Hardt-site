@@ -11,7 +11,7 @@ Companion docs: `BUILD-NOTES.md` (placeholders + blockers).
 
 ## What this is
 
-Peter buys houses as-is, as a principal, across three Northern California
+Peter buys houses as-is, as a principal, across four Northern California
 counties. He does not broker, does not represent anyone, and does not assign
 contracts. The site's job is to rank locally, earn a call from someone having a
 bad year, and read as a person rather than a lead-gen funnel.
@@ -38,7 +38,7 @@ a bug, not a style preference.
 
 - **Never publish a number that isn't verified.** Peter's intake contained
   conflicting figures (see `BUILD-NOTES.md`). Until they're reconciled, the only
-  claims allowed are: *Since 2021*, *Three counties*, *~14 days*, *No assignments*.
+  claims allowed are: *Since 2021*, *Four counties*, *~14 days*, *No assignments*.
 - **No testimonials or reviews** until they exist on a platform where they can be
   verified, with attribution. FTC endorsement rules apply.
 - **Stock photography: free stock only (Pexels/Unsplash), hand-picked, licence
@@ -147,7 +147,7 @@ Every page needs, without exception:
 
 ### County × service matrix pages
 
-The ranking engine, and the easiest thing to get wrong. Twelve pages at
+The ranking engine, and the easiest thing to get wrong. Sixteen pages at
 `/{county}/{service}/`.
 
 **The 40% rule:** at least 40% of each page must be unique to that county and
@@ -161,7 +161,8 @@ add-ons, trustee-sale timeline, permit department reality for unpermitted
 additions, dominant housing stock and era, local deal-killers (Natomas Basin flood
 designation and parcel-by-parcel flood determinations in Sacramento, Delta levee
 designation, peat subsidence and well/septic certification in San Joaquin,
-ag-adjacent parcels and SGMA groundwater in Kern).
+ag-adjacent parcels and SGMA groundwater in Kern, critically overdrafted
+subbasins and the city rental register in Fresno).
 
 Every market figure gets a source and a date, and is refreshed quarterly.
 
@@ -196,8 +197,9 @@ Do not invent these. They come from Peter's intake.
 
 **Counties and cities.** Sacramento (Sacramento, Elk Grove, Citrus Heights,
 Rancho Cordova, Folsom, Galt, Carmichael, Fair Oaks, Orangevale) · San Joaquin
-(Stockton, Lodi, Tracy, Manteca, Lathrop, Ripon, Escalon) · Kern (Bakersfield,
-Shafter, Wasco, Tehachapi, Ridgecrest).
+(Stockton, Lodi, Tracy, Manteca, Lathrop, Ripon, Escalon) · Fresno (Fresno,
+Clovis, Sanger, Reedley, Selma, Kingsburg, Fowler, Kerman, Coalinga) · Kern
+(Bakersfield, Shafter, Wasco, Tehachapi, Ridgecrest).
 
 The three Southern California counties retired in December 2026 (San Diego,
 Riverside, San Bernardino) still have 301s in `_redirects`, generated from a
@@ -417,3 +419,78 @@ footer chrome.
 overlap (see the State section), and remember that the short titles and
 descriptions on `privacy`, `terms`, `accessibility` and `thank-you` are
 pre-existing and deliberate-by-neglect rather than regressions.
+
+
+---
+
+## December 2026 — Fresno County added
+
+Fresno is the fourth county and sits in the middle of the territory, between
+San Joaquin and Kern. Research read at primary sources in December 2026 and
+stored in `tools/research.py`. The facts that carry those pages:
+
+- **Probate is at the B.F. Sisk Courthouse**, 1130 O Street, third floor. The
+  probate clerk's counter closes at **3pm Monday to Thursday and noon on
+  Friday**, while the courthouse itself stays open to five. A **Probate
+  Examiner** reviews every petition before the hearing and publishes notes
+  listing its defects; the court is explicit that **emails and faxes do not
+  cure a deficiency** — it takes a declaration, amendment or supplement. Since
+  1 July 2025, represented parties who have appeared must accept electronic
+  service (CCP §1010.6).
+- **Transfer tax is genuinely flat.** $0.55 per $500 (R&T §11911) and the
+  county states that this is the *only* transfer tax imposed, with any city tax
+  **contained within** that rate rather than added to it. No monument fees.
+  So $1.10 per $1,000 everywhere in the county, against $3.85 inside the City
+  of Sacramento. Do not add a city line for Fresno; there isn't one.
+- **The recorder's index stops at 1 January 1981.** Documents from that date
+  are searchable by grantor, grantee, date, number and type. Everything older
+  — back to 1856 — is scanned images of the original books with **no search**.
+  This is the single most useful Fresno fact for an estate, because estates are
+  exactly who needs a 1971 deed.
+- **Groundwater is the rural deal-killer.** The Kings subbasin is high priority
+  and critically overdrafted (GSP approved by DWR August 2023) and the
+  Delta-Mendota subbasin on the west side runs roughly 140,000 acre-feet of
+  annual deficit. **Do not publish a well-permit prohibition**: AB 429 and
+  AB 1563 were proposals and did not become law. The honest claim is overdraft
+  plus the risk to a domestic well, not a permit rule.
+- **The city rental register is the urban one.** Fresno's Rental Housing
+  Improvement Act requires rental property to be registered; registration is
+  free, non-responders are listed as noncompliant and fined, and the registry
+  is publicly searchable. The requirement that catches people is the **local
+  contact** with full authority to act, so city notices can be personally
+  served — which an out-of-state heir does not have. Units under ten years old,
+  or inspected by another agency, may apply for exemption after registering.
+  Regulations updated effective 1 March 2025.
+
+**Fresno has no map presence**, for the same reason Kern does not: it is beyond
+the drive radius Google will accept for a service area. Website only. Do not
+write copy implying a Fresno office.
+
+### What a fourth county did to the uniqueness numbers
+
+Adding a county makes the "unique vs. every sibling" metric stricter
+mechanically, because each page is now measured against fifteen others rather
+than eleven. The lowest figure moved from 50.7% to **42.4%**. All sixteen pages
+still clear the 40% rule, but the margin is thinner and **a fifth county would
+need new shared-template work, not just new copy**.
+
+Measure both of these, because they answer different questions:
+
+- **Unique vs. all siblings** — currently 42.4% at worst. Gets harsher as pages
+  are added. Useful as a trend, misleading as an absolute.
+- **Worst same-service pair across counties** — currently **82.3% unique**.
+  This is the real doorway-page test, since it compares the two pages most
+  likely to look like find-and-replace of each other. It is the number to
+  defend.
+
+High overlap *within* one county across different services is expected and
+fine: those pages legitimately share that county's fact blocks.
+
+### Answer blocks on matrix pages
+
+All sixteen matrix pages now carry a bespoke `answer()` block under the intro —
+40 to 60 words, true without the rest of the page, written to be lifted whole
+by a featured snippet or a generative engine. They are in `ANS`-style `ans=`
+keys inside `tools/matrix.py`. **Write a new one by hand for any new page.** A
+templated answer block is worse than none: it is the most-quoted text on the
+page and boilerplate there reads as boilerplate everywhere.

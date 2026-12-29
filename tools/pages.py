@@ -105,7 +105,7 @@ _HOME_EXTRA = """<section class="band paper">
 <section class="band">
   <div class="shell">
     <p class="eyebrow" data-reveal>Where we buy</p>
-    <h2 class="h-sect" data-reveal>Three counties, and we drive to all of them.</h2>
+    <h2 class="h-sect" data-reveal>Four counties, and we drive to all of them.</h2>
     <p class="lede" data-reveal>Boots on the ground from the capital region down the valley, and we do the walkthrough in person in every one of them.</p>
     <div class="grid grid--4" style="margin-top:42px">
       {"".join(f'''<a class="county" href="/{s}/" data-reveal data-reveal-delay="{i*70}" style="padding:0;overflow:hidden">
@@ -121,12 +121,12 @@ HOME_EXTRA = _HOME_EXTRA if SHOW_HOME_EXTRA else ""
 
 P.append(dict(
     url="/", title="Sell an Inherited House in Northern California | HARDT",
-    desc="We buy inherited and probate houses across Sacramento, San Joaquin and Kern counties. As-is, contents included, on the court's timeline not ours.",
+    desc="We buy inherited and probate houses across Sacramento, San Joaquin, Fresno and Kern counties. As-is, contents included, on the court's timeline not ours.",
     body=f"""
 <section class="hero hero--art hero--banner" data-hero>
   <div class="hero__bg">{hero_img()}</div>
   <div class="shell">
-    <p class="eyebrow">Sacramento &middot; San&nbsp;Joaquin &middot; Kern</p>
+    <p class="eyebrow">Sacramento &middot; San&nbsp;Joaquin &middot; Fresno &middot; Kern</p>
     <h1 class="h-hero">Sell an inherited house, anywhere in Northern California.</h1>
     <p class="hero__promise">Probate takes as long as it takes. One walkthrough, one honest number, and we work to the court&rsquo;s calendar rather than against it.</p>
     <div class="btnrow"><a class="btn btn--ghost" href="#offer">Skip ahead and get my offer</a></div>
@@ -186,7 +186,7 @@ P.append(dict(
   <div class="shell" style="margin-top:clamp(40px,5vw,60px)">
     <div class="trust trust--band" data-reveal>
       <div class="trust__i"><span class="trust__k">Since 2021</span><span class="trust__v">Buying and renovating across Northern California</span></div>
-      <div class="trust__i"><span class="trust__k">Three counties</span><span class="trust__v">Sacramento, San Joaquin and Kern</span></div>
+      <div class="trust__i"><span class="trust__k">Four counties</span><span class="trust__v">Sacramento to Bakersfield</span></div>
       <div class="trust__i"><span class="trust__k">~14 days</span><span class="trust__v">Typical time from first call to close</span></div>
       <div class="trust__i"><span class="trust__k">No assignments</span><span class="trust__v">We don&rsquo;t sell your contract to somebody else</span></div>
     </div>
@@ -382,12 +382,12 @@ P.append(dict(
     url="/areas/", active="/areas/",
     trail=[("/areas/", "Where we buy")],
     title="Where We Buy: Three Northern California Counties | HARDT",
-    desc="HARDT buys houses across Sacramento, San Joaquin and Kern counties, from the capital region down the valley, with every walkthrough done in person.",
+    desc="HARDT buys houses across Sacramento, San Joaquin, Fresno and Kern counties, from the capital region down the valley, with every walkthrough done in person.",
     body=f"""
 <section class="band band--tight">
   <div class="shell">
     <p class="eyebrow" data-reveal>Where we buy</p>
-    <h1 class="h-sect" data-reveal>Three counties, and we drive to all of them.</h1>
+    <h1 class="h-sect" data-reveal>Four counties, and we drive to all of them.</h1>
     <p class="lede" data-reveal>We&rsquo;ll drive about four hours for a walkthrough, which covers everything from Sacramento down the valley to Bakersfield.</p>
   </div>
 </section>
@@ -406,10 +406,10 @@ P.append(dict(
 <section class="band band--tight">
   <div class="shell shell--narrow" data-reveal>
     <h2 class="h-sect">What it costs to transfer a house here</h2>
-    {answer("Documentary transfer tax is $1.10 per $1,000 of price across all three "
+    {answer("Documentary transfer tax is $1.10 per $1,000 of price across all four "
             "counties. Two cities add their own on top: the City of Sacramento charges "
-            "$2.75 per $1,000 and Stockton $0.55 per $1,000. Everywhere else in these "
-            "counties pays the county rate alone.")}
+            "$2.75 per $1,000 and Stockton $0.55 per $1,000. Fresno County adds nothing "
+            "anywhere, and everywhere else pays the county rate alone.")}
 
     <p>It is a small number next to a commission, but it is the one percentage
     that exists in every sale, and which side of a city boundary a house sits
@@ -421,11 +421,14 @@ P.append(dict(
             ["Stockton", "$1.10", "$0.55", "$1.65", "$742.50"],
             ["Elk Grove, Folsom, Citrus Heights, Rancho Cordova", "$1.10", "None", "$1.10", "$495.00"],
             ["Lodi, Tracy, Manteca", "$1.10", "None", "$1.10", "$495.00"],
+            ["Fresno, Clovis and all of Fresno County", "$1.10", "None", "$1.10", "$495.00"],
             ["Bakersfield and Kern towns", "$1.10", "None", "$1.10", "$495.00"],
             ["Unincorporated county", "$1.10", "None", "$1.10", "$495.00"]])}
 
     <p class="small">County rate is $0.55 per $500 under Revenue &amp; Taxation Code
-    &sect;11911. The City of Sacramento levies an additional tax of .00275 of
+    &sect;11911. Fresno County states that this is the only transfer tax it imposes and
+    that any city tax is contained within that rate rather than added to it, so there is
+    no city line anywhere in the county. The City of Sacramento levies an additional tax of .00275 of
     consideration under city code &sect;3.16.020, collected by the county at
     recording. Stockton levies $0.275 per $500 under municipal code
     &sect;3.20.020. An older figure of $3.00 per $1,000 for Stockton is sometimes
@@ -513,7 +516,7 @@ P.append(dict(
   <div class="shell shell--narrow">
     <p class="eyebrow" data-reveal>The business</p>
     <h2 class="h-sect" data-reveal>Plainly stated.</h2>
-    <p data-reveal style="margin-top:22px">HARDT is a d/b/a of Fluid Developments LLC, operating across Sacramento, San Joaquin and Kern counties. We buy houses with our own money, renovate them using local subcontractors, and put them back into use.</p>
+    <p data-reveal style="margin-top:22px">HARDT is a d/b/a of Fluid Developments LLC, operating across Sacramento, San Joaquin, Fresno and Kern counties. We buy houses with our own money, renovate them using local subcontractors, and put them back into use.</p>
     <p data-reveal>We buy as a principal for our own account. We are not a licensed real estate brokerage, we don&rsquo;t represent buyers or sellers, and we don&rsquo;t give legal, tax or financial advice. When you need that kind of advice (in a probate or a foreclosure you often do), we&rsquo;ll tell you to go get it.</p>
   </div>
 </section>
@@ -595,7 +598,7 @@ P.append(dict(
       <div><p class="h-kicker">Email</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="small">Fine for documents and photos.</p></div>
       <div><p class="h-kicker">Hours</p><p>Monday&ndash;Saturday, 8am&ndash;6pm</p><p class="small">Outside those hours we&rsquo;ll reply first thing the next morning.</p></div>
     </div>
-    <p class="small" style="margin-top:28px">HARDT &middot; a d/b/a of Fluid Developments LLC. We buy across Sacramento, San Joaquin and Kern counties.</p>
+    <p class="small" style="margin-top:28px">HARDT &middot; a d/b/a of Fluid Developments LLC. We buy across Sacramento, San Joaquin, Fresno and Kern counties.</p>
   </div>
 </section>
 """))
@@ -674,6 +677,7 @@ SVC = {
            ["County", "Where probate is heard"],
            [["Sacramento", "William R. Ridgeway Family Relations Courthouse, Power Inn Road. Records and kiosks in Room 214, photo ID required"],
             ["San Joaquin", "Stockton, East Weber Avenue. The court warns of an e-filing backlog and asks for in-person filing inside 30 days of a hearing"],
+            ["Fresno", "B.F. Sisk Courthouse, 1130 O Street, third floor. The probate clerk closes at 3pm, and noon on Friday"],
             ["Kern", "The Juvenile Justice Center on College Avenue, Bakersfield"]])}
 
     <h2>What we actually take off your hands</h2>
@@ -785,7 +789,7 @@ for slug, label, longname in SERVICES:
 <section class="band paper">
   <div class="shell">
     <p class="eyebrow" data-reveal>Where</p>
-    <h2 class="h-sect" data-reveal>We handle this across all three counties.</h2>
+    <h2 class="h-sect" data-reveal>We handle this across all four counties.</h2>
     <p style="margin-top:20px" data-reveal>{counties}</p>
     <p class="eyebrow" style="margin-top:48px" data-reveal>Other situations</p>
     <div class="grid grid--3" style="margin-top:16px">{others}</div>
@@ -803,6 +807,9 @@ CTY = {
  "san-joaquin-county": ("down the valley",
    "Stockton, Lodi, Tracy and Manteca are an easy run from the capital region, and we are down there regularly.",
    "This county is several markets wearing one name: pre-war central Stockton, the post-war ranch rings, old in-town Lodi, and newer commuter tract in Tracy and Mountain House. Water is the thread that runs through all of it. Delta levee designation drives insurability, peat ground moves foundations, and the unincorporated parcels run on wells and septic. Those are the things that end conventional sales here."),
+ "fresno-county": ("the middle of the valley",
+   "Fresno sits in the middle of everything we cover, which makes it an easy run from either end and the county we can usually get to soonest after a call.",
+   "Fresno rewards knowing which of its three eras you are standing in. A Tower District bungalow and a post-war tract house off Shaw and a newer place in Clovis are three different repair bills wearing the same square footage, and pricing them the same way is how people get the number wrong. Two local notes worth having early: out in the county, a parcel on a domestic well needs that well tested before anyone talks price, because the subbasins here are critically overdrafted; and inside the city, rental property has to be on the city register, which an out-of-area owner often discovers late."),
  "kern-county": ("the south end",
    "Bakersfield and the surrounding towns are the southern end of what we cover, and a good deal of our renovation history is there. It is a long drive now, and we still make it.",
    "Kern is where much of our renovation work has been done. Prices are lower than the capital region, which changes the arithmetic on what is worth doing to a house: a full renovation that pencils in Sacramento may not pencil in Wasco, and the other way round."),
@@ -926,6 +933,7 @@ for (cslug, sslug), d in M.items():
     visit = {
         "sacramento-county": "Usually within a day or two. This county is home.",
         "san-joaquin-county": "Within a few days. We batch valley trips and work around your timing.",
+        "fresno-county": "Usually within a few days. Fresno is the midpoint of our territory, so it is rarely a special trip.",
         "kern-county": "We&rsquo;re in Kern regularly. Walkthroughs usually land within the week, Ridgecrest included.",
     }[cslug]
 
@@ -998,7 +1006,7 @@ for (cslug, sslug), d in M.items():
 
 <section class="band band--tight paper">
   <div class="shell split">
-    <div data-reveal>{d['intro']}</div>
+    <div data-reveal>{d['intro']}{answer(d['ans']) if d.get('ans') else ''}</div>
     <div data-reveal>
       <p class="h-kicker">Where we buy in {cshort}</p>
       <p>{ccities}, plus the smaller communities around them.</p>
